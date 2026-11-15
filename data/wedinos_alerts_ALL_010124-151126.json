@@ -214369,7 +214369,7 @@
     },
     {
         "W100022": {
-            "date_received": "03/11/2026",
+            "date_received": "15/11/2026",
             "postcode": "EH1",
             "intent": "LORAZEPAM",
             "label": "LORAZEPAM",
@@ -259598,6 +259598,3786 @@
             "consumption_method": "Not stated",
             "effects": "Not stated,  ",
             "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106608": {
+            "date_received": "02/11/2026",
+            "postcode": "KW15",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased stamina, Relaxed, Chest pains, Nausea, Paranoia, Agitation",
+            "major": "Cocaine",
+            "minor": "Tropacocaine"
+        }
+    },
+    {
+        "W106175": {
+            "date_received": "29/10/2026",
+            "postcode": "SW18",
+            "intent": "Oxycodone 20mg",
+            "label": "Not stated",
+            "colour": "Pink",
+            "form": "Capsule",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Relaxed",
+            "major": "Oxycodone",
+            "minor": ""
+        }
+    },
+    {
+        "W106850": {
+            "date_received": "29/10/2026",
+            "postcode": "BR13",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam, Heroin, Morphine, 6 Monoacetyl, Thebacon",
+            "minor": "Noscapine"
+        }
+    },
+    {
+        "W106820": {
+            "date_received": "29/10/2026",
+            "postcode": "SE26",
+            "intent": "Zolpidem",
+            "label": "Zolpidem",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Zolpidem",
+            "minor": ""
+        }
+    },
+    {
+        "W076471": {
+            "date_received": "29/10/2026",
+            "postcode": "NG67",
+            "intent": "LSD",
+            "label": "Not stated",
+            "colour": "Black",
+            "form": "Paper",
+            "consumption_method": "Oral",
+            "effects": "Auditory hallucinations, Visual hallucinations, Irregular heartbeat, Paranoia, Memory loss, Confusion, Violence",
+            "major": "LSD",
+            "minor": ""
+        }
+    },
+    {
+        "W106921": {
+            "date_received": "29/10/2026",
+            "postcode": "CF64",
+            "intent": "Crystal Meth (Tina)",
+            "label": "Not Labelled",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Intramuscular",
+            "effects": "Euphoria, Increased confidence, Increased senses, Increased libido, Auditory hallucinations, Irregular heartbeat, Agitation, Insomnia",
+            "major": "Methamphetamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106847": {
+            "date_received": "29/10/2026",
+            "postcode": "BR13",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Diazepam, Heroin, Morphine, 6 Monoacetyl, Paracetamol, Thebacon",
+            "minor": "Noscapine"
+        }
+    },
+    {
+        "W106821": {
+            "date_received": "29/10/2026",
+            "postcode": "SE26",
+            "intent": "Zolpidem",
+            "label": "Zolpidem",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Zolpidem",
+            "minor": ""
+        }
+    },
+    {
+        "W106862": {
+            "date_received": "29/10/2026",
+            "postcode": "L18",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Tropacocaine"
+        }
+    },
+    {
+        "W106851": {
+            "date_received": "29/10/2026",
+            "postcode": "BR13",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "Black",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam, Heroin, Morphine, 6 Monoacetyl, Thebacon",
+            "minor": "Noscapine"
+        }
+    },
+    {
+        "W106169": {
+            "date_received": "29/10/2026",
+            "postcode": "SW20",
+            "intent": "Tapentadol 200mg",
+            "label": "Tapentadol x 200mg",
+            "colour": "Orange",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Relaxed",
+            "major": "Tapentadol",
+            "minor": ""
+        }
+    },
+    {
+        "W075772": {
+            "date_received": "29/10/2026",
+            "postcode": "NE29",
+            "intent": "Diazepam 10mg Bensenin Galenika Phls",
+            "label": "Diazepam 10mg (Bensedin) Galenika Pharma",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W075764": {
+            "date_received": "29/10/2026",
+            "postcode": "NE29",
+            "intent": "Mondafinic 200mg",
+            "label": "Modamood 200mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Modafanil",
+            "minor": ""
+        }
+    },
+    {
+        "W106842": {
+            "date_received": "29/10/2026",
+            "postcode": "EH21",
+            "intent": "Diazepam",
+            "label": "Diazepam",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed, No effect",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106803": {
+            "date_received": "29/10/2026",
+            "postcode": "Not stated",
+            "intent": "Tapentadol",
+            "label": "Tapentadol",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Tapentadol",
+            "minor": ""
+        }
+    },
+    {
+        "000236498": {
+            "date_received": "29/10/2026",
+            "postcode": "Not stated",
+            "intent": "Valium",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "000236499": {
+            "date_received": "29/10/2026",
+            "postcode": "Not stated",
+            "intent": "Valium",
+            "label": "Valium 10ml",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "No effect",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "000236500": {
+            "date_received": "29/10/2026",
+            "postcode": "NP20",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Cocaine, Nor, Tropacocaine"
+        }
+    },
+    {
+        "W106864": {
+            "date_received": "29/10/2026",
+            "postcode": "HA3",
+            "intent": "Alprazolam",
+            "label": "KSA LOL",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106835": {
+            "date_received": "29/10/2026",
+            "postcode": "NE6",
+            "intent": "Ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Relaxed, Chest pains, Irregular heartbeat, Nosebleeds, Nausea, Vomiting, Paranoia, Memory loss, Confusion, Breathlessness",
+            "major": "Cocaine",
+            "minor": "Tropacocaine"
+        }
+    },
+    {
+        "000240254": {
+            "date_received": "29/10/2026",
+            "postcode": "SA73",
+            "intent": "Pregabalin",
+            "label": "Pregabalin",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Oral",
+            "effects": "Other",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "000236442": {
+            "date_received": "29/10/2026",
+            "postcode": "NP20",
+            "intent": "Diazepam",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106818": {
+            "date_received": "29/10/2026",
+            "postcode": "SE26",
+            "intent": "Zopiclone",
+            "label": "Zopiclone",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "000237736": {
+            "date_received": "29/10/2026",
+            "postcode": "CF42",
+            "intent": "Valium / MSJ",
+            "label": "N/A",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106708": {
+            "date_received": "29/10/2026",
+            "postcode": "NG34",
+            "intent": "Ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Auditory hallucinations, Visual hallucinations, Relaxed",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106168": {
+            "date_received": "29/10/2026",
+            "postcode": "SW19",
+            "intent": "Ketamine",
+            "label": "Ketamine",
+            "colour": "White",
+            "form": "Granules",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased senses, Empathy, Nosebleeds, Paranoia, Confusion",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106170": {
+            "date_received": "29/10/2026",
+            "postcode": "SW19",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased senses, Relaxed, Paranoia, Memory loss, Panic attack",
+            "major": "Cocaine, Benzocaine, Phenacetin",
+            "minor": "Benzoylecgonine, Cocaine, Nor"
+        }
+    },
+    {
+        "W106174": {
+            "date_received": "29/10/2026",
+            "postcode": "SW20",
+            "intent": "MDMA XL 200mg",
+            "label": "Not stated",
+            "colour": "Grey",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Empathy, Irregular heartbeat, Nausea, Memory loss",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106173": {
+            "date_received": "29/10/2026",
+            "postcode": "SW19",
+            "intent": "Tussi",
+            "label": "Tussi",
+            "colour": "Pink",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased stamina, Irregular heartbeat, Memory loss",
+            "major": "Ketamine, MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106172": {
+            "date_received": "29/10/2026",
+            "postcode": "SW19",
+            "intent": "Quaalude Lemmon",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Granules",
+            "consumption_method": "Oral",
+            "effects": "Empathy, Relaxed, Memory loss",
+            "major": "Methoxyqualone",
+            "minor": ""
+        }
+    },
+    {
+        "W106852": {
+            "date_received": "29/10/2026",
+            "postcode": "NE3",
+            "intent": "Mephedrone",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased senses, Increased stamina, Increased libido, Empathy, Insomnia",
+            "major": "4-Chloromethcathinone (clephedrone)",
+            "minor": ""
+        }
+    },
+    {
+        "W106869": {
+            "date_received": "29/10/2026",
+            "postcode": "EH2",
+            "intent": "Cannabis",
+            "label": "N/A",
+            "colour": "Green",
+            "form": "Plant Matter",
+            "consumption_method": "Vaped",
+            "effects": "Euphoria, Increased confidence, Increased senses, Empathy, Relaxed, Paranoia, Confusion",
+            "major": "THC (Tetrahydrocannabinol)",
+            "minor": ""
+        }
+    },
+    {
+        "W106894": {
+            "date_received": "29/10/2026",
+            "postcode": "NN12",
+            "intent": "Oxycodone",
+            "label": "80mg Oxycodone",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Oxycodone",
+            "minor": ""
+        }
+    },
+    {
+        "W106834": {
+            "date_received": "29/10/2026",
+            "postcode": "NG18",
+            "intent": "Cocaine",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Caffeine, Cocaine, Nor"
+        }
+    },
+    {
+        "W106836": {
+            "date_received": "29/10/2026",
+            "postcode": "NG18",
+            "intent": "Cocaine",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W106883": {
+            "date_received": "29/10/2026",
+            "postcode": "LS6",
+            "intent": "Cocainie",
+            "label": "OL Colombian",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W106774": {
+            "date_received": "29/10/2026",
+            "postcode": "DN21",
+            "intent": "Zoplidem",
+            "label": "Zoplidem",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Empathy, Visual hallucinations, Chest pains, Nosebleeds, Paranoia, Memory loss, Agitation, Insomnia, Depression, Panic attack",
+            "major": "Zolpidem",
+            "minor": ""
+        }
+    },
+    {
+        "000237735": {
+            "date_received": "29/10/2026",
+            "postcode": "CF42",
+            "intent": "Valium/MSJ",
+            "label": "N/A",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106900": {
+            "date_received": "29/10/2026",
+            "postcode": "CF23",
+            "intent": "Found",
+            "label": "Not stated",
+            "colour": "Yellow",
+            "form": "Powder",
+            "consumption_method": "Oral",
+            "effects": "Auditory hallucinations, Paranoia, Agitation, Insomnia",
+            "major": "Olanzapine",
+            "minor": ""
+        }
+    },
+    {
+        "W106922": {
+            "date_received": "29/10/2026",
+            "postcode": "CW9",
+            "intent": "Diazepam",
+            "label": "Hemoform",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "000239560": {
+            "date_received": "27/10/2026",
+            "postcode": "Not stated",
+            "intent": "Diazepam",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106828": {
+            "date_received": "27/10/2026",
+            "postcode": "BT67",
+            "intent": "diazepam 10mg",
+            "label": "bensedin diazepam 10mg",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106758": {
+            "date_received": "27/10/2026",
+            "postcode": "S21",
+            "intent": "Alprazolam",
+            "label": "Alprazolam",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106838": {
+            "date_received": "27/10/2026",
+            "postcode": "BN1",
+            "intent": "NN-DMT",
+            "label": "DMT powder",
+            "colour": "Yellow",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Dimethyltryptamine (DMT)",
+            "minor": ""
+        }
+    },
+    {
+        "W106718": {
+            "date_received": "27/10/2026",
+            "postcode": "EC1",
+            "intent": "4mmc",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Snort / Sniff",
+            "effects": "No effect",
+            "major": "4-Chloromethcathinone (clephedrone)",
+            "minor": ""
+        }
+    },
+    {
+        "W106705": {
+            "date_received": "27/10/2026",
+            "postcode": "NG34",
+            "intent": "Diazepam",
+            "label": "Diazepam elipam 10",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106777": {
+            "date_received": "27/10/2026",
+            "postcode": "BH14",
+            "intent": "Galenika diazepam 10mg",
+            "label": "Galenika diazepam 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106743": {
+            "date_received": "27/10/2026",
+            "postcode": "SY10",
+            "intent": "Diazepam 10mg",
+            "label": "Diazepam martin dow 10mg",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106741": {
+            "date_received": "27/10/2026",
+            "postcode": "SY10",
+            "intent": "Tuci pink champagne",
+            "label": "Not stated",
+            "colour": "Pink",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Chloromethcathinone (clephedrone), Ketamine, MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106742": {
+            "date_received": "27/10/2026",
+            "postcode": "SY10",
+            "intent": "MDMA",
+            "label": "MDMA",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106739": {
+            "date_received": "27/10/2026",
+            "postcode": "SY10",
+            "intent": "Tuci MDMA +2cb , ketamine",
+            "label": "Tuci",
+            "colour": "Pink",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine, MDMA",
+            "minor": "2C-B"
+        }
+    },
+    {
+        "W106738": {
+            "date_received": "27/10/2026",
+            "postcode": "SY10",
+            "intent": "MDMA",
+            "label": "MDMA",
+            "colour": "Brown",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106737": {
+            "date_received": "27/10/2026",
+            "postcode": "SY10",
+            "intent": "Ecstacy",
+            "label": "XTC 300mg",
+            "colour": "Purple",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106796": {
+            "date_received": "27/10/2026",
+            "postcode": "ML10",
+            "intent": "Diazepam",
+            "label": "Tawpal diazepam-10",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106808": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106827": {
+            "date_received": "27/10/2026",
+            "postcode": "CH1",
+            "intent": "Diazepam",
+            "label": "martin dow valium",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106795": {
+            "date_received": "27/10/2026",
+            "postcode": "SK4",
+            "intent": "Clonazepam",
+            "label": "Alissa",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Clonazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106778": {
+            "date_received": "27/10/2026",
+            "postcode": "LL29",
+            "intent": "Nictone",
+            "label": "Nictone",
+            "colour": "Yellow",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Relaxed",
+            "major": "Nicotine",
+            "minor": ""
+        }
+    },
+    {
+        "W106819": {
+            "date_received": "27/10/2026",
+            "postcode": "SG4",
+            "intent": "Ecstacy",
+            "label": "Not stated",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Chest pains, Nausea, Vomiting, Memory loss, Depression, Dizziness",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106822": {
+            "date_received": "27/10/2026",
+            "postcode": "KT1",
+            "intent": "Blue punisher ecstasy",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106810": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "2CB",
+            "label": "Not stated",
+            "colour": "Green",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "2C-B",
+            "minor": ""
+        }
+    },
+    {
+        "W106823": {
+            "date_received": "27/10/2026",
+            "postcode": "NW5",
+            "intent": "Diazepan",
+            "label": "Diazepan",
+            "colour": "Green",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam, Promethazine",
+            "minor": ""
+        }
+    },
+    {
+        "W106806": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Brown",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106811": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "Xanax",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106826": {
+            "date_received": "27/10/2026",
+            "postcode": "BN1",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Oral",
+            "effects": "Increased energy, Increased senses",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W076467": {
+            "date_received": "27/10/2026",
+            "postcode": "SA43",
+            "intent": "Gabapentin",
+            "label": "Gabapentin",
+            "colour": "Yellow",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Gabapentin",
+            "minor": ""
+        }
+    },
+    {
+        "W106825": {
+            "date_received": "27/10/2026",
+            "postcode": "NE25",
+            "intent": "MDMA",
+            "label": "MDMA",
+            "colour": "Pink",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106807": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "MDMA Pill",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106805": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Amphetamine, Caffeine",
+            "minor": ""
+        }
+    },
+    {
+        "W106809": {
+            "date_received": "27/10/2026",
+            "postcode": "RM78",
+            "intent": "Pink Cocaine",
+            "label": "Not stated",
+            "colour": "Pink",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine, MDMA",
+            "minor": "2C-B"
+        }
+    },
+    {
+        "W106535": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Methamphetamine",
+            "label": "Ice Ephedrine",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Methamphetamine",
+            "minor": "Amphetamine"
+        }
+    },
+    {
+        "W106536": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Tropacocaine"
+        }
+    },
+    {
+        "W106537": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Crack Cocaine (Bicarb)",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Solid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine, Phenacetin",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W106534": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Heroin",
+            "label": "Grey Sand",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Heroin, Morphine, 6 Monoacetyl, Noscapine, Papaverine, Paracetamol, Thebacon",
+            "minor": ""
+        }
+    },
+    {
+        "W106689": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Ketamine (Shard)",
+            "label": "Ketamine (Shard)",
+            "colour": "Colourless",
+            "form": "Granules",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "000239708": {
+            "date_received": "27/10/2026",
+            "postcode": "Not stated",
+            "intent": "Testosterone Enathate 300mg Quanta Pharmaceuticals",
+            "label": "Testosterone Enathate 300mg Quanta Pharmaceuticals",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Intramuscular",
+            "effects": "Increased energy, Increased confidence, Increased stamina, Increased libido, Increased strength, Other",
+            "major": "Testosterone Enanthate",
+            "minor": ""
+        }
+    },
+    {
+        "000236446": {
+            "date_received": "27/10/2026",
+            "postcode": "NP20",
+            "intent": "Diazepam",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Chlorpheniramine",
+            "minor": ""
+        }
+    },
+    {
+        "W106667": {
+            "date_received": "23/10/2026",
+            "postcode": "EC1",
+            "intent": "Xanax",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106722": {
+            "date_received": "23/10/2026",
+            "postcode": "ST10",
+            "intent": "Diazepam 10mg",
+            "label": "Diazepam 10mg",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106756": {
+            "date_received": "23/10/2026",
+            "postcode": "LS4",
+            "intent": "Daizepam",
+            "label": "Galenika 68364",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106753": {
+            "date_received": "23/10/2026",
+            "postcode": "SK4",
+            "intent": "Diazepam",
+            "label": "accord 2mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106748": {
+            "date_received": "23/10/2026",
+            "postcode": "PO77",
+            "intent": "Cocaine",
+            "label": "Fire coke",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased senses, Increased libido, Empathy",
+            "major": "Cocaine, Phenacetin",
+            "minor": ""
+        }
+    },
+    {
+        "W076468": {
+            "date_received": "23/10/2026",
+            "postcode": "SA15",
+            "intent": "Pregabalin",
+            "label": "Not stated",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "W076469": {
+            "date_received": "23/10/2026",
+            "postcode": "SA15",
+            "intent": "Pregabalin",
+            "label": "pregabalin 120mgs",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Euphoria, Increased confidence, Relaxed, Memory loss, Loss of consciousness",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "W106493": {
+            "date_received": "23/10/2026",
+            "postcode": "BH12",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "3-chloromethcathinone, MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106614": {
+            "date_received": "23/10/2026",
+            "postcode": "E2",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": ""
+        }
+    },
+    {
+        "W106717": {
+            "date_received": "23/10/2026",
+            "postcode": "KA32",
+            "intent": "diazepam 10mg",
+            "label": "galenika 10 diazepam",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Breathlessness",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "000232514": {
+            "date_received": "23/10/2026",
+            "postcode": "SY16",
+            "intent": "ketamine",
+            "label": "ketamine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Increased energy, Depression",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "000237425": {
+            "date_received": "23/10/2026",
+            "postcode": "Not stated",
+            "intent": "Zopiclone",
+            "label": "Zopiclone",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "000237731": {
+            "date_received": "23/10/2026",
+            "postcode": "CF40",
+            "intent": "Valium",
+            "label": "Valium (diazepam 10mg)",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106607": {
+            "date_received": "23/10/2026",
+            "postcode": "E2",
+            "intent": "MDMA",
+            "label": "MDMA",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106711": {
+            "date_received": "23/10/2026",
+            "postcode": "E2",
+            "intent": "Tusi (pink cocaine)",
+            "label": "Not stated",
+            "colour": "Pink",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
+            "minor": "MDMA"
+        }
+    },
+    {
+        "W106611": {
+            "date_received": "23/10/2026",
+            "postcode": "E2",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Pink",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106609": {
+            "date_received": "23/10/2026",
+            "postcode": "E2",
+            "intent": "Ketamine",
+            "label": "ketamine",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106731": {
+            "date_received": "23/10/2026",
+            "postcode": "SP4",
+            "intent": "Zopiclone",
+            "label": "Zopiclone 7.5mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "W106687": {
+            "date_received": "23/10/2026",
+            "postcode": "ML6",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Increased libido",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W106749": {
+            "date_received": "23/10/2026",
+            "postcode": "TW15",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine",
+            "minor": "Amphetamine"
+        }
+    },
+    {
+        "W106713": {
+            "date_received": "22/10/2026",
+            "postcode": "BT41",
+            "intent": "Pink Tuci",
+            "label": "Pink Tuci",
+            "colour": "Pink",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine, MDMA",
+            "minor": "2C-B"
+        }
+    },
+    {
+        "W106730": {
+            "date_received": "22/10/2026",
+            "postcode": "NW10",
+            "intent": "Zolpidem 5mg",
+            "label": "Zolpidem 5mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Zolpidem",
+            "minor": ""
+        }
+    },
+    {
+        "W106725": {
+            "date_received": "22/10/2026",
+            "postcode": "HR11",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Confusion, Depression, Panic attack",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Cocaine, Nor, Tropacocaine"
+        }
+    },
+    {
+        "000237734": {
+            "date_received": "22/10/2026",
+            "postcode": "CF40",
+            "intent": "Alprazolam",
+            "label": "Alprazolam 2mgs",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106663": {
+            "date_received": "22/10/2026",
+            "postcode": "LA1",
+            "intent": "Diazepam bensedin 10mg white",
+            "label": "Galenika bensedin diazepam 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106662": {
+            "date_received": "22/10/2026",
+            "postcode": "LA1",
+            "intent": "Diazepam 10mg accord blue",
+            "label": "Accrord diazepam tablet 10mg",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106666": {
+            "date_received": "22/10/2026",
+            "postcode": "LA1",
+            "intent": "ketamine",
+            "label": "ketamine",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106665": {
+            "date_received": "22/10/2026",
+            "postcode": "LA1",
+            "intent": "Auparin 10mg Diazepam",
+            "label": "Auparin 10mg Diazepam",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106664": {
+            "date_received": "22/10/2026",
+            "postcode": "LA1",
+            "intent": "Diazepam crescent pharma",
+            "label": "diazepam crescent pharma ltd 10mg",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106745": {
+            "date_received": "22/10/2026",
+            "postcode": "NE10",
+            "intent": "Mazza",
+            "label": "Mazza",
+            "colour": "Yellow",
+            "form": "Liquid",
+            "consumption_method": "Vaped",
+            "effects": "Euphoria, Auditory hallucinations, Relaxed, Irregular heartbeat, Nausea, Vomiting, Memory loss, Panic attack",
+            "major": "Nicotine",
+            "minor": ""
+        }
+    },
+    {
+        "W106651": {
+            "date_received": "22/10/2026",
+            "postcode": "FK5",
+            "intent": "ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Relaxed",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106528": {
+            "date_received": "22/10/2026",
+            "postcode": "SN6",
+            "intent": "Xanax",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106530": {
+            "date_received": "22/10/2026",
+            "postcode": "SN6",
+            "intent": "4-aco-dmt",
+            "label": "4-aco-dmt",
+            "colour": "Orange",
+            "form": "Other",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-AcO-DMT",
+            "minor": ""
+        }
+    },
+    {
+        "W106531": {
+            "date_received": "22/10/2026",
+            "postcode": "SN6",
+            "intent": "4-aco-dmt",
+            "label": "4aco-dmt",
+            "colour": "Yellow",
+            "form": "Other",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-AcO-DMT",
+            "minor": ""
+        }
+    },
+    {
+        "W106532": {
+            "date_received": "22/10/2026",
+            "postcode": "SN6",
+            "intent": "lsd",
+            "label": "Not stated",
+            "colour": "Grey",
+            "form": "Blotter Paper",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased senses, Increased stamina, Empathy, Visual hallucinations",
+            "major": "LSD",
+            "minor": ""
+        }
+    },
+    {
+        "W106723": {
+            "date_received": "22/10/2026",
+            "postcode": "CW9",
+            "intent": "Valium",
+            "label": "Martin dow",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106601": {
+            "date_received": "22/10/2026",
+            "postcode": "BD21",
+            "intent": "cRACK",
+            "label": "Crack",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine"
+        }
+    },
+    {
+        "W106685": {
+            "date_received": "22/10/2026",
+            "postcode": "WA15",
+            "intent": "Zopiclone",
+            "label": "Zopiclone",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "W106693": {
+            "date_received": "22/10/2026",
+            "postcode": "LS4",
+            "intent": "MDMA",
+            "label": "Popeye",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106686": {
+            "date_received": "22/10/2026",
+            "postcode": "BN1",
+            "intent": "Diazepam 10mg",
+            "label": "Valium (diazepam) 10mg",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106733": {
+            "date_received": "22/10/2026",
+            "postcode": "AL52",
+            "intent": "Diazepam",
+            "label": "Diazepam",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106726": {
+            "date_received": "22/10/2026",
+            "postcode": "LS12",
+            "intent": "cocaine",
+            "label": "Lv brick",
+            "colour": "White",
+            "form": "Granules",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Increased energy, Insomnia",
+            "major": "Cocaine, Phenacetin",
+            "minor": "Caffeine"
+        }
+    },
+    {
+        "W106628": {
+            "date_received": "22/10/2026",
+            "postcode": "LS4",
+            "intent": "4mmc",
+            "label": "mcat",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased senses, Increased stamina, Increased libido, Agitation, Insomnia",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106650": {
+            "date_received": "22/10/2026",
+            "postcode": "FK5",
+            "intent": "ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Relaxed, No effect",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106545": {
+            "date_received": "21/10/2026",
+            "postcode": "B55",
+            "intent": "Diazepam",
+            "label": "Diazepam",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106550": {
+            "date_received": "21/10/2026",
+            "postcode": "B55",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106467": {
+            "date_received": "21/10/2026",
+            "postcode": "ME10",
+            "intent": "3hhc",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Chloromethcathinone (clephedrone), 4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106511": {
+            "date_received": "21/10/2026",
+            "postcode": "BS25",
+            "intent": "Mephedrone (4mmc)",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106522": {
+            "date_received": "21/10/2026",
+            "postcode": "BS25",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106564": {
+            "date_received": "21/10/2026",
+            "postcode": "S14",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy",
+            "major": "Cocaine",
+            "minor": ""
+        }
+    },
+    {
+        "W106563": {
+            "date_received": "21/10/2026",
+            "postcode": "S14",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "No effect",
+            "major": "Cocaine",
+            "minor": "Tropacocaine"
+        }
+    },
+    {
+        "W106562": {
+            "date_received": "21/10/2026",
+            "postcode": "S14",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine, Cocaine, Nor",
+            "minor": "Benzoylecgonine"
+        }
+    },
+    {
+        "W106471": {
+            "date_received": "21/10/2026",
+            "postcode": "SY35",
+            "intent": "Diazepam 10mg",
+            "label": "Diazepam 10mg bensedin strip",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106470": {
+            "date_received": "21/10/2026",
+            "postcode": "SY35",
+            "intent": "Diazepam 10mg",
+            "label": "Diazepam rat 10 pharm 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106561": {
+            "date_received": "21/10/2026",
+            "postcode": "N4",
+            "intent": "ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Smoked",
+            "effects": "Confusion, Agitation",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106603": {
+            "date_received": "21/10/2026",
+            "postcode": "L8",
+            "intent": "Diazepam (10mg)",
+            "label": "Diazepam (ratiopharm) 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Increased senses, Relaxed, Confusion, Depression, Agression",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106600": {
+            "date_received": "21/10/2026",
+            "postcode": "BS3",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Brown",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106553": {
+            "date_received": "21/10/2026",
+            "postcode": "CO11",
+            "intent": "Diazepam 10mg",
+            "label": "Valium 10mg Martin dow",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106546": {
+            "date_received": "21/10/2026",
+            "postcode": "HG1",
+            "intent": "MDMA Crystal",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106351": {
+            "date_received": "21/10/2026",
+            "postcode": "SG14",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106389": {
+            "date_received": "21/10/2026",
+            "postcode": "PA67",
+            "intent": "Diazepam",
+            "label": "Diazepam 5mg",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Increased confidence",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106473": {
+            "date_received": "21/10/2026",
+            "postcode": "FK7",
+            "intent": "Diazepam",
+            "label": "Diazepam",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106584": {
+            "date_received": "21/10/2026",
+            "postcode": "GL51",
+            "intent": "Meth",
+            "label": "TPS Iran",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Methamphetamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106583": {
+            "date_received": "21/10/2026",
+            "postcode": "GL5",
+            "intent": "Meth",
+            "label": "TPS1",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Methamphetamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106680": {
+            "date_received": "21/10/2026",
+            "postcode": "TW1",
+            "intent": "CBD extract",
+            "label": "Not stated",
+            "colour": "Yellow",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "THC (Tetrahydrocannabinol)",
+            "minor": ""
+        }
+    },
+    {
+        "000236497": {
+            "date_received": "21/10/2026",
+            "postcode": "NP20",
+            "intent": "Cocaine/crack",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Heroin, Paracetamol, Thebacon",
+            "minor": "Morphine, 6 Monoacetyl, Noscapine, Papaverine"
+        }
+    },
+    {
+        "W106642": {
+            "date_received": "21/10/2026",
+            "postcode": "RG2",
+            "intent": "MDMA",
+            "label": "MDMA",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Amphetamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106604": {
+            "date_received": "21/10/2026",
+            "postcode": "BT53",
+            "intent": "Heroin with synthetics",
+            "label": "heroin with synthetics",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Heroin, Medetomidine, Paracetamol",
+            "minor": ""
+        }
+    },
+    {
+        "W106602": {
+            "date_received": "21/10/2026",
+            "postcode": "BT53",
+            "intent": "Lorazepam 2.5mg",
+            "label": "Lorazepam 2.5mg",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Lorazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106466": {
+            "date_received": "21/10/2026",
+            "postcode": "LS8",
+            "intent": "Clonazepam",
+            "label": "Clonazepam",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Increased confidence, Relaxed",
+            "major": "Clonazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106448": {
+            "date_received": "21/10/2026",
+            "postcode": "CA28",
+            "intent": "Zopiclone 10mg",
+            "label": "Zopiclone",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Relaxed",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "W106353": {
+            "date_received": "21/10/2026",
+            "postcode": "S18",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased stamina, Paranoia",
+            "major": "Cocaine, Phenacetin",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W106405": {
+            "date_received": "21/10/2026",
+            "postcode": "EH22",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W076459": {
+            "date_received": "21/10/2026",
+            "postcode": "LN6",
+            "intent": "Ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Relaxed",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106559": {
+            "date_received": "21/10/2026",
+            "postcode": "NE1",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine, Phenacetin",
+            "minor": "Tropacocaine"
+        }
+    },
+    {
+        "W076461": {
+            "date_received": "21/10/2026",
+            "postcode": "LN6",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Brown",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased senses, Increased libido, Empathy, Visual hallucinations, Relaxed",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106581": {
+            "date_received": "21/10/2026",
+            "postcode": "GL51",
+            "intent": "2cb",
+            "label": "tps goomba",
+            "colour": "Orange",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "2C-B",
+            "minor": ""
+        }
+    },
+    {
+        "W106580": {
+            "date_received": "21/10/2026",
+            "postcode": "G74",
+            "intent": "Cannabis",
+            "label": "Purple runtz",
+            "colour": "Brown",
+            "form": "Plant Matter",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Auditory hallucinations, Visual hallucinations, Chest pains, Irregular heartbeat, Confusion, Depression, Loss of consciousness",
+            "major": "Cannabidiol",
+            "minor": ""
+        }
+    },
+    {
+        "000233453": {
+            "date_received": "21/10/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Unable to Identify",
+            "minor": ""
+        }
+    },
+    {
+        "W106548": {
+            "date_received": "21/10/2026",
+            "postcode": "HG1",
+            "intent": "MDMA",
+            "label": "Festival",
+            "colour": "Colourless",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106547": {
+            "date_received": "21/10/2026",
+            "postcode": "HG1",
+            "intent": "MDMA",
+            "label": "pink icecream",
+            "colour": "Pink",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased senses, Irregular heartbeat, Memory loss",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106571": {
+            "date_received": "20/10/2026",
+            "postcode": "LE2",
+            "intent": "THC vape",
+            "label": "Elux legand nic salt grape berry",
+            "colour": "Yellow",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Nicotine",
+            "minor": ""
+        }
+    },
+    {
+        "W106593": {
+            "date_received": "20/10/2026",
+            "postcode": "B12",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Capsule",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Chest pains, Breathlessness",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106572": {
+            "date_received": "20/10/2026",
+            "postcode": "LE2",
+            "intent": "vape",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Nicotine",
+            "minor": ""
+        }
+    },
+    {
+        "W106454": {
+            "date_received": "20/10/2026",
+            "postcode": "AB25",
+            "intent": "Daizepam",
+            "label": "galenika Bensedin",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106589": {
+            "date_received": "20/10/2026",
+            "postcode": "EX5",
+            "intent": "Pregabalin 225mg",
+            "label": "Milpharm pregabalin 225mg",
+            "colour": "Orange",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "W106590": {
+            "date_received": "20/10/2026",
+            "postcode": "EX5",
+            "intent": "Alprazolam 1mg",
+            "label": "Ksalol gelanika alprazolam 1mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106578": {
+            "date_received": "20/10/2026",
+            "postcode": "LE2",
+            "intent": "vape",
+            "label": "Juice classic strawberry",
+            "colour": "Brown",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Nicotine",
+            "minor": ""
+        }
+    },
+    {
+        "W106476": {
+            "date_received": "20/10/2026",
+            "postcode": "HP23",
+            "intent": "4mmc",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "2-Methylmethcathinone (2-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106475": {
+            "date_received": "20/10/2026",
+            "postcode": "HP23",
+            "intent": "4mmc",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106477": {
+            "date_received": "20/10/2026",
+            "postcode": "HP23",
+            "intent": "3mmc",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106478": {
+            "date_received": "20/10/2026",
+            "postcode": "HP23",
+            "intent": "3mmc",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "2-Methylmethcathinone (2-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106479": {
+            "date_received": "20/10/2026",
+            "postcode": "GU8",
+            "intent": "2mg xanax",
+            "label": "2mg xanax",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam, Etizolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106598": {
+            "date_received": "20/10/2026",
+            "postcode": "GU8",
+            "intent": "2mg alprazolam",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "000236157": {
+            "date_received": "20/10/2026",
+            "postcode": "CF65",
+            "intent": "Not stated",
+            "label": "pregabalin",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "W105644": {
+            "date_received": "20/10/2026",
+            "postcode": "MK14",
+            "intent": "met forming (1000mg)",
+            "label": "met forming hydrochloride",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Euphoria",
+            "major": "Metformine",
+            "minor": ""
+        }
+    },
+    {
+        "W106236": {
+            "date_received": "14/10/2026",
+            "postcode": "BS4",
+            "intent": "Oxycontin 80mg",
+            "label": "Mundipharma Oxycontin 80mg",
+            "colour": "Green",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "No effect",
+            "major": "Gabapentin",
+            "minor": ""
+        }
+    },
+    {
+        "000235504": {
+            "date_received": "14/10/2026",
+            "postcode": "NP12",
+            "intent": "Cannabis",
+            "label": "Unknown",
+            "colour": "Green",
+            "form": "Plant Matter",
+            "consumption_method": "Smoked",
+            "effects": "Other",
+            "major": "THC (Tetrahydrocannabinol)",
+            "minor": ""
+        }
+    },
+    {
+        "000238869": {
+            "date_received": "14/10/2026",
+            "postcode": "CF83",
+            "intent": "Suspected Depo Testosterone",
+            "label": "Depo Testosterone Cypionate",
+            "colour": "Yellow",
+            "form": "Liquid",
+            "consumption_method": "Intravenous",
+            "effects": "Other",
+            "major": "Unable to Identify",
+            "minor": "Testosterone Enanthate"
+        }
+    },
+    {
+        "W106296": {
+            "date_received": "14/10/2026",
+            "postcode": "SE8",
+            "intent": "Ketamine",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Increased senses, Empathy, Visual hallucinations, Paranoia, Confusion",
+            "major": "Cocaine, Procaine",
+            "minor": "Benzoylecgonine, Cocaine, Nor"
+        }
+    },
+    {
+        "W106060": {
+            "date_received": "14/10/2026",
+            "postcode": "NP23",
+            "intent": "Diazepam",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed, Memory loss, Confusion, Insomnia, Depression, Loss of consciousness",
+            "major": "Clobromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "000235600": {
+            "date_received": "14/10/2026",
+            "postcode": "NP12",
+            "intent": "Valium",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Other",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "000238546": {
+            "date_received": "14/10/2026",
+            "postcode": "NP44",
+            "intent": "Mounjaro",
+            "label": "Mounjaro",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Subcutaneous",
+            "effects": "Nausea",
+            "major": "No active compound identified",
+            "minor": ""
+        }
+    },
+    {
+        "000238547": {
+            "date_received": "14/10/2026",
+            "postcode": "NP44",
+            "intent": "Wegovy",
+            "label": "Wegovy",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Subcutaneous",
+            "effects": "Nausea, Vomiting",
+            "major": "No active compound identified",
+            "minor": ""
+        }
+    },
+    {
+        "000239707": {
+            "date_received": "14/10/2026",
+            "postcode": "CF83",
+            "intent": "testosterone enathate 300mg",
+            "label": "Quanta pharmaceuticals",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Increased energy, Increased confidence, Increased senses, Increased stamina, Increased libido",
+            "major": "Testosterone Enanthate",
+            "minor": ""
+        }
+    },
+    {
+        "000238871": {
+            "date_received": "14/10/2026",
+            "postcode": "CF83",
+            "intent": "Retatrutide",
+            "label": "retatruide",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "No effect",
+            "major": "No active compound identified",
+            "minor": ""
+        }
+    },
+    {
+        "W106325": {
+            "date_received": "14/10/2026",
+            "postcode": "LL29",
+            "intent": "ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria",
+            "major": "No active compound identified",
+            "minor": ""
+        }
+    },
+    {
+        "W106327": {
+            "date_received": "14/10/2026",
+            "postcode": "LL29",
+            "intent": "Ketamine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria",
+            "major": "No active compound identified",
+            "minor": ""
+        }
+    },
+    {
+        "W106328": {
+            "date_received": "14/10/2026",
+            "postcode": "LL29",
+            "intent": "THC vape",
+            "label": "Vape",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Euphoria",
+            "major": "Cannabidiol, THC (Tetrahydrocannabinol)",
+            "minor": ""
+        }
+    },
+    {
+        "W106387": {
+            "date_received": "14/10/2026",
+            "postcode": "PL43",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Oral",
+            "effects": "Not stated,  ",
+            "major": "THC (Tetrahydrocannabinol)",
+            "minor": "Cannabinol"
+        }
+    },
+    {
+        "W106101": {
+            "date_received": "13/10/2026",
+            "postcode": "CF10",
+            "intent": "Cocaine",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Solid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Tropacocaine, Ecgonine methyl ester, Benzoylecgonine"
+        }
+    },
+    {
+        "100004893": {
+            "date_received": "10/11/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Gabapentin",
+            "minor": ""
+        }
+    },
+    {
+        "100004894": {
+            "date_received": "10/11/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Yellow",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Gabapentin",
+            "minor": ""
+        }
+    },
+    {
+        "100004895": {
+            "date_received": "10/11/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Orange",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Morphine",
+            "minor": ""
+        }
+    },
+    {
+        "100004896": {
+            "date_received": "10/11/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "100004897": {
+            "date_received": "10/11/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "100004898": {
+            "date_received": "10/11/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Gabapentin",
+            "minor": ""
+        }
+    },
+    {
+        "000240429": {
+            "date_received": "03/11/2026",
+            "postcode": "NP20",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased senses, Increased libido, Empathy",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "000240428": {
+            "date_received": "03/11/2026",
+            "postcode": "NP20",
+            "intent": "Pregabalin",
+            "label": "Not stated",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "000240426": {
+            "date_received": "03/11/2026",
+            "postcode": "NP20",
+            "intent": "Crack",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Granules",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine"
+        }
+    },
+    {
+        "000237923": {
+            "date_received": "03/11/2026",
+            "postcode": "CF37",
+            "intent": "Diazepam",
+            "label": "Diazepam",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Other",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "000240413": {
+            "date_received": "03/11/2026",
+            "postcode": "NP20",
+            "intent": "Crack",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Other",
+            "consumption_method": "Smoked",
+            "effects": "Increased energy, Increased confidence, Increased senses",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "000240427": {
+            "date_received": "03/11/2026",
+            "postcode": "NP20",
+            "intent": "Diazepam",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "000240425": {
+            "date_received": "03/11/2026",
+            "postcode": "NP20",
+            "intent": "Diazepam",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106887": {
+            "date_received": "29/10/2026",
+            "postcode": "LS23",
+            "intent": "Cocodamol",
+            "label": "ZAPAIN - Cocodamol 30/500mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Euphoria, Pain relief",
+            "major": "Paracetamol",
+            "minor": "Codeine"
+        }
+    },
+    {
+        "W106880": {
+            "date_received": "29/10/2026",
+            "postcode": "TS01",
+            "intent": "Heroin",
+            "label": "Choc Chip Cream",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Heroin, Morphine, 6 Monoacetyl, Noscapine, Papaverine, Paracetamol, Thebacon",
+            "minor": ""
+        }
+    },
+    {
+        "W106783": {
+            "date_received": "29/10/2026",
+            "postcode": "NP33",
+            "intent": "Temazepam",
+            "label": "Temazepam 20mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Bromazolam, Metonitazene",
+            "minor": ""
+        }
+    },
+    {
+        "W106866": {
+            "date_received": "29/10/2026",
+            "postcode": "HA3",
+            "intent": "Lorazepam",
+            "label": "Lorazepam 2.5mg",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Lorazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106767": {
+            "date_received": "29/10/2026",
+            "postcode": "SG11",
+            "intent": "Heroin",
+            "label": "(In brown rizla)",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Smoked",
+            "effects": "Relaxed",
+            "major": "Caffeine, Heroin, Paracetamol",
+            "minor": "Morphine, 6 Monoacetyl, Papaverine, Thebacon"
+        }
+    },
+    {
+        "W106865": {
+            "date_received": "29/10/2026",
+            "postcode": "HA3",
+            "intent": "Lorazepam",
+            "label": "Lorazepam 2.5mg",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Lorazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106707": {
+            "date_received": "29/10/2026",
+            "postcode": "NG34",
+            "intent": "LSD",
+            "label": "Not stated",
+            "colour": "Black",
+            "form": "Other",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased senses, Visual hallucinations, Insomnia",
+            "major": "LSD",
+            "minor": ""
+        }
+    },
+    {
+        "W106176": {
+            "date_received": "29/10/2026",
+            "postcode": "SW19",
+            "intent": "Shroom Capsule",
+            "label": "Shroom Capsule",
+            "colour": "Grey",
+            "form": "Capsule",
+            "consumption_method": "Oral",
+            "effects": "Increased senses, Empathy, Visual hallucinations, Relaxed",
+            "major": "Psilocin",
+            "minor": ""
+        }
+    },
+    {
+        "W106923": {
+            "date_received": "29/10/2026",
+            "postcode": "CW9",
+            "intent": "Diazepam",
+            "label": "Bensedin",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106924": {
+            "date_received": "29/10/2026",
+            "postcode": "CW9",
+            "intent": "Xanax",
+            "label": "Upjohn 55",
+            "colour": "Pink",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106910": {
+            "date_received": "29/10/2026",
+            "postcode": "BS21",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Green",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W107029": {
+            "date_received": "29/10/2026",
+            "postcode": "NN9",
+            "intent": "Amfexa (Dexamfetamine sulfate)",
+            "label": "Not stated",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Amphetamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106897": {
+            "date_received": "29/10/2026",
+            "postcode": "SE21",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Smoked",
+            "effects": "Increased confidence, Increased senses, Increased libido, Visual hallucinations, Paranoia",
+            "major": "Cocaine, Levamisole",
+            "minor": "Benzoylecgonine, Cocaine, Nor"
+        }
+    },
+    {
+        "W106898": {
+            "date_received": "29/10/2026",
+            "postcode": "SE21",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Increased energy, Increased confidence, Auditory hallucinations, Nosebleeds",
+            "major": "Cocaine, Caffeine, Procaine",
+            "minor": ""
+        }
+    },
+    {
+        "W106877": {
+            "date_received": "29/10/2026",
+            "postcode": "SK6",
+            "intent": "2-CB",
+            "label": "2-CB",
+            "colour": "Pink",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased senses, Auditory hallucinations, Visual hallucinations",
+            "major": "2C-B",
+            "minor": ""
+        }
+    },
+    {
+        "W106955": {
+            "date_received": "29/10/2026",
+            "postcode": "NW10",
+            "intent": "Diazepam",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106875": {
+            "date_received": "29/10/2026",
+            "postcode": "SK6",
+            "intent": "Cocaine",
+            "label": "Cocaine Pure",
+            "colour": "White",
+            "form": "Granules",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased confidence",
+            "major": "Cocaine",
+            "minor": ""
+        }
+    },
+    {
+        "W106879": {
+            "date_received": "29/10/2026",
+            "postcode": "SK6",
+            "intent": "Ecstasy",
+            "label": "Christian Dior 300mg",
+            "colour": "Brown",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased senses, Increased stamina, Increased libido, Empathy",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106874": {
+            "date_received": "29/10/2026",
+            "postcode": "SK6",
+            "intent": "Ketamine",
+            "label": "Ketamine Unicorn Dust",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased confidence, Increased senses, Relaxed",
+            "major": "Ketamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106946": {
+            "date_received": "29/10/2026",
+            "postcode": "BD10",
+            "intent": "MDMA",
+            "label": "Rolex",
+            "colour": "Green",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106932": {
+            "date_received": "29/10/2026",
+            "postcode": "BT42",
+            "intent": "Crystal Meth",
+            "label": "Crystal Meth",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Smoked",
+            "effects": "Increased energy, Increased stamina",
+            "major": "Methamphetamine",
+            "minor": ""
+        }
+    },
+    {
+        "W106987": {
+            "date_received": "29/10/2026",
+            "postcode": "CF24",
+            "intent": "MDMA",
+            "label": "N/A",
+            "colour": "Pink",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": "Ketamine"
+        }
+    },
+    {
+        "W106989": {
+            "date_received": "29/10/2026",
+            "postcode": "SS9",
+            "intent": "Cocaine",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Increased confidence, Increased senses, Visual hallucinations, Paranoia, Confusion, Agitation, Violence, Panic attack, Loss of consciousness, Agression",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W107026": {
+            "date_received": "29/10/2026",
+            "postcode": "WR1",
+            "intent": "Xanax",
+            "label": "Alpraxrt 2mg",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "No effect",
+            "major": "Alprazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W107030": {
+            "date_received": "29/10/2026",
+            "postcode": "CF5",
+            "intent": "MDMA",
+            "label": "MDMA",
+            "colour": "Grey",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Increased energy, Increased senses, Other",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W107006": {
+            "date_received": "29/10/2026",
+            "postcode": "WF4",
+            "intent": "MDMA",
+            "label": "N/A",
+            "colour": "Orange",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Increased confidence, Increased senses, Empathy",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W107007": {
+            "date_received": "29/10/2026",
+            "postcode": "WF4",
+            "intent": "Memantine",
+            "label": "Momentia-10",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Memantine",
+            "minor": ""
+        }
+    },
+    {
+        "W107063": {
+            "date_received": "29/10/2026",
+            "postcode": "WR1",
+            "intent": "MDMA Pill",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W107059": {
+            "date_received": "29/10/2026",
+            "postcode": "WR1",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W107038": {
+            "date_received": "29/10/2026",
+            "postcode": "CF24",
+            "intent": "Spice 'paste'",
+            "label": "Not labelled",
+            "colour": "Colourless",
+            "form": "Solid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMB-PINACA",
+            "minor": "MDMB-INACA"
+        }
+    },
+    {
+        "W106993": {
+            "date_received": "29/10/2026",
+            "postcode": "BT48",
+            "intent": "Diazepam 10mg",
+            "label": "Bensedin Galenika Diazepam 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W107081": {
+            "date_received": "29/10/2026",
+            "postcode": "LS6",
+            "intent": "LSD",
+            "label": "CBZ",
+            "colour": "Red",
+            "form": "Blotter Paper",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "LSD",
+            "minor": ""
+        }
+    },
+    {
+        "W107049": {
+            "date_received": "29/10/2026",
+            "postcode": "SG11",
+            "intent": "Heroin",
+            "label": "In brown rizla originally",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Smoked",
+            "effects": "Relaxed",
+            "major": "Caffeine, Paracetamol, Phenacetin",
+            "minor": "Heroin, Noscapine, Thebacon"
+        }
+    },
+    {
+        "W106973": {
+            "date_received": "29/10/2026",
+            "postcode": "BT61",
+            "intent": "Unsure",
+            "label": "No packaging",
+            "colour": "Orange",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Promethazine",
+            "minor": ""
+        }
+    },
+    {
+        "W107019": {
+            "date_received": "29/10/2026",
+            "postcode": "DY11",
+            "intent": "Heroin",
+            "label": "Heroin",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Intravenous",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Paracetamol",
+            "minor": "Heroin, Morphine, 6 Monoacetyl, Noscapine, Thebacon"
+        }
+    },
+    {
+        "000239581": {
+            "date_received": "29/10/2026",
+            "postcode": "NP23",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "Grey",
+            "form": "Solid",
+            "consumption_method": "Smoked",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Heroin, Morphine, 6 Monoacetyl, Paracetamol, Thebacon",
+            "minor": "Diazepam, Noscapine, Papaverine"
+        }
+    },
+    {
+        "W107033": {
+            "date_received": "29/10/2026",
+            "postcode": "WN34",
+            "intent": "Pregabalin",
+            "label": "Pregabalin",
+            "colour": "Red",
+            "form": "Capsule",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased confidence, Increased senses, Relaxed",
+            "major": "Pregabalin",
+            "minor": ""
+        }
+    },
+    {
+        "W106802": {
+            "date_received": "29/10/2026",
+            "postcode": "NW88",
+            "intent": "No idea found on son",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Tropacocaine"
+        }
+    },
+    {
+        "W107056": {
+            "date_received": "29/10/2026",
+            "postcode": "SE5",
+            "intent": "Pills",
+            "label": "HightimesUK Blue Punisher",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "W106984": {
+            "date_received": "29/10/2026",
+            "postcode": "G41",
+            "intent": "Quetiapine 25mg",
+            "label": "Quetiapine Fumarate 25mg",
+            "colour": "Yellow",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Quetiapine",
+            "minor": ""
+        }
+    },
+    {
+        "W106992": {
+            "date_received": "29/10/2026",
+            "postcode": "BT48",
+            "intent": "Diazepam 10mg",
+            "label": "Bensedin Galenika Diazepam 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106990": {
+            "date_received": "29/10/2026",
+            "postcode": "BT45",
+            "intent": "Diazepam 10mg",
+            "label": "Bensedin Galenika Diazepam 10mg",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Increased confidence, Empathy, Relaxed, Memory loss",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W106791": {
+            "date_received": "29/10/2026",
+            "postcode": "G12",
+            "intent": "LSD",
+            "label": "Tribal 2.0",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "LSD",
+            "minor": ""
+        }
+    },
+    {
+        "W106948": {
+            "date_received": "29/10/2026",
+            "postcode": "NW3",
+            "intent": "MDMA",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Granules",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106944": {
+            "date_received": "29/10/2026",
+            "postcode": "BS1",
+            "intent": "Mephedrone (4-MMC)",
+            "label": "N/A",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106939": {
+            "date_received": "29/10/2026",
+            "postcode": "W8",
+            "intent": "3-MMC",
+            "label": "3-MMC",
+            "colour": "Brown",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased senses, Increased stamina, Increased libido, Empathy, Insomnia",
+            "major": "4-Chloromethcathinone (clephedrone)",
+            "minor": ""
+        }
+    },
+    {
+        "000240104": {
+            "date_received": "29/10/2026",
+            "postcode": "SA1",
+            "intent": "MSJ",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Relaxed",
+            "major": "Ethylbromazolam",
+            "minor": ""
+        }
+    },
+    {
+        "W106855": {
+            "date_received": "29/10/2026",
+            "postcode": "BN2",
+            "intent": "Mephedrone/4-MMC/MKAT",
+            "label": "Mephedrone (pure, dutch) 4MMC",
+            "colour": "Grey",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased senses, Increased libido, Empathy, Relaxed, Irregular heartbeat, Other",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106949": {
+            "date_received": "29/10/2026",
+            "postcode": "NW3",
+            "intent": "2CB",
+            "label": "N/A",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "2C-B",
+            "minor": ""
+        }
+    },
+    {
+        "W106938": {
+            "date_received": "29/10/2026",
+            "postcode": "W8",
+            "intent": "4-MMC",
+            "label": "4-MMC",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Increased energy, Increased senses, Increased stamina, Increased libido, Empathy, Insomnia",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W106854": {
+            "date_received": "29/10/2026",
+            "postcode": "OL11",
+            "intent": "Zopiclone",
+            "label": "Zopiclone",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Increased confidence, Increased stamina, Confusion",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "W107002": {
+            "date_received": "29/10/2026",
+            "postcode": "L24",
+            "intent": "Mephedrone",
+            "label": "2008 Style 4MMC",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": "MDMA"
+        }
+    },
+    {
+        "000239940": {
+            "date_received": "29/10/2026",
+            "postcode": "NP20",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Diazepam, Heroin, Paracetamol, Thebacon",
+            "minor": "Morphine, 6 Monoacetyl, Noscapine, Papaverine"
+        }
+    },
+    {
+        "000239910": {
+            "date_received": "29/10/2026",
+            "postcode": "NP19",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Smoked",
+            "effects": "Euphoria",
+            "major": "Caffeine, Diazepam, Heroin, Paracetamol, Thebacon",
+            "minor": "Morphine, 6 Monoacetyl, Noscapine"
+        }
+    },
+    {
+        "W107053": {
+            "date_received": "29/10/2026",
+            "postcode": "S40",
+            "intent": "Cocaine",
+            "label": "Cocaine",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Snort / Sniff",
+            "effects": "Euphoria, Increased energy, Increased confidence, Increased senses, Increased stamina, Increased libido, Nosebleeds, Paranoia, Agitation, Insomnia",
+            "major": "Cocaine",
+            "minor": ""
+        }
+    },
+    {
+        "W107009": {
+            "date_received": "29/10/2026",
+            "postcode": "NW5",
+            "intent": "MCAT",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine",
+            "minor": ""
+        }
+    },
+    {
+        "000237560": {
+            "date_received": "29/10/2026",
+            "postcode": "CF47",
+            "intent": "Cocaine",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Cocaine",
+            "minor": "Benzoylecgonine, Ecgonine methyl ester"
+        }
+    },
+    {
+        "W107078": {
+            "date_received": "29/10/2026",
+            "postcode": "LS6",
+            "intent": "MDMA",
+            "label": "Champagne",
+            "colour": "Brown",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC), MDMA",
+            "minor": ""
+        }
+    },
+    {
+        "100004889": {
+            "date_received": "29/10/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Green",
+            "form": "Capsule",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Tramadol",
+            "minor": ""
+        }
+    },
+    {
+        "100004890": {
+            "date_received": "29/10/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Tapentadol",
+            "minor": ""
+        }
+    },
+    {
+        "100004891": {
+            "date_received": "29/10/2026",
+            "postcode": "Not stated",
+            "intent": "Not stated",
+            "label": "Not stated",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Zopiclone",
+            "minor": ""
+        }
+    },
+    {
+        "000237737": {
+            "date_received": "29/10/2026",
+            "postcode": "CF40",
+            "intent": "Heroin",
+            "label": "Not stated",
+            "colour": "Brown",
+            "form": "Solid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Morphine, 6 Monoacetyl, Paracetamol",
+            "minor": "Heroin, Noscapine, Papaverine, Thebacon"
+        }
+    },
+    {
+        "W107062": {
+            "date_received": "29/10/2026",
+            "postcode": "WR1",
+            "intent": "LSD",
+            "label": "Not stated",
+            "colour": "Colourless",
+            "form": "Liquid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "LSD",
+            "minor": ""
+        }
+    },
+    {
+        "W107079": {
+            "date_received": "29/10/2026",
+            "postcode": "LS6",
+            "intent": "Amphetamine",
+            "label": "CB-AA",
+            "colour": "White",
+            "form": "Solid",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Amphetamine",
+            "minor": "4-Methylmethcathinone (Mephedrone; 4-MMC)"
+        }
+    },
+    {
+        "000234259": {
+            "date_received": "29/10/2026",
+            "postcode": "NP20",
+            "intent": "Xanax",
+            "label": "No label",
+            "colour": "White",
+            "form": "Tablet",
+            "consumption_method": "Oral",
+            "effects": "Euphoria, Relaxed",
+            "major": "Diazepam",
+            "minor": ""
+        }
+    },
+    {
+        "W107010": {
+            "date_received": "29/10/2026",
+            "postcode": "NW5",
+            "intent": "Pink meth",
+            "label": "Not stated",
+            "colour": "Pink",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "4-Methylmethcathinone (Mephedrone; 4-MMC)",
+            "minor": ""
+        }
+    },
+    {
+        "W076466": {
+            "date_received": "27/10/2026",
+            "postcode": "LL14",
+            "intent": "Diazepam",
+            "label": "N/A",
+            "colour": "Blue",
+            "form": "Tablet",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ethylbromazolam, Promethazine",
+            "minor": ""
+        }
+    },
+    {
+        "W106533": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Heroin",
+            "label": "Choc Chip",
+            "colour": "Brown",
+            "form": "Powder",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Caffeine, Heroin, Morphine, 6 Monoacetyl, Noscapine, Papaverine, Paracetamol, Thebacon",
+            "minor": ""
+        }
+    },
+    {
+        "W106688": {
+            "date_received": "27/10/2026",
+            "postcode": "TS01",
+            "intent": "Ketamine (Rock Crystal)",
+            "label": "Ketamine (Rock Crystal)",
+            "colour": "White",
+            "form": "Crystalline",
+            "consumption_method": "Not stated",
+            "effects": "Not stated,  ",
+            "major": "Ketamine",
             "minor": ""
         }
     }
