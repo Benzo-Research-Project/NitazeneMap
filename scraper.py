@@ -10,6 +10,7 @@ from selenium.common.exceptions import TimeoutException, StaleElementReferenceEx
 from bs4 import BeautifulSoup
 import json
 import re
+import math
 # Other imports
 from argparse import ArgumentParser
 import yaml
@@ -122,6 +123,21 @@ def scrape(num_pages, current_page, url="https://wedinos.wales/sample/"): # old:
     driver.quit()
     return all_pages
 
+def get_area_approx(bad_postcode):
+    match = re.match(r'^([A-Z]{1,2})', bad_postcode.strip().upper())
+    if not match:
+        return 0, 0
+    area = match.group(1)
+
+    df = nomi._data
+    area_df = df[df['postal_code'].str.match(rf'^{area}\d', na=False)]
+
+    if area_df.empty:
+        return 0, 0
+
+    lat, long = round(area_df['latitude'].mean(), 5), round(area_df['longitude'].mean(), 5)
+    return lat, long
+
 def parse(all_pages, join, save_data=save_data):
     all_alerts = []
     dates = []
@@ -197,11 +213,13 @@ def getFilteredDataframe(all_alerts, component_type, daterange='', intent_only=F
             # Filtering by substrings
             if (intent_only==False and any(substring in intentcontentString for substring in substring_list)) or (intent_only==True and any(substring in intentString for substring in substring_list)):
                 try:
-                    if str(nomi.query_postal_code(alert[i]['postcode'])['latitude']) != 'nan':
+                    if str(nomi.query_postal_code(alert[i]['postcode'])['latitude']).lower() != 'nan':
                         lat, long = float(nomi.query_postal_code(alert[i]['postcode'])['latitude']), float(nomi.query_postal_code(alert[i]['postcode'])['longitude'])
                     else:
                         pcode = alert[i]['postcode'][:3]
                         lat, long = float(nomi.query_postal_code(pcode)['latitude']), float(nomi.query_postal_code(pcode)['longitude'])
+                        if math.isnan(lat) or math.isnan(long):
+                            lat, long = get_area_approx(alert[i]['postcode'])
                 except:
                     print(f"Error with postcode {alert[i]['postcode']}, using default coordinates.")
                     lat, long = 0, 0 # Alternative if this messes up the map: Default to London coordinates if postcode lookup fails 51.509865, -0.118092

@@ -212,7 +212,7 @@ W048140,2024-02-05,HS1,Alprazolam,Not Stated,White,Tablet,Not Stated,Not Stated,
 W048133,2024-02-05,PR25,Diazepam,martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.6979,-2.6876
 W048123,2024-02-05,SK11,Diazepam,Accord,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,53.229638461538464,-2.14891923076923
 W048132,2024-02-05,SE15,Valium,Diazepam,White,Tablet,Oral,"Paranoia, Agitation",Bromazolam,,51.470175,-0.060325
-W048130,2024-02-05,NK8,Xanax,Not Stated,White,Tablet,Not Stated,Not Stated,Bromazolam,,,
+W048130,2024-02-05,NK8,Xanax,Not Stated,White,Tablet,Not Stated,Not Stated,Bromazolam,,0,0
 W048152,2024-02-05,BH9,Diazepam,Bensedin Galenika Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,50.7497,-1.8734
 W048094,2024-02-05,CF35,Diazepam,Diazepam,White,Tablet,Oral,"Relaxed, Nausea, Paranoia",Diazepam,,51.518684615384615,-3.5275461538461537
 W048124,2024-02-05,AL1,Xanax,Red Devil Xanax,Red,Tablet,Not Stated,Not Stated,Bromazolam,Caffeine,51.75,-0.3333
@@ -257,12 +257,12 @@ W048322,2024-02-09,SK23,Alprazolam,Xanax,White,Tablet,Not Stated,Not Stated,"Bro
 W048323,2024-02-09,SK23,Alprazolam,Xanax,White,Tablet,Not Stated,Not Stated,Bromazolam,,53.33156666666667,-1.9448333333333336
 W048298,2024-02-09,DH6,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,54.75197222222222,-1.4842055555555556
 W048361,2024-02-13,CF63,Diazepam,Bensedin 10mg,White,Tablet,Oral,"Empathy, Relaxed",Diazepam,,51.4172,-3.2614
-W048227,2024-02-13,N419,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,Bromazolam,,,
-W048229,2024-02-13,W41P,Xanax,Xanax,White,Solid,Not Stated,Not Stated,Bromazolam,,,
-W048225,2024-02-13,England,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,Bromazolam,,,
-W048228,2024-02-13,W4IP,Xanax,Xanax,,Array,Not Stated,Not Stated,Bromazolam,,,
+W048227,2024-02-13,N419,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.58307,-0.11961
+W048229,2024-02-13,W41P,Xanax,Xanax,White,Solid,Not Stated,Not Stated,Bromazolam,,51.50726,-0.2037
+W048225,2024-02-13,England,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.69058,-0.08817
+W048228,2024-02-13,W4IP,Xanax,Xanax,,Array,Not Stated,Not Stated,Bromazolam,,51.50726,-0.2037
 W048360,2024-02-13,CF63,Clonazepam,Rivotrol 2mg,White,Tablet,Oral,"Empathy, Relaxed",Clonazepam,,51.4172,-3.2614
-W048241,2024-02-13,W41P,Alprazolam,Alprazolam/Ksalol,Blue,Array,Not Stated,Not Stated,Bromazolam,,,
+W048241,2024-02-13,W41P,Alprazolam,Alprazolam/Ksalol,Blue,Array,Not Stated,Not Stated,Bromazolam,,51.50726,-0.2037
 W048330,2024-02-13,BT36,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.675533333333334,-5.9483
 W048331,2024-02-13,BT36,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.675533333333334,-5.9483
 W048376,2024-02-13,BT35,Diazepam,Bensedin Galenika Diazepam,White,Tablet,Not Stated,Relaxed,Diazepam,,54.17227142857143,-6.455271428571429
@@ -338,10 +338,10 @@ W048672,2024-02-20,TQ12,Diazepam,Martin Dow Valium (Diazepam),Blue,Tablet,Not St
 W048674,2024-02-20,TW1,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,51.4454,-0.3297
 W048663,2024-02-20,EX23,Lorazepam,Indian Lorazepam,White,Tablet,Oral,"Euphoria, Increased Confidence, Enhanced Senses, Relaxed",Lorazepam,,50.81068285714286,-4.493794285714286
 W048611,2024-02-20,E2,Valium,Valium/Diazepam,Blue,Tablet,Oral,"Relaxed, Loss of consciousness, Tiredness",Diazepam,,51.5386,-0.055525
-W048456,2024-02-20,AB4,Diazepam,MSJ,Green,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Enhanced Senses, Increased Stamina, Increased Libido, Increased Strength, Empathy, Visual Hallucinations, Relaxed, Memory Loss, Paranoia, Confusion, Panic Attack, Violence/Aggression, Depression",Diazepam,,,
+W048456,2024-02-20,AB4,Diazepam,MSJ,Green,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Enhanced Senses, Increased Stamina, Increased Libido, Increased Strength, Empathy, Visual Hallucinations, Relaxed, Memory Loss, Paranoia, Confusion, Panic Attack, Violence/Aggression, Depression",Diazepam,,57.33961,-2.56026
 000232590,2024-02-20,SA1,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.633979999999994,-3.94848
 W048303,2024-02-20,SA1,Valium MSJ,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.633979999999994,-3.94848
-W048485,2024-02-20,EA11,Valium,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W048485,2024-02-20,EA11,Valium,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W048632,2024-02-20,WN8,Diazepam/Valium,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.5623,-2.7659875
 W048764,2024-02-27,WR13,clonazepam,Rivotril,White,Tablet,Not Stated,Not Stated,Clonazepam,,52.09508421052632,-2.3295421052631577
 000235165,2024-02-27,CF83,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,Ketamine,51.59288333333333,-3.2333833333333337
@@ -605,7 +605,7 @@ W049597,2024-03-25,CF72,Diazepam,Diazepam,White,Tablet,Oral,Relaxed,Diazepam,,51
 W049634,2024-03-25,EX1,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Phenazepam,,50.7401,-3.467
 W049615,2024-03-25,SL6,Alprazolam,Galenika Ksalol Alprazolam,Blue,Tablet,Oral,"Increased Confidence, Relaxed",Alprazolam,,51.524325,-0.729595
 W049563,2024-03-26,SK23,Diazepam,Galenika Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,53.33156666666667,-1.9448333333333336
-W049630,2024-03-26,CN72,Diazepam,Valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W049630,2024-03-26,CN72,Diazepam,Valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W049663,2024-03-26,NR31,Diazepam,Diazepam MSJ,Blue,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss",No Active Component Identified,,52.572785714285715,1.7042857142857142
 000232933,2024-03-26,CF47,Valium,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.7479,-3.3778
 W049539,2024-03-26,CF36,Diazepam,Bensedin Diazepam,White,Tablet,Oral,No Effect,Diazepam,,51.48453333333333,-3.6951
@@ -638,7 +638,7 @@ W049809,2024-03-28,S41,Diazepam,Diazepam,"White, Blue",Tablet,Not Stated,Not Sta
 W049819,2024-03-28,SG19,Xanax,Not Stated,White,Tablet,Not Stated,Not Stated,Bromazolam,Tramadol,52.137609999999995,-0.188005
 W049551,2024-03-28,ME12,Diazepam,Diazepam PPM Laboratories,Blue,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Empathy, Relaxed, Chest Pains, Irregular Heartbeat, Paranoia, Memory Loss, Confusion, Loss of consciousness, Agitation, Insomnia",Diazepam,,51.41452857142857,0.8513999999999999
 W049552,2024-03-28,ME12,Diazepam,Accord,Blue,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Empathy, Auditory Hallucinations, Visual Hallucinations, Relaxed, Chest Pains, Irregular Heartbeat, Paranoia, Memory Loss, Confusion, Panic Attack, Agitation, Violence/Aggression, Insomnia, Depression, Suicidal Ideation",Bromazolam,,51.41452857142857,0.8513999999999999
-W049554,2024-03-28,MKE12,Lorazepam,Mersi Merlopam,Orange,Tablet,Oral,"Increased Energy, Empathy, Visual Hallucinations, Relaxed, Chest Pains, Irregular Heartbeat, Confusion, Agitation, Depression",Lorazepam,,,
+W049554,2024-03-28,MKE12,Lorazepam,Mersi Merlopam,Orange,Tablet,Oral,"Increased Energy, Empathy, Visual Hallucinations, Relaxed, Chest Pains, Irregular Heartbeat, Confusion, Agitation, Depression",Lorazepam,,52.07077,-0.66179
 W049916,2024-03-28,SW11,Xanax,Not Stated,White,Tablet,Oral,Relaxed,"Etizolam, Ketamine",,51.469166666666666,-0.1619333333333333
 W049913,2024-03-28,SW11,Ksalol,Galenika,Blue,Tablet,Oral,"Increased Confidence, Relaxed",Alprazolam,,51.469166666666666,-0.1619333333333333
 W049914,2024-03-28,SW11,Alprazolam,Not Stated,White,Tablet,Oral,"Irregular Heartbeat, Nausea, Memory Loss, Confusion",Bromazolam,,51.469166666666666,-0.1619333333333333
@@ -913,7 +913,7 @@ W051409,2024-05-10,EH14,Clorazepam,Rivotril Galenika 2mg (klonazepam),White,Tabl
 W051489,2024-05-10,AB42,Diazepam,MSJ,Blue,Tablet,Oral,No Effect,Bromazolam,,57.48231142857143,-1.924825714285714
 W051455,2024-05-10,KY12,Mirtazapine,Not Stated,Pink,Tablet,Oral,Relaxed,Mirtazapine,,56.087095,-3.539235
 W051535,2024-05-10,LS10,Alprazolam,Alprazolam,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,53.7496,-1.5494
-W051405,2024-05-10,EF11,Bensidin- Diazepam,Bensidin,White,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed, Memory Loss",Diazepam,,,
+W051405,2024-05-10,EF11,Bensidin- Diazepam,Bensidin,White,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed, Memory Loss",Diazepam,,0,0
 W051617,2024-05-10,BN1,Alprazolam,Ksalol Wispa,"White, Blue",Tablet,Oral,No Effect,Alprazolam,,50.8614,-0.1204166666666666
 W051672,2024-05-10,SA73,Lorazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.719835714285715,-4.983364285714286
 W051654,2024-05-10,EH65,Diazepam,Diazepam Loghman,Blue,Tablet,Not Stated,Not Stated,Diazepam,,55.9617,-3.1844
@@ -1017,8 +1017,8 @@ W052062,2024-05-21,HU4,Diazepam,Bensedin Galenika Diazepam,White,Tablet,Not Stat
 W051906,2024-05-21,YO11,Alprazolam,Xanax,White,Tablet,Oral,"Empathy, Relaxed, Irregular Heartbeat, Memory Loss, Loss of consciousness",No Active Component Identified,,54.23711428571429,-0.3853571428571428
 W051907,2024-05-21,YO11,Diazepam,Actavis Diazepam,Blue,Tablet,Oral,"Euphoria, Empathy, Relaxed, Memory Loss, Confusion",Bromazolam,,54.23711428571429,-0.3853571428571428
 W051911,2024-05-21,YO11,Diazepam,Watson Pharma Diazepam,Blue,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed, Breathlesness, Confusion, Loss of consciousness",Bromazolam,,54.23711428571429,-0.3853571428571428
-W052066,2024-05-21,G7,Valium (Diazepam),Valium,Blue,Tablet,Oral,Relaxed,Diazepam,,,
-W052067,2024-05-21,G7,Diazepam,Diazepam (Galenika Bensedin),"White, Blue",Tablet,Oral,Relaxed,"Metonitazene, Bromazolam",,,
+W052066,2024-05-21,G7,Valium (Diazepam),Valium,Blue,Tablet,Oral,Relaxed,Diazepam,,55.94832,-4.39039
+W052067,2024-05-21,G7,Diazepam,Diazepam (Galenika Bensedin),"White, Blue",Tablet,Oral,Relaxed,"Metonitazene, Bromazolam",,55.94832,-4.39039
 W051992,2024-05-21,GL53,Diazepam,Bensedin Galenika Diazepam,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.8192,-2.05427
 W051912,2024-05-21,YO11,Xanax,Not Stated,White,Tablet,Oral,No Effect,Alprazolam,,54.23711428571429,-0.3853571428571428
 W052187,2024-05-24,CF72,Diazepam,MSJ,,Tablet,Oral,"Euphoria, Increased Libido, Auditory Hallucinations, Confusion",Bromazolam,,51.530146153846154,-3.408415384615384
@@ -1156,7 +1156,7 @@ W052938,2024-06-11,SA1,Clonazepam,Bensedin,White,Tablet,Oral,"Euphoria, Increase
 W052879,2024-06-11,CV32,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Phenacetin,,52.303333333333335,-1.5231666666666666
 W052871,2024-06-11,GU7,Diazepam,Dizpam Diazepam,"White, Brown",Tablet,Not Stated,Not Stated,Diazepam,,51.1846,-0.6173
 W052946,2024-06-18,CF23,Diazepam,Not Stated,Blue,Tablet,Oral,"Relaxed, Breathlesness, Paranoia, Memory Loss, Confusion, Loss of consciousness, Insomnia, Suicidal Ideation, Depression",Bromazolam,,51.5144,-3.1545
-W052835,2024-06-18,CN8,Diazepam,Not Stated,Blue,Tablet,Oral,No Effect,"Bromazolam, Metonitazene",,,
+W052835,2024-06-18,CN8,Diazepam,Not Stated,Blue,Tablet,Oral,No Effect,"Bromazolam, Metonitazene",,0,0
 W052977,2024-06-18,SL7,Diazepam,Dizpam,"White, Blue",Tablet,Not Stated,Not Stated,Diazepam,,51.5658,-0.78258
 W052945,2024-06-18,SW17,Diazepam,Galenika Bensedin,White,Solid,Not Stated,Not Stated,No Active Component Identified,,51.4307,-0.1647
 W052899,2024-06-18,M44,Diazepam,Dizpam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.4425,-2.4232
@@ -1170,7 +1170,7 @@ W052982,2024-06-18,SA1,MSJ,Not Stated,Yellow,Tablet,Not Stated,Not Stated,Diazep
 W053165,2024-06-18,SE15,Diazepam,Diazepam Accord,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.470175,-0.060325
 W053005,2024-06-18,NN5,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,52.242575,-0.93795
 W053006,2024-06-18,NN5,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,52.242575,-0.93795
-W053164,2024-06-18,G6,Xanax,Not Stated,Green,Tablet,Oral,"Relaxed, Memory Loss, Confusion","Bromazolam, Desalkyligidazepam",,,
+W053164,2024-06-18,G6,Xanax,Not Stated,Green,Tablet,Oral,"Relaxed, Memory Loss, Confusion","Bromazolam, Desalkyligidazepam",,55.94832,-4.39039
 W053297,2024-06-18,CH1,Diazepam,Neurovision Dizpam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.2239,-2.9434428571428577
 W053244,2024-06-18,M14,Valium Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.4482,-2.2257
 W053242,2024-06-18,M14,Clonazepam,Elikem Nozim,Blue,Tablet,Not Stated,Not Stated,Clonazepam,,53.4482,-2.2257
@@ -1215,7 +1215,7 @@ W053529,2024-07-02,BT47,MSJ,MSJ,White,Solid,Not Stated,Not Stated,Bromazolam,,54
 W053371,2024-07-02,ML6,Diazepam,Diazepam,White,Tablet,Oral,"Relaxed, Irregular Heartbeat",Bromazolam,,55.876992307692305,-3.925407692307692
 W053495,2024-07-02,EH16,Diazepam,Diazepam,White,Tablet,Oral,"Array, Visual Hallucinations, Relaxed, Nausea, Loss of consciousness, Agitation, Violence/Aggression",Diazepam,,55.92249999999999,-3.1511333333333336
 W053578,2024-07-02,FK10,Valium,Roche,White,Tablet,Oral,"Increased Confidence, Empathy, Memory Loss, Violence/Aggression",Etizolam,,56.10687777777778,-3.7534
-100003598,2024-07-02,LI14,Diazepam,Not Stated,White,Tablet,Oral,"Euphoria, Relaxed","Bromazolam, Metonitazene",,,
+100003598,2024-07-02,LI14,Diazepam,Not Stated,White,Tablet,Oral,"Euphoria, Relaxed","Bromazolam, Metonitazene",,0,0
 W053441,2024-07-02,ML3,Valium,Not Stated,White,Tablet,Not Stated,Not Stated,Desalkyligidazepam,,55.76254285714286,-4.045457142857143
 W053588,2024-07-02,PO12,Diazepam,Not Stated,White,Tablet,Not Stated,"Increased Confidence, Empathy, Relaxed, Nausea, Memory Loss",Diazepam,,50.79176666666667,-1.1393666666666666
 W053695,2024-07-02,LL31,Diazepam,Diazepam,White,Tablet,Not Stated,Relaxed,Diazepam,,53.29415,-3.81595
@@ -1224,7 +1224,7 @@ W053690,2024-07-02,B31,Diazepam,Diazepam Bensedin,White,Tablet,Not Stated,Not St
 W053738,2024-07-02,SW10,Alprazolam,Galenika Ksalol,"White, Blue",Tablet,Not Stated,Not Stated,Alprazolam,,51.4876,-0.1694
 W053688,2024-07-02,W7,Diazepam,Not Stated,Blue,Tablet,Oral,Relaxed,Diclazepam,,51.5118,-0.3358999999999999
 W053737,2024-07-02,SW10,Clonazepam,Galenika Rivotril,White,Tablet,Not Stated,Not Stated,Clonazepam,,51.4876,-0.1694
-W053736,2024-07-02,SSW10,Alprazolam,Galenika Ksalol,White,Tablet,Oral,Relaxed,Bromazolam,,,
+W053736,2024-07-02,SSW10,Alprazolam,Galenika Ksalol,White,Tablet,Oral,Relaxed,Bromazolam,,51.56461,0.61297
 W053689,2024-07-02,W7,Clonazepam,Not Stated,White,Tablet,Oral,Relaxed,Clonazepam,,51.5118,-0.3358999999999999
 W053609,2024-07-02,BN3,Xanax,Xanax,White,Array,Not Stated,Not Stated,Bromazolam,,50.836725,-0.179625
 000233584,2024-07-02,NP20,Valium,Not Stated,White,Tablet,Oral,Not Stated,Diazepam,,51.5877,-2.9984
@@ -1353,7 +1353,7 @@ W054079,2024-07-16,EH8,Diazepam,Not Stated,White,Tablet,Oral,"Relaxed, Memory Lo
 W054135,2024-07-16,BS23,Xanax bar,Not Stated,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.33485,-2.9787
 000039708,2024-07-16,LL49,Diazepam,Diazepam,Blue,Tablet,Oral,"Euphoria, Visual Hallucinations, Chest Pains, Irregular Heartbeat, Nausea, Paranoia",Bromazolam,,52.942910000000005,-4.16
 W054090,2024-07-16,BN21,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,50.7687,0.2845
-W054081,2024-07-16,S56T,Diazepam,Diazepam,"Purple, Blue",Tablet,Not Stated,Not Stated,"Bromazolam, Metonitazene",,,
+W054081,2024-07-16,S56T,Diazepam,Diazepam,"Purple, Blue",Tablet,Not Stated,Not Stated,"Bromazolam, Metonitazene",,53.36415,-1.37866
 W054024,2024-07-16,EH3,Diazepam,Roche,White,Tablet,Not Stated,Not Stated,Etizolam,,55.9521,-3.1965
 W054306,2024-07-22,BN29,Diazepam,Hemofarm Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,50.823825,-0.082825
 W054123,2024-07-22,CF62,Valium,Not Stated,Blue,Tablet,Oral,"Relaxed, Memory Loss","Bromazolam, Metonitazene",,51.4027,-3.37145
@@ -1459,14 +1459,14 @@ W054480,2024-07-29,NE15,Diazepam,Diazepam Bensedin,White,Tablet,Not Stated,"Incr
 W054362,2024-07-29,TN40,Etizolam,Not Stated,"Pink, Red",Tablet,Not Stated,Not Stated,Bromazolam,,50.8502,0.471
 W054484,2024-07-29,ML3,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Bromazolam,,55.76254285714286,-4.045457142857143
 W054000,2024-07-29,BS28,Alprazolam,Xanax,White,Tablet,Oral,Relaxed,Bromazolam,,51.22654285714286,-2.811271428571428
-W054316,2024-07-29,SX7,Benzo?,WB,White,Tablet,Not Stated,Not Stated,Paracetamol,,,
+W054316,2024-07-29,SX7,Benzo?,WB,White,Tablet,Not Stated,Not Stated,Paracetamol,,0,0
 000231944,2024-07-29,SY16,Valium,Valium,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,52.50787647058824,-3.3015823529411765
-W054315,2024-07-29,SX7,Valium,Roche,White,Tablet,Not Stated,Not Stated,Nitrazepam,,,
+W054315,2024-07-29,SX7,Valium,Roche,White,Tablet,Not Stated,Not Stated,Nitrazepam,,0,0
 000035941,2024-07-29,SY16,Valium,Valium,Blue,Tablet,Oral,Not Stated,Bromazolam,,52.50787647058824,-3.3015823529411765
 W054471,2024-07-29,WV6,Diazepam,Diazepam Accord,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.59424545454545,-2.2206454545454544
 W054548,2024-07-29,M25,Bensedin Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,53.5333,-2.2833
 W054580,2024-07-29,RG23,Diazepam,Galenika Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,51.25,-1.1884
-W054317,2024-07-29,SX7,Valium,Roche,White,Tablet,Not Stated,Not Stated,Mepheridine,,,
+W054317,2024-07-29,SX7,Valium,Roche,White,Tablet,Not Stated,Not Stated,Mepheridine,,0,0
 W054546,2024-08-01,B26,Alprazolam/Xanax,Teva alpraozlam,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,52.45953333333333,-1.7873333333333334
 000230742,2024-08-01,CF31,Valium,Diazepam,Blue,Tablet,Oral,No Effect,Bromazolam,,51.507666666666665,-3.577733333333333
 W054631,2024-08-01,CH4,Clonazepam,Elikem,Blue,Tablet,Oral,"Relaxed, Memory Loss, Confusion, Loss of consciousness, Tiredness",Clonazepam,,53.15806666666666,-2.9534749999999996
@@ -1477,7 +1477,7 @@ W054668,2024-08-01,BR7,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diaz
 W054637,2024-08-01,SA11,Benzodiazepine,Not Stated,Blue,Tablet,Oral,"Increased Strength, Paranoia, Memory Loss, Confusion, Violence/Aggression, Depression",Bromazolam,,51.70800714285714,-3.6944071428571426
 W054714,2024-08-01,L24,diazepam,neurovision,White,Tablet,Oral,"Increased Confidence, Relaxed, Breathlesness",Diazepam,,53.3407,-2.841
 W054617,2024-08-01,WF4,Rivotril Clonazepam,Rivotril,White,Tablet,Oral,"Increased Confidence, Relaxed",Clonazepam,,53.638326666666664,-1.5293733333333333
-W054700,2024-08-01,CK10,Valium,Roche,Blue,Tablet,Oral,"Increased Confidence, Increased Energy",Etizolam,,,
+W054700,2024-08-01,CK10,Valium,Roche,Blue,Tablet,Oral,"Increased Confidence, Increased Energy",Etizolam,,0,0
 W054577,2024-08-05,MK13,Diazepam,Diazepam,White,Tablet,Oral,"Relaxed, Memory Loss, Violence/Aggression",No Active Component Identified,,52.0486,-0.7877
 W054859,2024-08-05,AB42,Xanax bar,Not Stated,Green,Tablet,Oral,"Increased Confidence, Empathy, Relaxed",Bromazolam,,57.48231142857143,-1.924825714285714
 W054583,2024-08-05,G46,Diazepam,Diazepam (Accord),Blue,Tablet,Not Stated,Not Stated,Bromazolam,,55.8037,-4.2949
@@ -1606,7 +1606,7 @@ W055745,2024-08-20,SE17,Alprazolam,RLAM 1MG,White,Tablet,Oral,No Effect,Alprazol
 W057117,2024-08-23,NW11,Diazepam,Diazepam,Blue,Tablet,Oral,Relaxed,Bromazolam,Flubromazolam,51.578133333333334,-0.1980499999999999
 W056945,2024-08-23,LA13,Clonazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.11367142857143,-3.193485714285714
 W056913,2024-08-23,RG31,Valium,Valium Diazepam Martin Dow ,Blue,Tablet,Oral,Relaxed,Diazepam,,51.4513,-1.046266666666667
-W056950,2024-08-23,YP10,Diazepam,Martin dow Valium 10mg,"Blue, Blue",Tablet,Not Stated,Not Stated,Diazepam,,,
+W056950,2024-08-23,YP10,Diazepam,Martin dow Valium 10mg,"Blue, Blue",Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W056906,2024-08-23,CW3A,Clonazepam,Rnaze-2 Clonazepam 2mg,White,Tablet,Oral,Relaxed,Clonazepam,,53.000058333333335,-2.401483333333333
 W056900,2024-08-23,ML3,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,55.76254285714286,-4.045457142857143
 W056927,2024-08-23,CM16,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,51.70625555555556,0.1061333333333333
@@ -1625,13 +1625,13 @@ W057051,2024-08-23,LE11,Bensedin Diazepam ,Bensedin Diazepam,White,Tablet,Oral,N
 000043258,2024-08-23,CF63,Valium,Diazepam 10mg,Blue,Tablet,Oral,Relaxed,Bromazolam,,51.4172,-3.2614
 000234561,2024-08-23,CF14,Valium,Not Stated,Blue,Tablet,Not Stated,"Euphoria, Increased Energy, Increased Stamina, Confusion, Violence/Aggression",Bromazolam,,51.5199,-3.204
 W057049,2024-08-23,NP20,Clonazepam,Clonazapam,Blue,Tablet,Oral,"Enhanced Senses, Empathy, Breathlesness, Irregular Heartbeat, Nausea, Memory Loss","Clonazepam, Diazepam",Ketamine,51.5877,-2.9984
-W057128,2024-08-28,MP12,Xanax,Alprazolam,Blue,Tablet,Oral,No Effect,Alprazolam,,,
+W057128,2024-08-28,MP12,Xanax,Alprazolam,Blue,Tablet,Oral,No Effect,Alprazolam,,0,0
 W057142,2024-08-28,M14,Alprazolam (xanax),Pharmacetical Alprazolam,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.4482,-2.2257
 W054645,2024-08-28,M19,Alprazolam,Alprazolam R-lam,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.4327,-2.1997
 W057112,2024-08-28,BA15,Alprazolam,Alpcore 1mg tablet Newtech Life Science,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.35828333333333,-2.26495
 W057156,2024-08-28,CF37,Alprazolam 1mg,Alprazolam,"White, Grey",Tablet,Oral,"Increased Energy, Increased Stamina, Relaxed",Alprazolam,,51.613815384615386,-3.3598076923076925
 W057163,2024-08-28,WF4,Ksalol Alprazalom,Ksalol,Blue,Tablet,Oral,No Effect,Bromazolam,,53.638326666666664,-1.5293733333333333
-W057129,2024-08-28,MP12,Clonazepam,Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,,
+W057129,2024-08-28,MP12,Clonazepam,Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,0,0
 W057090,2024-08-28,BA15,Diazepam,Galenika Bnsedin 10mg Diazepam,White,Tablet,Oral,Not Stated,Diazepam,,51.35828333333333,-2.26495
 W057159,2024-08-30,HU4,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.7446,-0.3353
 W057161,2024-08-30,WF4,Ksalol Alprazolam,Ksalol,Blue,Tablet,Oral,No Effect,Bromazolam,,53.638326666666664,-1.5293733333333333
@@ -1744,7 +1744,7 @@ W057901,2024-09-23,PE7,Xanax,Galenika Ksalol,Blue,Tablet,Oral,"Euphoria, Relaxed
 000038509,2024-09-23,NP11,Benzos,MSJ,Blue,Tablet,Oral,"Increased Confidence, Auditory Hallucinations, Paranoia, Memory Loss, Agitation","Paracetamol, Bromazolam",,51.6439,-3.1317
 W057943,2024-09-23,CT11,Valium,Valium - Dow Tones,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.3358,1.4155
 W057900,2024-09-23,PE7,Diazepam,Galenika Bensedin Diazepam,White,Tablet,Oral,"Euphoria, Relaxed",Diazepam,,52.51083125,-0.27019375
-W057956,2024-09-23,GL,Valium/Diazepam,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,,
+W057956,2024-09-23,GL,Valium/Diazepam,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.82253,-2.15502
 W057755,2024-09-23,B10,Diazepam tablets,Diazepam tablets pharmuit Ltd,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,52.4698,-1.8523
 W057965,2024-09-23,CF45,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,51.66452,-3.3537
 000232276,2024-09-23,NP11,Benzo,C/DC,Blue,Tablet,Not Stated,"Relaxed, Memory Loss, Loss of consciousness","Caffeine, Bromazolam",,51.6439,-3.1317
@@ -1856,7 +1856,7 @@ W054693,2024-10-15,EH26,Diazepam,Not Stated,White,Tablet,Oral,"Relaxed, Loss of 
 W058459,2024-10-15,HG1,Diazepam,Not Stated,Blue,Tablet,Oral,Relaxed,Etizolam,,53.99700000000001,-1.5357666666666667
 W058492,2024-10-15,CM16,Diazepam,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,51.70625555555556,0.1061333333333333
 W058590,2024-10-15,SW33,Alprazolam,Tehran Darou Alprazolam,Blue,Tablet,Oral,"Euphoria, Increased Confidence, Enhanced Senses, Relaxed, Loss of consciousness",Alprazolam,,51.487975000000006,-0.165875
-W058588,2024-10-15,W72,Alprazolam,Xanax,White,Tablet,Not Stated,Not Stated,"Caffeine, Bromazolam",,,
+W058588,2024-10-15,W72,Alprazolam,Xanax,White,Tablet,Not Stated,Not Stated,"Caffeine, Bromazolam",,51.50726,-0.2037
 W058657,2024-10-15,LL24,Diazepam,Valium (Diazepam),Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.09246666666667,-3.80145
 W058512,2024-10-15,BN1,Diazepam,Roche,Blue,Tablet,Not Stated,Not Stated,Diazepam,,50.8614,-0.1204166666666666
 W058491,2024-10-15,CM16,Diazepam,Neurovision,White,Tablet,Not Stated,Not Stated,Diazepam,,51.70625555555556,0.1061333333333333
@@ -1886,7 +1886,7 @@ W057360,2024-10-17,CH1,Xanax,Rlam,White,Tablet,Not Stated,Not Stated,Alprazolam,
 W058683,2024-10-17,E17,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,51.58758,-0.02048
 W058678,2024-10-22,SE18,Alprazolam,Xanax,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.48716666666667,0.0740666666666666
 W058734,2024-10-22,SR3,Diazepam,Bensedin Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,54.874233333333336,-1.4153666666666669
-W058581,2024-10-22,C11,Bromazolam,Xanax,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,,
+W058581,2024-10-22,C11,Bromazolam,Xanax,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,0,0
 W058748,2024-10-22,CF39,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Paracetamol,,51.5988125,-3.447975
 000039653,2024-10-22,NP12,MSJ,Not Stated,Blue,Tablet,Oral,"Euphoria, Visual Hallucinations, Irregular Heartbeat, Paranoia, Memory Loss, Confusion, Agitation, Suicidal Ideation","Paracetamol, Bromazolam",,51.6678,-3.2075
 W058715,2024-10-22,CF10,Diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Morphine,,51.48,-3.18
@@ -1943,12 +1943,12 @@ W059218,2024-11-05,LA13,Clonazepam,Galenika Rivotril,White,Tablet,Not Stated,Not
 W059221,2024-11-05,LA13,Clonazepam,Galenika Rivotril,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.11367142857143,-3.193485714285714
 W059117,2024-11-05,LL13,Alprazolam,Ksalol,Blue,Tablet,Oral,Not Stated,Alprazolam,,52.9917619047619,-2.9116809523809524
 W059172,2024-11-05,CO7,Clonazepam,Rivotril Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,51.887447826086955,1.0088478260869564
-W059126,2024-11-05,N76,Lorazepam,Lorazepam,White,Tablet,Not Stated,Not Stated,Lorazepam,,,
+W059126,2024-11-05,N76,Lorazepam,Lorazepam,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.58307,-0.11961
 W059118,2024-11-05,LL13,Alprazolam,Ksalol,Blue,Tablet,Oral,Relaxed,Alprazolam,,52.9917619047619,-2.9116809523809524
 W059027,2024-11-05,NR30,Etizolam 1mg,Neurozol,White,Tablet,Oral,No Effect,Etizolam,,52.629975,1.721625
 W059269,2024-11-05,BN3,Xanax,Rlam,Yellow,Liquid,Not Stated,Not Stated,Alprazolam,,50.836725,-0.179625
 W059235,2024-11-05,PO14,Rivotril 2mg,Rivotril 2mg,,Tablet,Oral,"Relaxed, Breathlesness, Paranoia, Memory Loss, Confusion, Loss of consciousness",Clonazepam,,50.8339,-1.235225
-W059127,2024-11-05,N78J,Xanax,Alprazolam/Xanax,Green,Tablet,Not Stated,Not Stated,Bromazolam,,,
+W059127,2024-11-05,N78J,Xanax,Alprazolam/Xanax,Green,Tablet,Not Stated,Not Stated,Bromazolam,,51.58307,-0.11961
 W059181,2024-11-05,SW13,Diazepam/Valium,Accord Diazepam,Blue,Tablet,Oral,"Breathlesness, Chest Pains, Irregular Heartbeat, Nausea, Paranoia, Panic Attack",Bromazolam,,51.4735,-0.2484
 W059240,2024-11-05,LE2,Openline Alprazolam,Galenika Ksalol,White,Tablet,Not Stated,Not Stated,Alprazolam,,52.60181666666667,-1.1167166666666668
 W059183,2024-11-05,E14,Valium,Galenika Diazepam,White,Tablet,Oral,"No Effect, Empathy, Relaxed, Memory Loss, Confusion",Diazepam,,51.50563529411765,-0.0187647058823529
@@ -1972,13 +1972,13 @@ W058999,2024-11-05,WV6,Diazepam,Diazepam tablet 10mg Accord,Blue,Tablet,Not Stat
 W059152,2024-11-05,NE15,Diazepam,Neurovision Dizpam,White,Tablet,Oral,"Increased Confidence, Relaxed, Irregular Heartbeat, Confusion, Agitation",Diazepam,,54.99177142857143,-1.7885428571428572
 W058980,2024-11-05,GL53,Xanax Alprazolam 1mg tablet,Ksalol galenika,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,51.8192,-2.05427
 W058442,2024-11-05,HD1,Diazepam,alenika Bensedin Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.649,-1.7842
-000234304,2024-11-05,CF13,Xanax 10mg,Not Stated,Green,Tablet,Oral,Not Stated,Bromazolam,,,
+000234304,2024-11-05,CF13,Xanax 10mg,Not Stated,Green,Tablet,Oral,Not Stated,Bromazolam,,51.55733,-3.41384
 000234303,2024-11-05,CF11,Diazepam 10mg,Diazepam 10mg,Yellow,Tablet,Oral,"Auditory Hallucinations, Violence/Aggression, Relaxed, Irregular Heartbeat, Memory Loss, Confusion, Panic Attack, Loss of consciousness",Bromazolam,,51.48,-3.18
 W059043,2024-11-05,TQ46,Diazepam,Bensedin Diaz,White,Tablet,Not Stated,Not Stated,Diazepam,,50.424,-3.5713
 W058920,2024-11-05,FK8,Street valium, SEDIL,"Pink, Red",Tablet,Oral,"Increased Confidence, Relaxed, Nausea, Panic Attack",Diazepam,,56.12892702702703,-4.228913513513514
 W059038,2024-11-05,M111,Xanax,Xanax,Blue,Tablet,Oral,"No Effect, Insomnia",Alprazolam,,53.479,-2.1818
 W058972,2024-11-05,L16,Diazepam 10mg,Dow jones,Blue,Tablet,Oral,"Increased Confidence, Relaxed",Diazepam,,53.3972,-2.897
-W058953,2024-11-05,PL04,Diazepam,Diazepam,Yellow,Tablet,Oral,Not Stated,Bromazolam,,,
+W058953,2024-11-05,PL04,Diazepam,Diazepam,Yellow,Tablet,Oral,Not Stated,Bromazolam,,50.48414,-4.45451
 W058973,2024-11-05,CF10,Street Valium,Not Stated,Blue,Tablet,Oral,Not Stated,Bromazolam,,51.48,-3.18
 W059000,2024-11-05,CA14,Diazepam,Accord,Blue,Tablet,Oral,Relaxed,"Paracetamol, Bromazolam",,54.630025,-3.50065
 W059017,2024-11-05,SA14,Diazepam,Bensedin 10mg Diazepam,White,Tablet,Oral,Relaxed,Diazepam,,51.76378235294118,-4.089482352941177
@@ -2046,10 +2046,10 @@ W059633,2024-11-14,PE15,DIAZEPAM/VALIUM ,MARTIN DOW DIAZEPAM,Blue,Tablet,Not Sta
 W059614,2024-11-14,WA9,CLONAZEPAM,RIVOTRIL,White,Tablet,Not Stated,Not Stated,Clonazepam,,53.426433333333335,-2.7348666666666666
 W059638,2024-11-14,NE3,DIAZEPAM 10MG,DIAZEPAM (MARTIN DOW),Blue,Tablet,Not Stated,Not Stated,"Paracetamol, Bromazolam",,55.003175,-1.6339
 W059634,2024-11-14,GL53,DIAZEPAM 10MG,GALENIKA BENSEDIN,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.8192,-2.05427
-000039656,2024-11-14,NP,TEMAZEPAM,TEMAZEPAM,"White, Yellow",Tablet,Oral,Relaxed,Temazepam,,,
+000039656,2024-11-14,NP,TEMAZEPAM,TEMAZEPAM,"White, Yellow",Tablet,Oral,Relaxed,Temazepam,,51.77681,-3.04241
 000234412,2024-11-14,CF23,BENSOIN B DIAZEPAM 10MG,BENSOIN,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.5144,-3.1545
 W059582,2024-11-14,KT2,Viatris Xanax,Xanax,Pink,Tablet,Not Stated,Not Stated,Alprazolam,,51.4186,-0.2904
-W059564,2024-11-14,BX9,DIAZEPAM,Not Stated,Blue,Tablet,Oral,Relaxed,Bromazolam,,,
+W059564,2024-11-14,BX9,DIAZEPAM,Not Stated,Blue,Tablet,Oral,Relaxed,Bromazolam,,0,0
 W059496,2024-11-14,CB10,Alprazolam,Galenika Ksalol,White,Tablet,Not Stated,Not Stated,Alprazolam,,52.03342941176471,0.2682294117647059
 W059525,2024-11-14,SA1,Diazepam,Not Stated,Blue,Tablet,Oral,No Effect,"Paracetamol, Cocaine",Bromazolam,51.633979999999994,-3.94848
 W059319,2024-11-14,E5,Xanax,Alprazolam,White,Tablet,Not Stated,"Depression, Relaxed",Alprazolam,,51.55991666666667,-0.0545166666666666
@@ -2280,7 +2280,7 @@ W061544,2025-01-29,CH6,Xanax,Not Stated,White,Tablet,Not Stated,Not Stated,"Caff
 W061550,2025-01-29,CH6,Valium,Martin Dow Valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.255125,-3.1489
 W061645,2025-01-30,YO12,Diazepam,Not Stated,White,Tablet,Oral,Relaxed,Diazepam,,54.231975,-0.4602125
 W061673,2025-01-30,SY4,Diazepam,Roche/Dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.7651,-2.7190144927536233
-W061631,2025-01-30,V14,Alprazolam,Alpacure,White,Tablet,Oral,"Relaxed, Diarrhoea",Alprazolam,,,
+W061631,2025-01-30,V14,Alprazolam,Alpacure,White,Tablet,Oral,"Relaxed, Diarrhoea",Alprazolam,,0,0
 W061561,2025-01-30,HP23,Xanax (Alprazolam),Ksalol,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,51.79858333333333,-0.6616
 000232984,2025-01-30,CF47,Valium/MSJ,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.7479,-3.3778
 W060763,2025-01-30,FK10,Valium,Not Stated,Blue,Tablet,Oral,Not Stated,Etizolam,Paracetamol,56.10687777777778,-3.7534
@@ -2288,8 +2288,8 @@ W061474,2025-01-30,BS2,Diazepam/Valium,Bensedin Diazepam,White,Tablet,Oral,"Euph
 W061584,2025-01-30,NG18,Diazepam,Galenika Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,53.1333,-1.2
 W061648,2025-01-30,FK10,Valium,Diazepam DC/C,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,56.10687777777778,-3.7534
 W061510,2025-01-31,SO50,Diazepam/Valium,Bensedin tableta,White,Tablet,Not Stated,Not Stated,Diazepam,,50.9627,-1.3284714285714287
-W061614,2025-01-31,NP21,martin dow diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
-W061613,2025-01-31,NP21,Bensedin Diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W061614,2025-01-31,NP21,martin dow diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.77681,-3.04241
+W061613,2025-01-31,NP21,Bensedin Diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,51.77681,-3.04241
 W061593,2025-01-31,HX1,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Paracetamol,Etizolam,53.7167,-1.85
 W061520,2025-02-04,LS16,Xanax,Apcolam/Alprazolam,Orange,Tablet,Oral,Relaxed,Alprazolam,,53.868475,-1.5981
 W061772,2025-02-04,SE13,Valium,Diazepam,White,Tablet,Oral,"Relaxed, Tiredness",Diazepam,,51.4643,-0.0119
@@ -2367,7 +2367,7 @@ W061878,2025-02-11,SK12,Diazepam,Bensedin Diazepam,White,Tablet,Oral,"Euphoria, 
 W061936,2025-02-11,BN3,Diazepam/valium,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,50.836725,-0.179625
 W061941,2025-02-11,CT10,2mg Xanax bar,Not Stated,White,Tablet,Oral,Not Stated,Alprazolam,,51.3687,1.435466666666667
 W061879,2025-02-11,SK12,Diazepam,Bensedin diazepam,White,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed, Memory Loss",Diazepam,,53.351884210526315,-2.0920947368421055
-W061959,2025-02-11,BY25,Diazepam,Elipam-10,White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W061959,2025-02-11,BY25,Diazepam,Elipam-10,White,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W062009,2025-02-11,SN3,Xanax 2mg bar,Xanax,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.5892,-1.7194
 W061928,2025-02-11,N7,Diazepam,Accord 10mg Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.5491,-0.1205142857142857
 W061737,2025-02-11,DN60,Bromazolam,Powder,"White, Yellow",Powder,Not Stated,Not Stated,Bromazolam,,53.61092857142857,-1.1664928571428572
@@ -2383,8 +2383,8 @@ W061950,2025-02-11,BS30,Xanax,Not Stated,White,Tablet,Oral,"Euphoria, Relaxed","
 W062064,2025-02-12,ZE10,Benzodiazepine,Royale 225,Red,Tablet,Oral,Relaxed,Tapentadol,Carisoprodol,60.14640000000001,-1.2131857142857143
 W062101,2025-02-12,SW13,Benzo Diazepam- Diazepam,Bensedin Diazepam,White,Tablet,Oral,"Euphoria, Empathy, Relaxed",Diazepam,,51.4735,-0.2484
 W062010,2025-02-12,DL12,Diazepam,Bensedin Galenika 10mg Diazepam,White,Tablet,Oral,Relaxed,Diazepam,,54.560157142857136,-1.9837321428571428
-W062108,2025-02-12,PL04,Diazepam,Diazpem,White,Tablet,Oral,Not Stated,Diazepam,,,
-W062056,2025-02-12,SE01,Diazepam,SEUK Diazepam,,,Not Stated,Not Stated,Diazepam,,,
+W062108,2025-02-12,PL04,Diazepam,Diazpem,White,Tablet,Oral,Not Stated,Diazepam,,50.48414,-4.45451
+W062056,2025-02-12,SE01,Diazepam,SEUK Diazepam,,,Not Stated,Not Stated,Diazepam,,51.46537,-0.03942
 W062065,2025-02-12,PE2,Lorazepam,Lorazepam,"White, White",Tablet,Oral,"Relaxed, Breathlesness, Irregular Heartbeat, Memory Loss",MDMA,Lorazepam,52.55525,-0.2665666666666667
 W062123,2025-02-12,NR27,Alprazolam,Alprazolam 698 Darov,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,52.9190625,1.31625
 W062122,2025-02-12,NR27,Alprazolam,Alprazolam 708 Darow,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,52.9190625,1.31625
@@ -2418,7 +2418,7 @@ W062078,2025-02-17,HP3,LORAZEPAM,LORAZEPAM,White,Tablet,Not Stated,Not Stated,Lo
 W061999,2025-02-17,TN23,DIAZEPAM 10MG,DIAZEPAM 10MG,White,Tablet,Not Stated,Not Stated,"Paracetamol, Bromazolam",,51.1301,0.8432
 W062124,2025-02-17,N22,DIAZEPAM 10MG,DIAZEPAM 10MG,White,Tablet,Not Stated,Not Stated,Diazepam,,51.6,-0.1167
 W061282,2025-02-17,NE29,BENSEDIN 10MG (DIAZEPAM),BENSEDIN 10MG (DIAZEPAM) GALENIKA,White,Tablet,Not Stated,Not Stated,Diazepam,,55.0165,-1.4493
-W062231,2025-02-17,L58,DIAZEPAM,GALENIKA BENSEDIN (DIAZEPAM),White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W062231,2025-02-17,L58,DIAZEPAM,GALENIKA BENSEDIN (DIAZEPAM),White,Tablet,Not Stated,Not Stated,Diazepam,,53.47349,-2.92187
 W062189,2025-02-17,AB25,alprazolam 1mg ,alprazolam / packet not seen,White,,Oral,"No Effect, Increased Confidence, Relaxed",Tramadol,,57.1437,-2.0981
 W062273,2025-02-17,AB39,Clonazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazepam,,56.9773,-2.2184
 W061281,2025-02-17,NE29,alprazolam 1mg,"alprazolam tablets, USP 1mg novitium pharma",White,Tablet,Not Stated,Not Stated,Bromazolam,,55.0165,-1.4493
@@ -2429,7 +2429,7 @@ W062072,2025-02-17,HP3,CLONAZEPAM,GALENIKA RIVOTRIL KLONAZEPAM,White,Tablet,Oral
 000233635,2025-02-17,,VALIUM (BENZODIAZEPENE 10MG),VALIUM 10MG ,Black,,Oral,Increased Confidence,Diazepam,,0,0
 W062079,2025-02-17,HP3,MARTIN DCW,Not Stated,White,Tablet,Oral,Not Stated,Diazepam,,51.731966666666665,-0.4895
 W062168,2025-02-17,E17,DIAZEPAM,DIAZEPAM 10MG,White,Tablet,Not Stated,Not Stated,Diazepam,,51.58758,-0.02048
-W062230,2025-02-17,L58,CLONAZEPAM (KLONOPIN),KLONAZEPAM REMEDICE,White,Tablet,Not Stated,Not Stated,Clonazepam,,,
+W062230,2025-02-17,L58,CLONAZEPAM (KLONOPIN),KLONAZEPAM REMEDICE,White,Tablet,Not Stated,Not Stated,Clonazepam,,53.47349,-2.92187
 W062086,2025-02-17,BL5,XANAX 500MG,XANAX PFIZER 500 MCG,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.54875,-2.5203499999999996
 W062255,2025-02-17,KT6,diazepam,bensedin galenika ,White,Tablet,Oral,Relaxed,Paracetamol,,51.38595,-0.2898
 W062146,2025-02-17,SA2,STATE PHARMA COOPERATON MSJ,MSJ,Yellow,Tablet,Oral,"Relaxed, Irregular Heartbeat, Memory Loss, Loss of consciousness, Agitation",Diazepam,,51.61628,-4.04254
@@ -2480,10 +2480,10 @@ W062490,2025-02-25,SW22,Diazepam,Accord Diazepam,Yellow,Tablet,Not Stated,Not St
 W062294,2025-02-25,CF72,Diazepam,Martin Dow Diazepam,Blue,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Depression",Ethylbromazolam,Bromazolam,51.530146153846154,-3.408415384615384
 W062386,2025-02-25,NR30,Temazepam,Temazepam,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,52.629975,1.721625
 W062014,2025-02-25,WA6,Diazepam,Diazepam,White,Tablet,Oral,Relaxed,Diazepam,Alprazolam,53.26614166666667,-2.732791666666667
-W062502,2025-02-25,E34S,Diazepam,Diuazepam,White,Tablet,Oral,Relaxed,Diazepam,"Tramadol, Paracetamol",,
+W062502,2025-02-25,E34S,Diazepam,Diuazepam,White,Tablet,Oral,Relaxed,Diazepam,"Tramadol, Paracetamol",51.53964,-0.01659
 W062559,2025-02-25,CW9,Valium,Martin Dow Valium,Blue,Tablet,Oral,"Euphoria, Relaxed, Nausea",Diazepam,,53.264406666666666,-2.5003200000000003
 W062576,2025-02-25,NG9,Accord Diazepam,Accord Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,Dihydrocodeine,52.919140000000006,-1.24548
-W062510,2025-02-25,E84,Xanax,Ksabol(Alprazolam),White,Tablet,Not Stated,Not Stated,Alprazolam,,,
+W062510,2025-02-25,E84,Xanax,Ksabol(Alprazolam),White,Tablet,Not Stated,Not Stated,Alprazolam,,51.53964,-0.01659
 W062526,2025-02-25,BH7,Valium 10mg,Valium 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,50.7363,-1.827
 W062416,2025-02-25,SL14,Alprazolam,Alpaxure 1mg,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.52121999999999,-0.63036
 W062410,2025-02-25,EH1,Diazepam 5mg,Diazepam 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,55.9521,-3.1965
@@ -2496,16 +2496,16 @@ W062317,2025-02-25,NG10,Clonazepam,Ritril socoil Pharma,White,Tablet,Not Stated,
 W062295,2025-02-25,NG10,Clonazepam,Rivotril BSVEN,White,Tablet,Not Stated,Not Stated,Clonazepam,,52.901475,-1.287175
 W061759,2025-02-25,CM16,Diazepam,Diazepam Roche 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.70625555555556,0.1061333333333333
 W062451,2025-02-25,ME17,Valium 10mg,Valium 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.24154814814815,0.6192888888888889
-W062436,2025-02-25,EK1,Street Valium,Not Stated,White,Tablet,Not Stated,Not Stated,Clozapine,,,
+W062436,2025-02-25,EK1,Street Valium,Not Stated,White,Tablet,Not Stated,Not Stated,Clozapine,,0,0
 W062437,2025-02-25,FK1,Street Valium ,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,55.96849090909091,-3.796481818181818
 W062264,2025-02-25,TR85,Valium,Valium,Blue,Tablet,Oral,Relaxed,Diazepam,,50.384992,-5.042204000000001
 W062433,2025-02-25,B78,Diazepam,Diazepam,Blue,Tablet,Oral,Not Stated,Bromazolam,,52.60483333333334,-1.6935888888888888
-W062219,2025-02-25,NF6,Diazepam,Diazepam,Blue,,Oral,No Effect,Paracetamol,Bromazolam,,
+W062219,2025-02-25,NF6,Diazepam,Diazepam,Blue,,Oral,No Effect,Paracetamol,Bromazolam,0,0
 W062413,2025-02-25,DN12,Diazepam,Martin Dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.4851,-1.2453
 W062338,2025-02-25,IP1,Clonazepam (rivotril),Galenika Rivtril 2mg -direct pharma,White,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed, Memory Loss",Paracetamol,Bromazolam,52.071275,1.1444
-W061952,2025-02-25,5960,Alprazolam 1mg,Rlam-1 1mg,White,Tablet,Not Stated,Not Stated,Tramadol,,,
+W061952,2025-02-25,5960,Alprazolam 1mg,Rlam-1 1mg,White,Tablet,Not Stated,Not Stated,Tramadol,,0,0
 W062306,2025-02-25,SE5,Alprazolam,Rlam-1 Alprazolam,White,Tablet,Oral,"Relaxed, Irregular Heartbeat, Paranoia",No Active Component Identified,,51.474575,-0.090125
-W062404,2025-02-25,Unknown,Clonazepam,Rivitril 2mg,White,Tablet,Not Stated,Not Stated,Clonazepam,,,
+W062404,2025-02-25,Unknown,Clonazepam,Rivitril 2mg,White,Tablet,Not Stated,Not Stated,Clonazepam,,0,0
 W062417,2025-02-25,SL14,Diazepam,Martin dow valium 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.52121999999999,-0.63036
 W062340,2025-02-25,SE25,Diazepam,Bensedin,White,Tablet,Oral,"Relaxed, Breathlesness, Panic Attack, Agitation, Depression",Bromazolam,,51.398325,-0.06895
 W062414,2025-02-25,S17,Lorazepam,Arivan,Yellow,Tablet,Not Stated,Not Stated,Lorazepam,,53.3205,-1.54055
@@ -2520,7 +2520,7 @@ W062610,2025-02-28,BT47,Clonazepam,Galenika Rivotril Klonazepam,White,Tablet,Not
 W062399,2025-02-28,BT11,Clonazepam,Galenika Rivotril,White,Tablet,Not Stated,Not Stated,Bromazolam,,54.58096666666667,-5.9665
 W062400,2025-02-28,BT11,Clonazepam,Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.58096666666667,-5.9665
 W062627,2025-02-28,EH10,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,55.91466666666667,-3.2046333333333337
-W062595,2025-02-28,FK07,Xanax,Alprazolam,Green,Tablet,Oral,"Increased Confidence, Relaxed, Breathlesness, Irregular Heartbeat, Vomiting, Memory Loss, Confusion, Loss of consciousness",Bromazolam,,,
+W062595,2025-02-28,FK07,Xanax,Alprazolam,Green,Tablet,Oral,"Increased Confidence, Relaxed, Breathlesness, Irregular Heartbeat, Vomiting, Memory Loss, Confusion, Loss of consciousness",Bromazolam,,56.19711,-4.09906
 W062536,2025-02-28,NE13,Diazepam,Martin Dow Diazepam,Blue,Tablet,Oral,"Increased Energy, Increased Confidence, Memory Loss",Diazepam,,55.0523,-1.6473666666666666
 W062607,2025-02-28,G13,Diazepam,Not Stated,White,Tablet,Oral,"Relaxed, Confusion, Loss of consciousness, Agitation, Depression, Suicidal Ideation",Clonazolam,,55.8935,-4.348
 W062535,2025-02-28,NE13,Alprazolam,Alprazolam,White,Tablet,Oral,"Increased Energy, Increased Confidence, Enhanced Senses, Memory Loss",Tramadol,,55.0523,-1.6473666666666666
@@ -2534,7 +2534,7 @@ W062632,2025-03-03,OX13,Alprazolam,Alprazolam,White,Tablet,Not Stated,Not Stated
 W062628,2025-03-03,OX13,Valium (Diazepam),Valium,Blue,Tablet,Oral,Not Stated,Diazepam,,51.673544444444445,-1.3561166666666666
 W062693,2025-03-03,B26,Alprazolam/Xanax,Rishi Pharmaceuticals Alpacure,White,Tablet,Not Stated,Not Stated,Alprazolam,,52.45953333333333,-1.7873333333333334
 W062692,2025-03-03,B26,Alprazolam,Medicross Alxan Alprazolam,White,Tablet,Not Stated,Not Stated,Alprazolam,,52.45953333333333,-1.7873333333333334
-W062603,2025-03-03,E43,Diazepam,Not Stated,White,Tablet,Oral,"Memory Loss, Loss of consciousness","Etizolam, Paracetamol",,,
+W062603,2025-03-03,E43,Diazepam,Not Stated,White,Tablet,Oral,"Memory Loss, Loss of consciousness","Etizolam, Paracetamol",,51.53964,-0.01659
 W062691,2025-03-03,B26,Alprazolam/Xanax,Tehran Darou Alprazolam,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,52.45953333333333,-1.7873333333333334
 W062656,2025-03-03,DL12,Diazepam,Bensedin,White,Tablet,Oral,Relaxed,Diazepam,,54.560157142857136,-1.9837321428571428
 W062621,2025-03-03,CO7,Clonazepam,Rivotril,White,Tablet,Not Stated,Not Stated,Clonazepam,,51.887447826086955,1.0088478260869564
@@ -2601,9 +2601,9 @@ W062985,2025-03-12,NG9,Galenika Bensedin Diazepam 10mg,Galenika Bensedin Diazepa
 W062804,2025-03-12,CF10,Lorazepam Genus Pharma,Lorazepam Genus Pharma,Blue,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Empathy",Lorazepam,,51.48,-3.18
 W062853,2025-03-12,G822,Street Valium,Not Stated,White,Tablet,Oral,"Increased Energy, Increased Confidence, Relaxed",No Active Component Identified,,55.954800000000006,-4.5815222222222225
 W062841,2025-03-12,CH54,Xanax,TP u94 Alprazolam,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.19930000000001,-3.03614
-W062530,2025-03-12,CR19,Alprazolam/Etizolam Bars,Alprazolam/Etizolam bars,White,Tablet,Oral,Not Stated,Etizolam,Alprazolam,,
-W062250,2025-03-12,CR19,Martin Dow Diazepam,Martin Dow Diazepam,Blue,Tablet,Oral,Not Stated,Diazepam,,,
-W062531,2025-03-12,CR19,Alprazolam bar,Alprazolam bar,Red,Tablet,Oral,Not Stated,"Caffeine, Bromazolam",,,
+W062530,2025-03-12,CR19,Alprazolam/Etizolam Bars,Alprazolam/Etizolam bars,White,Tablet,Oral,Not Stated,Etizolam,Alprazolam,51.3409,-0.09452
+W062250,2025-03-12,CR19,Martin Dow Diazepam,Martin Dow Diazepam,Blue,Tablet,Oral,Not Stated,Diazepam,,51.3409,-0.09452
+W062531,2025-03-12,CR19,Alprazolam bar,Alprazolam bar,Red,Tablet,Oral,Not Stated,"Caffeine, Bromazolam",,51.3409,-0.09452
 W062777,2025-03-12,G83,Diazepam 10mg,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,56.03989166666666,-4.6006583333333335
 W062626,2025-03-12,NG12,Diazepam 10mg,Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.90357894736842,-1.0442736842105262
 W062865,2025-03-12,WF10,Clonazepam,Rivotril (klonazepam),White,Tablet,Oral,"Relaxed, No Effect","Paracetamol, Bromazolam",,53.73315,-1.3529
@@ -2632,7 +2632,7 @@ W062847,2025-03-12,CF31,Diazepam,Diazepam 10mg,Blue,Tablet,Oral,Not Stated,"Ethy
 W062955,2025-03-12,NW89,Diazepam,Zepose 10mg Diazepam,White,Tablet,Not Stated,Not Stated,Chlorpheniramine,Clozapine,51.5299,-0.1747
 W062923,2025-03-12,BT93,Diazepam 10mg,Not Stated,Blue,Tablet,Oral,"Euphoria, Relaxed, Memory Loss",Diazepam,,54.44256,-7.86492
 W062649,2025-03-18,SW17,Alprazolam,Galenika Ksalol,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.4307,-0.1647
-W063010,2025-03-18,PL04,Clonazepam,Not Stated,White,Tablet,Oral,Euphoria,Clonazepam,,,
+W063010,2025-03-18,PL04,Clonazepam,Not Stated,White,Tablet,Oral,Euphoria,Clonazepam,,50.48414,-4.45451
 W062776,2025-03-18,TR1,Diazepam 5mg,Diazepam Sedil 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,50.2637,-5.06268
 W062983,2025-03-18,NW10,Etizolam,eurozol-1 Neuro vision,White,Tablet,Oral,No Effect,Etizolam,,51.53758571428572,-0.2431214285714285
 000232542,2025-03-18,CF10,Valium,Not Stated,White,Tablet,Oral,No Effect,No Active Component Identified,,51.48,-3.18
@@ -2686,7 +2686,7 @@ W063217,2025-03-20,LA13,Diazepam,Accord,Yellow,Tablet,Not Stated,Not Stated,Diaz
 W063274,2025-03-20,EX23,Bensedin Diazepam,Bensedin Diazepam,White,Tablet,Oral,"Increased Energy, Increased Confidence",Ethylbromazolam,,50.81068285714286,-4.493794285714286
 W063047,2025-03-20,PE3,Valium,Valium,Blue,Tablet,Oral,Not Stated,Diazepam,,52.567,-0.283
 W063084,2025-03-20,LE12,Diazepam 10mg,Dizpam 10,White,Tablet,Not Stated,Not Stated,Diazepam,,52.78191071428571,-1.1845107142857143
-W063086,2025-03-20,NV6,Diazepam 10mg,Diazepam 10mg Almus,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W063086,2025-03-20,NV6,Diazepam 10mg,Diazepam 10mg Almus,Blue,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W063081,2025-03-20,LE12,Diazepam 10mg,Diazpam-10/Diazepam 10mg,White,Tablet,Not Stated,Not Stated,Diazepam,,52.78191071428571,-1.1845107142857143
 W063018,2025-03-20,LA13,Clonazepam,Klozaps-2,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.11367142857143,-3.193485714285714
 W063012,2025-03-20,HP3,Diazepam 5mg,Diazepam ,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.731966666666665,-0.4895
@@ -2729,7 +2729,7 @@ W063021,2025-03-27,E5,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Brom
 W063379,2025-03-27,B36,Xanax,Not Stated,White,Tablet,Not Stated,Not Stated,Clobromazolam,,52.5019,-1.7826
 W063070,2025-04-01,GL51,Diazepam,Diazepam 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.90277692307692,-2.1239538461538463
 W063607,2025-04-01,NR17,Diazepam,Diazepam tablet BP 10mg,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,52.5217,0.9528571428571428
-W063303,2025-04-01,MC1,Alprazolam 1mg,Rlam-1 Alprazolam tablet 1mg,White,Liquid,Oral,"Irregular Heartbeat, Paranoia, Confusion, Panic Attack, Agitation, Depression",Tramadol,,,
+W063303,2025-04-01,MC1,Alprazolam 1mg,Rlam-1 Alprazolam tablet 1mg,White,Liquid,Oral,"Irregular Heartbeat, Paranoia, Confusion, Panic Attack, Agitation, Depression",Tramadol,,0,0
 W063308,2025-04-01,BT51,Diazepam,Martain Dow ,Blue,Tablet,Oral,"Euphoria, Increased Confidence, Empathy",Diazepam,,55.064172727272734,-6.6975181818181815
 W062947,2025-04-01,G225,Diazepam,Not Stated,White,Tablet,Oral,Not Stated,Bromazolam,,55.8651,-4.2576
 000232546,2025-04-01,G4,Valium,Not Stated,White,Tablet,Not Stated,"No Effect, Increased Confidence, Relaxed, Agitation",No Active Component Identified,,55.8651,-4.2576
@@ -2760,7 +2760,7 @@ W063552,2025-04-03,CW9,Valium,Martin Dow,Blue,Tablet,Oral,"Euphoria, Increased C
 W064614,2025-04-03,NR21,Xanax,Alprazolam,Colourless,Tablet,Oral,"Increased Confidence, Relaxed, Chest Pains, Irregular Heartbeat, Nausea, Vomiting, Confusion",Alprazolam,,52.83983333333333,0.8568066666666667
 000234366,2025-04-03,CF63,Ksalol Alprazolam,oralna Uporreba,White,Tablet,Oral,No Effect,Bromazolam,,51.4172,-3.2614
 W063394,2025-04-03,SY4,Diazepam,Diazepam Roche 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.7651,-2.7190144927536233
-W063412,2025-04-03,P021,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W063412,2025-04-03,P021,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W063438,2025-04-03,S17,Alprazolam,Alprazolam Alprx-1,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.3205,-1.54055
 W063481,2025-04-03,L8,bensedin Valium,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,53.4106,-2.9779
 W063515,2025-04-03,CT10,Ksol 1mg,Ksol 1mg (social exclusive),Blue,Tablet,Oral,"Euphoria, Increased Confidence, Empathy",Alprazolam,,51.3687,1.435466666666667
@@ -2768,7 +2768,7 @@ W063317,2025-04-03,BN1,Xanax,Alprazolam,White,Tablet,Oral,"Increased Confidence,
 000234365,2025-04-03,CF10,Eitzolam,Neuro/01,White,Tablet,Oral,Not Stated,Etizolam,Quetiapine,51.48,-3.18
 W063619,2025-04-07,SA15,Valium,Not Stated,Blue,Tablet,Oral,"Euphoria, Relaxed",Ethylbromazolam,,51.74003,-4.187250000000001
 W063659,2025-04-07,E11,Diazepam,Diazepam 10mg accord,Blue,Tablet,Not Stated,Not Stated,"Paracetamol, Bromazolam",,51.57656666666667,0.0171666666666666
-W063644,2025-04-07,W55,Alprazolam,Galanika kaslol,Blue,Tablet,Oral,"Suicidal Ideation, Lethargy",Alprazolam,,,
+W063644,2025-04-07,W55,Alprazolam,Galanika kaslol,Blue,Tablet,Oral,"Suicidal Ideation, Lethargy",Alprazolam,,51.50726,-0.2037
 W063015,2025-04-07,LA13,Clonazepam,Klozaps-2,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.11367142857143,-3.193485714285714
 W063632,2025-04-07,HX2,Alprazolam 1mg,Tommy walker ksalol 1mg,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,53.7187,-1.9458
 W063631,2025-04-07,HX2,Diazepam 10mg,Tommt walker Benedin Diazepam 10mg,White,Tablet,Not Stated,Not Stated,Diazepam,,53.7187,-1.9458
@@ -2777,15 +2777,15 @@ W063526,2025-04-07,TR14,Diazepam,Diazepam,Blue,Tablet,Oral,Not Stated,Diazepam,,
 W063621,2025-04-07,SA15,Valium,Not Stated,,Tablet,Oral,"Euphoria, Relaxed",Diazepam,,51.74003,-4.187250000000001
 W063535,2025-04-07,LS6,Diazepam,Diazepam 10mg,Blue,Tablet,Oral,"Euphoria, Relaxed",Bromazolam,,53.8201,-1.5704
 W063594,2025-04-07,MK40,Diazepam,Valium Diazepam Martin Dow,Blue,Tablet,Oral,No Effect,Diazepam,,52.13655,-0.4866
-W063762,2025-04-07,EW52,Xanax/Alprazolam,Xanax,White,Tablet,Oral,Relaxed,Caffeine,"Bromazolam, Flubromazolam",,
+W063762,2025-04-07,EW52,Xanax/Alprazolam,Xanax,White,Tablet,Oral,Relaxed,Caffeine,"Bromazolam, Flubromazolam",0,0
 W063763,2025-04-07,AL74,Diazepam 10mg,Bensedin,White,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed",Ethylbromazolam,,51.7969,-0.1871
 W063771,2025-04-07,G82,Street Valium,Not Stated,Blue,Tablet,Oral,"Increased Energy, Increased Confidence, Memory Loss, Loss of consciousness",Bromazolam,,55.954800000000006,-4.5815222222222225
-W063673,2025-04-07,E83,Lorazepam 3mg Tablet,Lorus 3mg Lorazapam,White,Tablet,Not Stated,Not Stated,Lorazepam,,,
+W063673,2025-04-07,E83,Lorazepam 3mg Tablet,Lorus 3mg Lorazapam,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.53964,-0.01659
 W063773,2025-04-07,G82,Temazepam,Temazepam,White,Tablet,Oral,Relaxed,Bromazolam,,55.954800000000006,-4.5815222222222225
 W063774,2025-04-07,SP2,Alprazolam,Alpz-1 Neuro Vision,White,Tablet,Oral,"Euphoria, Relaxed","Quetiapine, Alprazolam",,51.094766666666665,-1.8667555555555555
 W063634,2025-04-07,HX2,Diazepam 10mg,ExPharma Benesdin Diazepam 10mg,White,Tablet,Not Stated,Not Stated,Diazepam,,53.7187,-1.9458
 000232444,2025-04-07,SY16,Alprazolam,Alprazolam,White,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss, Loss of consciousness",Alprazolam,,52.50787647058824,-3.3015823529411765
-W063580,2025-04-07,E33,Alprazolam,Alprazolam,White,Tablet,Oral,Relaxed,Alprazolam,,,
+W063580,2025-04-07,E33,Alprazolam,Alprazolam,White,Tablet,Oral,Relaxed,Alprazolam,,51.53964,-0.01659
 W063675,2025-04-07,PE8,Diazepam,Diazepam loose,Blue,,Not Stated,Not Stated,Bromazolam,,52.509825,-0.4508083333333333
 W063425,2025-04-07,SN4,Lorazepam,Lozicum Lorazapam 1mg,White,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed",Lorazepam,,51.50309473684211,-1.8051631578947367
 W063453,2025-04-07,SE11,Alprazolam,Kern ALpraz 2mg,White,Tablet,Oral,No Effect,Ethylbromazolam,,51.4881,-0.113125
@@ -2805,7 +2805,7 @@ W063624,2025-04-07,SY4,Diazepam,Diazepam - roche 10mg,Blue,Tablet,Not Stated,Not
 W063575,2025-04-07,N19,Clonazepam,Galenika Klonazepam,White,Tablet,Not Stated,Not Stated,Paracetamol,Bromazolam,51.5649,-0.1351
 W063627,2025-04-07,S427,Diazepam,Diazepam 10mg Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,53.21066,-1.4471733333333332
 W063674,2025-04-07,PE8,Diazepam ,Accord Diazepam 10mg,Blue,Tablet,Oral,Agitation,Ethylbromazolam,,52.509825,-0.4508083333333333
-W063444,2025-04-07,CF29,Valium 10mg,Martin Dow ltd,Blue,Tablet,Oral,"Euphoria, Increased Confidence, Enhanced Senses, Relaxed, Memory Loss",Diazepam,,,
+W063444,2025-04-07,CF29,Valium 10mg,Martin Dow ltd,Blue,Tablet,Oral,"Euphoria, Increased Confidence, Enhanced Senses, Relaxed, Memory Loss",Diazepam,,51.55733,-3.41384
 W063617,2025-04-07,LL28,Diazepam,Valium Diazepam,Blue,Tablet,Oral,"Enhanced Senses, Empathy, Relaxed, Memory Loss",Diazepam,,53.28348999999999,-3.7664
 W063576,2025-04-07,N19,Diazepam,Galenika Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,51.5649,-0.1351
 W063448,2025-04-08,PA6,10mg Diazepam,Valum Martin dow,Blue,Tablet,Oral,"Empathy, Relaxed",Diazepam,,55.8673,-4.532866666666666
@@ -3111,7 +3111,7 @@ W064655,2025-05-13,L25,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,Tramadol,,
 W064623,2025-05-13,EH1,Diazepam 10mg,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,55.9521,-3.1965
 000233868,2025-05-13,CF10,valium,Not Stated,Blue,Tablet,Oral,Relaxed,Ethylbromazolam,,51.48,-3.18
 W064626,2025-05-13,DN1,Xanax,Gh-ksalol,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,53.5228,-1.1312
-W064627,2025-05-13,PN11,Diazepam,GH- Accord,White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W064627,2025-05-13,PN11,Diazepam,GH- Accord,White,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W064561,2025-05-13,IP8,Lorazepam,Lorazepam,Yellow,Tablet,Not Stated,Not Stated,"Lorazepam, Metoprolol, Citalopram, Propranolol",,52.072692307692314,1.0596
 W064783,2025-05-13,CB23,valium,valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.21715,-0.0101058823529411
 W064544,2025-05-13,BT36,Xanax,MP Alpz,White,Tablet,Not Stated,Not Stated,"Alprazolam, Quetiapine",Tramadol,54.675533333333334,-5.9483
@@ -3166,7 +3166,7 @@ W065191,2025-05-22,YO12,Valium,Not Stated,Yellow,Tablet,Oral,"Increased Energy, 
 W065137,2025-05-22,CW9,Ppizer Xanac 0.5mg,Xanax,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.264406666666666,-2.5003200000000003
 W065157,2025-05-22,,Xanax,Alko-1 ,White,Tablet,Oral,Not Stated,Bromazolam,,0,0
 W065123,2025-05-22,RG12,Valium,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.4007,-0.7635
-W065058,2025-05-22,Unknown,Nitrazepam,PVL Nitrrazepam 5mg,White,Tablet,Oral,Not Stated,Nitrazepam,,,
+W065058,2025-05-22,Unknown,Nitrazepam,PVL Nitrrazepam 5mg,White,Tablet,Oral,Not Stated,Nitrazepam,,0,0
 W065122,2025-05-22,RG12,Valium,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.4007,-0.7635
 W065090,2025-05-22,SW22,Diazepam 5mg tablet,Accord diazepam 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.4548,-0.1158
 W065124,2025-05-22,RG12,Valium,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.4007,-0.7635
@@ -3197,7 +3197,7 @@ W065435,2025-05-28,SY10,Xanax,Not Stated,White,Tablet,Not Stated,Not Stated,Caff
 W065434,2025-05-28,SY10,red devil xanax,Not Stated,Red,Tablet,Not Stated,Not Stated,Caffeine,Clobromazolam,52.83394150943396,-3.1469735849056604
 W065370,2025-05-28,SN1,Xanax,Xanax 1mg tablet,White,Tablet,Oral,"Increased Confidence, Relaxed, Confusion",Clonazepam,,51.558,-1.7812
 W065408,2025-05-28,BT47,Clonazepam,Clonazepam Rivotril galenika,White,Tablet,Oral,"Euphoria, Increased Energy, Relaxed",Clonazepam,,54.94983333333333,-7.084177777777778
-W065417,2025-05-28,TS01,martin dow valium,valium 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W065417,2025-05-28,TS01,martin dow valium,valium 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.56398,-1.18343
 W065262,2025-05-28,SW22,Diazepam 5mg tablet,teva Diazepam 5mg tablet,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.4548,-0.1158
 W065317,2025-05-28,L2,Alprazolam,Viatris 0.5mg,Pink,Tablet,Not Stated,Not Stated,Alprazolam,,53.4106,-2.9779
 W065315,2025-05-28,WA27,Diazepam,Almus 5mg Diazepam tablet,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,53.416066666666666,-2.5810333333333335
@@ -3208,7 +3208,7 @@ W065372,2025-05-28,NP20,Xanax 2mg,Alprax xr2,Yellow,Tablet,Oral,Not Stated,No Ac
 W065308,2025-05-28,TR10,Xanax /alprazolam,Xanax red devil,Red,Tablet,Not Stated,Not Stated,"Caffeine, Clobromazolam",,50.16754,-5.11564
 W065316,2025-05-28,CH54,Xanax,Viatris ugy alprazolam,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.19930000000001,-3.03614
 W065318,2025-05-28,CF10,Xanax,galenika ksalol aplrazolam,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,51.48,-3.18
-000235561,2025-05-28,England,Xanax,Alprazolam,White,Tablet,Oral,Not Stated,Alprazolam,,,
+000235561,2025-05-28,England,Xanax,Alprazolam,White,Tablet,Oral,Not Stated,Alprazolam,,51.69058,-0.08817
 000235559,2025-05-28,NP12,Diazepam,Diazepam,Blue,,Oral,Not Stated,Bromazolam,,51.6678,-3.2075
 000235560,2025-05-28,NP12,benzodiazepine,Not Stated,Blue,Tablet,Oral,Relaxed,Clonazepam,,51.6678,-3.2075
 W065337,2025-05-28,TR10,Alprazolam,rlam-batch 210554,White,Tablet,Not Stated,Not Stated,Alprazolam,,50.16754,-5.11564
@@ -3391,7 +3391,7 @@ W066220,2025-07-01,LE8,Diazepam, valium 10mg Martin dowe,Blue,Tablet,Not Stated,
 W066279,2025-07-01,TQ2,Diazepam,Not Stated,Blue,Tablet,Oral,Not Stated,Diazepam,,50.4762,-3.546
 W066316,2025-07-01,AB44,Diazepam,valium ,Blue,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Increased Stamina, Increased Libido, Increased Strength, Relaxed, Memory Loss, Agitation, Insomnia",Diazepam,,57.6692,-2.49465
 W066320,2025-07-01,E2,Alprazolam,Ksalol,"White, Blue",Capsule,Oral,No Effect,Bromazolam,,51.5386,-0.055525
-W066123,2025-07-01,Unknown,Alprazolam,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazepam,,,
+W066123,2025-07-01,Unknown,Alprazolam,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazepam,,0,0
 W066277,2025-07-01,BS6,Clonazepam,Rnase-2 Clonazepam 2mg,White,Tablet,Oral,"Increased Confidence, Relaxed",Clonazepam,,51.465599999999995,-2.599066666666667
 W066255,2025-07-01,DN58,valium,Elipam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.53578181818182,-1.229072727272727
 W066264,2025-07-01,KT13,Diazepam,Valium,Blue,,Oral,Relaxed,Diazepam,,51.3722,-0.453
@@ -3427,7 +3427,7 @@ W066369,2025-07-02,AL5,Diazepam,Valium 10mg tablet (diazepam),Blue,Tablet,Not St
 W066383,2025-07-02,AB39,Benzidine-diazepam,valium Diazepam,Blue,Tablet,Oral,Relaxed,Diazepam,,56.9773,-2.2184
 W066352,2025-07-02,SK15,Temazepam,temazepam tablet 20mg,White,Tablet,Oral,Relaxed,Ethylbromazolam,,53.4841,-2.0591
 W066407,2025-07-02,M4,Clonazepam 2mg,Clonazepam IP 2mg,White,Tablet,Not Stated,Not Stated,Clonazepam,,53.4809,-2.2374
-W065598,2025-07-02,Unknown,Alprazolam,Alprazolam,White,Tablet,Oral,Relaxed,Tramadol,,,
+W065598,2025-07-02,Unknown,Alprazolam,Alprazolam,White,Tablet,Oral,Relaxed,Tramadol,,0,0
 W066436,2025-07-02,N1,Accord 10mg Diazepam,Accord Diazepam 10mg,Blue,Tablet,Oral,"Relaxed, Paranoia",Diazepam,,51.53669,-0.0944
 W066131,2025-07-02,BT5,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.58087142857143,-5.875314285714286
 W066408,2025-07-02,NE3,Diazepam 10mg,martin diazepam 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,55.003175,-1.6339
@@ -3435,7 +3435,7 @@ W066342,2025-07-02,GU15,Clonazepam 2mg,Rnaze clonazepam,"White, Yellow",Tablet,N
 000235565,2025-07-02,NP12,Alprazolam,Not Stated,White,Tablet,Oral,Not Stated,Alprazolam,,51.6678,-3.2075
 W066343,2025-07-02,RG1,Diazepam,Not Stated,Blue,Tablet,Oral,No Effect,Diazepam,,51.4563,-0.9711
 W066186,2025-07-02,KW1,Lorazepam,LN,White,Tablet,Oral,"Relaxed, Irregular Heartbeat, Memory Loss, Loss of consciousness",Lorazepam,,58.474271875,-3.2428062499999997
-W066275,2025-07-02,B56,Diazepam,martin dow valium 10mg,Blue,Tablet,Oral,"Increased Confidence, Relaxed",Diazepam,,,
+W066275,2025-07-02,B56,Diazepam,martin dow valium 10mg,Blue,Tablet,Oral,"Increased Confidence, Relaxed",Diazepam,,52.42641,-1.85659
 000231424,2025-07-02,NP20,valium,street valium,White,Tablet,Not Stated,Not Stated,Diazepam,,51.5877,-2.9984
 W066338,2025-07-02,CV9,diazepam,Diazepam,White,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed, Memory Loss, Confusion",Diazepam,,52.593988888888894,-1.561288888888889
 W066305,2025-07-02,DN1,Clonazepam,Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,53.5228,-1.1312
@@ -3499,7 +3499,7 @@ W066576,2025-07-09,PL27,Bensinden galenka diazepam 10mg,Besinden galenika diazep
 W066513,2025-07-09,CH51,Diazepam,Bensedin,White,Tablet,Oral,Relaxed,Ethylbromazolam,,53.19930000000001,-3.03614
 W066593,2025-07-09,ML8,Lorazepam,Not Stated,Yellow,Tablet,Not Stated,Not Stated,Lorazepam,,55.725675,-3.8645625
 W065939,2025-07-09,SK12,Bensiden Diazepam,Bensiden Diazepam,White,Tablet,Oral,"Increased Confidence, Empathy",Bromazolam,,53.351884210526315,-2.0920947368421055
-W066660,2025-07-09,E59N,Diazepam,valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W066660,2025-07-09,E59N,Diazepam,valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.53964,-0.01659
 W064233,2025-07-09,G82,Nitrazepam,Nitrazepam,White,Tablet,Oral,Relaxed,Phenazepam,,55.954800000000006,-4.5815222222222225
 W066568,2025-07-09,B90,Alprazolam,Rlam-1,White,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss",Alprazolam,,52.4107,-1.8195
 W066580,2025-07-09,SO15,Alprazolam,Rlam-1 Alprazolam,White,Tablet,Not Stated,Not Stated,Alprazolam,,50.913799999999995,-1.419675
@@ -3550,7 +3550,7 @@ W066697,2025-07-15,NW1,Nitrazepam,Nitrazepam PVL 5mg accord 5mg,White,Tablet,Not
 W066424,2025-07-15,KA11,Street valium,Not Stated,,Tablet,Not Stated,"Relaxed, No Effect",No Active Component Identified,,55.613125,-4.617725
 W066667,2025-07-15,SK4,Clonazepam,Galenika Rivotril,White,Tablet,Not Stated,Not Stated,Bromazolam,,53.4191,-2.1812
 W066387,2025-07-15,CM14,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.6213,0.3056
-W066819,2025-07-17,EU15,Alprazolam,Alprx,White,Tablet,Not Stated,Not Stated,Alprazolam,,,
+W066819,2025-07-17,EU15,Alprazolam,Alprx,White,Tablet,Not Stated,Not Stated,Alprazolam,,0,0
 W066848,2025-07-17,HR6,Chlordiazepoxide,Letap,"Green, Black",Capsule,Oral,"Increased Confidence, Relaxed, Irregular Heartbeat",Chlordiazepoxide,,52.215596363636365,-2.6785654545454545
 W066818,2025-07-17,GU13,Lorazepam,Lor2,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.2833,-0.8333
 W066705,2025-07-17,EX28,Rlam Alprazolam,Not Stated,White,Tablet,Not Stated,Not Stated,Alprazolam,,50.70541666666667,-3.529533333333333
@@ -3757,12 +3757,12 @@ W067706,2025-08-12,NE66,Benzo,bensedin,White,Tablet,Not Stated,Not Stated,Diazep
 W067806,2025-08-12,CM23,Alprazolam,rlam-1,White,Tablet,Not Stated,Not Stated,Tramadol,,51.89539,0.15618
 W067696,2025-08-12,SA1,Clonazepam 2mg,Clonazepam 2mg,White,Tablet,Oral,"Euphoria, Increased Energy, Enhanced Senses, Auditory Hallucinations, Visual Hallucinations, Memory Loss, Confusion, Panic Attack, Depression",Clonazepam,,51.633979999999994,-3.94848
 W067739,2025-08-12,KT4,Diazepam,galenika Bensedin,White,Tablet,Oral,Relaxed,Diazepam,,51.38995,-0.2472
-W067629,2025-08-12,L828,Diazepam,Diazepam,Orange,,Not Stated,No Effect,Diazepam,,,
+W067629,2025-08-12,L828,Diazepam,Diazepam,Orange,,Not Stated,No Effect,Diazepam,,53.47349,-2.92187
 W067716,2025-08-12,SO50,Diazepam,Not Stated,Yellow,Tablet,Not Stated,"Relaxed, Memory Loss",Diazepam,,50.9627,-1.3284714285714287
 W067628,2025-08-12,LS28,Diazepam,Diazepam,Yellow,Tablet,Oral,"Increased Confidence, Relaxed, Panic Attack, Depression, Suicidal Ideation",Diazepam,,53.81066666666667,-1.6737
 W067516,2025-08-12,PE2,Diazepam,Galenika Bensedin,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,52.55525,-0.2665666666666667
 W067719,2025-08-12,CF63,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.4172,-3.2614
-W067720,2025-08-12,CF03,Diazepam,Diazepam,White,,Oral,Not Stated,Diazepam,,,
+W067720,2025-08-12,CF03,Diazepam,Diazepam,White,,Oral,Not Stated,Diazepam,,51.55733,-3.41384
 000235416,2025-08-12,LD1,Daizepam,Diazepam tablet,White,Tablet,Oral,Relaxed,Diazepam,,52.2618,-3.3257903225806453
 W067676,2025-08-12,OX49,Clonazepam 2mg,Clonazepam tablet,White,Tablet,Oral,"Euphoria, Increased Confidence, Enhanced Senses, Empathy, Relaxed",Clonazepam,,51.6433,-1.0045
 W067811,2025-08-12,G13,Diazepam,Not Stated,Blue,Tablet,Oral,"Relaxed, Memory Loss, Confusion",Ethylbromazolam,,55.8935,-4.348
@@ -3826,18 +3826,18 @@ W068102,2025-08-20,CT5,Diazepam,Diazepam,Blue,Tablet,Not Stated,Relaxed,Diazepam
 W067925,2025-08-20,SW19,Aran pharma 1mg alprazolam,Aran pharam alprazolam 1mg ,White,Tablet,Oral,No Effect,No Active Component Identified,,51.42343333333333,-0.1973333333333333
 W068068,2025-08-20,BT5,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.58087142857143,-5.875314285714286
 W067933,2025-08-20,NE29,"Sidil, Diazepam 5mg","Sidil (diazepam) 5mg, Sqaure pharamacuticals",Pink,Tablet,Not Stated,Not Stated,Diazepam,,55.0165,-1.4493
-W067934,2025-08-20,WE29,Ativan phizer (lorazepam) 2mg,Ativan (lorazepam)Phizer pharamls 2mg,White,Tablet,Not Stated,Not Stated,Lorazepam,,,
+W067934,2025-08-20,WE29,Ativan phizer (lorazepam) 2mg,Ativan (lorazepam)Phizer pharamls 2mg,White,Tablet,Not Stated,Not Stated,Lorazepam,,0,0
 000233843,2025-08-20,NP20,Diazepam,Diazepam Valium,Blue,Tablet,Oral,Not Stated,Diazepam,,51.5877,-2.9984
 W068130,2025-08-20,RG1,Xanax,Xanax Ksalol,White,Tablet,Not Stated,"Euphoria, No Effect",Ethylbromazolam,,51.4563,-0.9711
 W068106,2025-08-20,TR2,valium 10mg,Valium 10mg,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,50.22666071428572,-4.961603571428571
-W068128,2025-08-20,RS1,Valium,Kern Prodes valium,Blue,Tablet,Oral,"Euphoria, No Effect",Ethylbromazolam,,,
+W068128,2025-08-20,RS1,Valium,Kern Prodes valium,Blue,Tablet,Oral,"Euphoria, No Effect",Ethylbromazolam,,0,0
 W068073,2025-08-20,AL5,Diazepam,Valium Accord ,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.8168,-0.3571
-000042271,2025-08-20,WP22,Diazepam 5mg,Acord Diazepam 5mg,Yellow,Tablet,Oral,Relaxed,Diazepam,,,
+000042271,2025-08-20,WP22,Diazepam 5mg,Acord Diazepam 5mg,Yellow,Tablet,Oral,Relaxed,Diazepam,,0,0
 W067833,2025-08-20,BL6,diazepam/Valium,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,53.608,-2.5757
 W067733,2025-08-20,CH61,Fluprazolam,Not Stated,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.36262000000001,-3.1188
 W068051,2025-08-20,SS91,Sedil 5mg (diazepam BP 5mg),Not Stated,"White, Yellow",Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss, Confusion, Depression",Diazepam,,51.54885,0.65005
 W068050,2025-08-20,SS91,bensedin 10mg (diazepam),Not Stated,White,Tablet,Oral,"Relaxed, Paranoia, Memory Loss, Confusion, Agitation, Insomnia, Depression",Diazepam,,51.54885,0.65005
-W068095,2025-08-20,GG15,Clonazepam,Rnazez clnazepam 2,White,Tablet,Not Stated,Not Stated,Clonazepam,,,
+W068095,2025-08-20,GG15,Clonazepam,Rnazez clnazepam 2,White,Tablet,Not Stated,Not Stated,Clonazepam,,0,0
 W068017,2025-08-20,SW22,Diazepam 5mg tablet,Diazepam 4mg tablet teva,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.4548,-0.1158
 W068057,2025-08-20,YO26,valium/Diazepam 10mg,Valium/Diazepam 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.9666,-1.1939666666666666
 W068052,2025-08-20,SS91,Valum 10mg (diazepam),Not Stated,Blue,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss, Confusion, Depression",Diazepam,,51.54885,0.65005
@@ -3896,7 +3896,7 @@ W068327,2025-08-28,SA3,Clonazepam 2mg rivotril,"Rivotril 2 clonazepa, usp 2mg",W
 W068387,2025-08-28,SK13,Teva diazepam,teva diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.4433,-1.949
 W068317,2025-08-28,CF62,Diazepam,Diazepam,White,Tablet,Oral,"Empathy, Relaxed",Ethylbromazolam,,51.4027,-3.37145
 W068206,2025-08-28,BN10,Valium,Valium (martin dow ltd),Blue,Tablet,Oral,Relaxed,Diazepam,,50.7927,-0.0065
-W068237,2025-08-28,K47,valium,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazolam,,,
+W068237,2025-08-28,K47,valium,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazolam,,0,0
 W068267,2025-08-28,CT5,Diazepam,Accord 10mg Diazepam,Blue,Tablet,Oral,Relaxed,"Paracetamol, Bromazolam",,51.3565,1.0400142857142858
 W068238,2025-08-28,ML28,Diazepam,Diazepam,,Tablet,Oral,"Relaxed, Memory Loss, Confusion, Loss of consciousness",Diazepam,,55.76568571428571,-3.8963428571428578
 W068207,2025-08-28,BN10,Diazepam,Diazpam Ackacoid 5mg ,Green,Tablet,Oral,"Relaxed, Agitation",Diazepam,,50.7927,-0.0065
@@ -3910,7 +3910,7 @@ W068274,2025-08-28,ST15,Diazepam 10mg,Valium 10mg Martin dow ltd,Blue,Tablet,Ora
 W068346,2025-08-28,BT47,clonazepam,rivotril galenika 2mg,White,Tablet,Not Stated,"Euphoria, Relaxed",Clonazepam,,54.94983333333333,-7.084177777777778
 W068348,2025-08-28,BT47,Alprazolam,gelanika ksalol alprazolam 1mg,White,Tablet,Oral,"Euphoria, Increased Confidence",Alprazolam,,54.94983333333333,-7.084177777777778
 W066236,2025-08-28,EH1,Diazepam,Not Stated,Blue,Tablet,Oral,No Effect,No Active Component Identified,,55.9521,-3.1965
-W068219,2025-08-28,CN16,Clonazepam,Rivotril 2mg,White,Tablet,Not Stated,Not Stated,"Paracetamol, Bromazolam",,,
+W068219,2025-08-28,CN16,Clonazepam,Rivotril 2mg,White,Tablet,Not Stated,Not Stated,"Paracetamol, Bromazolam",,0,0
 W068235,2025-08-28,CH51,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.19930000000001,-3.03614
 W068407,2025-09-01,CW9,valium,martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.264406666666666,-2.5003200000000003
 W068319,2025-09-01,CF62,Diazepam,Diazepam,Blue,Tablet,Oral,"Empathy, Relaxed",Ethylbromazolam,,51.4027,-3.37145
@@ -4040,7 +4040,7 @@ W068930,2025-09-15,NW1,Diazepam,Accord 5mg,Yellow,Tablet,Not Stated,Not Stated,D
 000231104,2025-09-15,CF10,Diazepam 10mg,Not Stated,Blue,Tablet,Oral,"Relaxed, Loss of consciousness",Diazepam,,51.48,-3.18
 W069034,2025-09-18,CF44,Lorazepam,Lorazepam,,Tablet,Oral,"Relaxed, Memory Loss, Loss of consciousness",Lorazepam,,51.7327125,-3.48293125
 W068655,2025-09-18,WV6,diazepam ,diazepam 5mg teva,Yellow,Tablet,Not Stated,Not Stated,Paracetamol,,52.59424545454545,-2.2206454545454544
-W068867,2025-09-18,Unknown,Alprazolam,Alprazolam (alprax) 2mg,Yellow,Tablet,Not Stated,Not Stated,Alprazolam,,,
+W068867,2025-09-18,Unknown,Alprazolam,Alprazolam (alprax) 2mg,Yellow,Tablet,Not Stated,Not Stated,Alprazolam,,0,0
 000237868,2025-09-18,CF72,Diazepam,Diazepam,White,Tablet,Oral,Relaxed,Diazepam,,51.530146153846154,-3.408415384615384
 W066235,2025-09-18,EH3,Diazepam,Not Stated,Blue,Tablet,Oral,Not Stated,Diazepam,,55.9521,-3.1965
 W069079,2025-09-18,BR35,Alprazolam,Ksalol Alprazolam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.4088,-0.0253
@@ -4140,9 +4140,9 @@ W069378,2025-10-02,BT67,Diazepam 10mg,Diazepam 10mg,White,Tablet,Not Stated,Not 
 W069344,2025-10-02,NR7,Clonazepam,Not Stated,White,Tablet,Oral,"Euphoria, Memory Loss, Confusion",Diazepam,,52.64305,1.3373
 W069309,2025-10-02,WA12,Xanax alprazolam,Alprazolam,Blue,Tablet,Not Stated,Not Stated,No Active Component Identified,,53.45125,-2.6198
 W069431,2025-10-02,OX13,Diazepam,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.673544444444445,-1.3561166666666666
-W069374,2025-10-02,IV02,Diazepam,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W069374,2025-10-02,IV02,Diazepam,Martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,57.65014,-4.74614
 W069382,2025-10-02,NR18,Alprazolam,Ksalol alprazolam 1mg,"White, Grey",Tablet,Oral,"Relaxed, Memory Loss, Confusion",Alprazolam,,52.57489230769231,1.0953538461538463
-W069439,2025-10-02,DR9,Clonazepam,Klonazepam,White,Tablet,Oral,Not Stated,Ethylbromazolam,,,
+W069439,2025-10-02,DR9,Clonazepam,Klonazepam,White,Tablet,Oral,Not Stated,Ethylbromazolam,,0,0
 W069438,2025-10-02,CF23,martin dow Diazepam 10mg,Martin dow diazepam 10mg,Blue,Tablet,Oral,Not Stated,Diazepam,,51.5144,-3.1545
 W069381,2025-10-02,WR18,Diazepam 10mg,Martin dow Valium 10mg,,Tablet,Oral,"Relaxed, Memory Loss, Confusion",Diazepam,,52.1894,-2.22
 W069488,2025-10-03,LA13,clonazepam,neuraxpharm,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.11367142857143,-3.193485714285714
@@ -4260,7 +4260,7 @@ W070066,2025-10-21,G63,Xanax,Green Mutant,Green,Tablet,Not Stated,Not Stated,Bro
 W070058,2025-10-21,LA2,Klonopin,Galenika,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.05346590909091,-2.6209113636363637
 W070072,2025-10-21,SA1,Valium,Not Stated,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.633979999999994,-3.94848
 W070099,2025-10-21,EH66,Alprazolam,R-lam Alprazolam,White,Tablet,Not Stated,Not Stated,Tramadol,,55.9617,-3.1844
-W070044,2025-10-21,CR1,Alprazolam,Ksalol,Blue,Tablet,Oral,"Relaxed, Paranoia",Ethylbromazolam,,,
+W070044,2025-10-21,CR1,Alprazolam,Ksalol,Blue,Tablet,Oral,"Relaxed, Paranoia",Ethylbromazolam,,51.3409,-0.09452
 W070024,2025-10-21,WN8,Almus Lorazepam,Lorazepam,White,Tablet,Oral,No Effect,Lorazepam,,53.5623,-2.7659875
 W070095,2025-10-21,SY21,Xanax bar,Red devil,,,Not Stated,Not Stated,"Caffeine, Clobromazolam, Rilmazafone",,52.670813513513515,-3.1976945945945947
 W069889,2025-10-21,RM12,DIAZEPAM 5MG,ALMUS DIAZEPAM 5MG,Yellow,Tablet,Oral,"Euphoria, Empathy, Relaxed, Chest Pains, Irregular Heartbeat, Memory Loss, Depression",Diazepam,,51.55323333333333,0.2085
@@ -4269,8 +4269,8 @@ W069881,2025-10-21,M16,DIAZEPAM,MARTIN DONS VALIUM,Black,Tablet,Not Stated,Not S
 W069788,2025-10-21,G72,Valium,Diazepam,White,Tablet,Oral,"Memory Loss, Loss of consciousness, Confusion",Clonazolam,,55.80098,-4.12986
 W069857,2025-10-21,CH6,Clonazepam,Galenika Rivotril,White,Tablet,Oral,"Euphoria, Relaxed, Confusion",Clonazepam,,53.255125,-3.1489
 W069884,2025-10-21,E5,Diazepam,Bensedin Diazepam,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.55991666666667,-0.0545166666666666
-W069890,2025-10-21,E59,Diazepam,Accord Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
-W069887,2025-10-21,E59,Diazepam,Valium,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,,
+W069890,2025-10-21,E59,Diazepam,Accord Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.53964,-0.01659
+W069887,2025-10-21,E59,Diazepam,Valium,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.53964,-0.01659
 W069871,2025-10-21,WD19,Klonazepam,Clonazepam,White,Tablet,Oral,Relaxed,Clonazepam,Quetiapine,51.6553,-0.396
 W069783,2025-10-21,TA4,Diazepam,Accord Diazepam,Blue,Tablet,Oral,"Relaxed, Confusion",Ethylbromazolam,,51.08138936170213,-3.287942553191489
 W069870,2025-10-21,SG19,Lorazepam,Lorus,White,Tablet,Not Stated,Not Stated,Lorazepam,,52.137609999999995,-0.188005
@@ -4350,14 +4350,14 @@ W070265,2025-10-28,DT40,DIAZEPAM,DIAZEPAM 2MG,White,Tablet,Oral,"Relaxed, Irregu
 W070078,2025-10-28,B29,xanax (1mg),Rlam-1 Aplrazolam Tablets I.P. 1mg,White,Tablet,Oral,Relaxed,No Active Component Identified,,52.4393,-1.9402
 W070249,2025-10-30,YO8,DIAZEPAM 10MG,DIAZEPAM 10MG ,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.77469393939394,-1.0269030303030302
 W070281,2025-10-30,SW4,xanx,medicines xanx,"White, Grey",Tablet,Oral,No Effect,Tramadol,,51.46758,-0.12912
-W070263,2025-10-30,TO8,DIAZEPAM 10MG,DIAZEPAM 10MG,White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W070263,2025-10-30,TO8,DIAZEPAM 10MG,DIAZEPAM 10MG,White,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W070262,2025-10-30,YO8,DIAZEPAM 10MG,DIAZEPAM 10MG,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.77469393939394,-1.0269030303030302
 W070394,2025-10-30,HR6,DIAZEPAM 10MG,BENSEDIN 10MG,White,Tablet,Oral,"Increased Confidence, Relaxed, Irregular Heartbeat",Diazepam,,52.215596363636365,-2.6785654545454545
 W070349,2025-10-30,LS18,DIAZEPAM 10MG,DIAZEPAM 10MG,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.838,-1.6404
 W070270,2025-10-30,M18,diazepam,Not Stated,Blue,Tablet,Oral,"Relaxed, Irregular Heartbeat, Depression",Ethylbromazolam,,53.4667,-2.1667
-W070278,2025-10-30,Y032,diazepam,bensedin,White,Tablet,Oral,Relaxed,Diazepam,,,
+W070278,2025-10-30,Y032,diazepam,bensedin,White,Tablet,Oral,Relaxed,Diazepam,,0,0
 W070234,2025-10-30,CM1,"DIAZEPAM, 10MG","ACCORD, DIAZEPAM TABLETS, 10MG",Blue,Tablet,Oral,No Effect,Ethylbromazolam,,51.76435714285714,0.4079
-W070338,2025-10-30,HV3,DIAZEPAM,ACCORD DIAZEPAM,Yellow,Tablet,Oral,Not Stated,Diazepam,,,
+W070338,2025-10-30,HV3,DIAZEPAM,ACCORD DIAZEPAM,Yellow,Tablet,Oral,Not Stated,Diazepam,,0,0
 W070229,2025-10-30,IM4,diazepam 10mg,accord diazepam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,54.21202380952381,-4.712890476190476
 W070248,2025-10-30,YO8,10MG DIAZEPAM ,DIAZEPAM 10MG,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.77469393939394,-1.0269030303030302
 W070279,2025-10-30,YO32,diazepam,Bensedin,White,Tablet,Oral,Relaxed,Diazepam,,54.0114375,-1.0430625
@@ -4374,8 +4374,8 @@ W070269,2025-10-30,SA15,diazepam, valium 10mg ,Blue,Tablet,Oral,Relaxed,Diazepam
 W070073,2025-10-30,SO19,LORAZEPAM,LORAZEPAM,White,Tablet,Not Stated,Not Stated,Lorazepam,,50.8993,-1.3670749999999998
 W070250,2025-10-30,YO8,DIAZEPAM 10MG,DIAZEPAM 10MG,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,53.77469393939394,-1.0269030303030302
 W070313,2025-10-30,BS4,Benzodiazepam,Benzodiazepam,Blue,Tablet,Not Stated,"Relaxed, No Effect",Diazepam,,51.4345,-2.55525
-W070332,2025-10-30,MI45,Alprazolam,Alprazolam 0.5mg gador,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,,
-W070398,2025-11-05,HB6,ALPRAZOLAM 1MG,KSARLOL 1MG,White,Tablet,Oral,"Relaxed, Irregular Heartbeat, Memory Loss",Alprazolam,,,
+W070332,2025-10-30,MI45,Alprazolam,Alprazolam 0.5mg gador,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,0,0
+W070398,2025-11-05,HB6,ALPRAZOLAM 1MG,KSARLOL 1MG,White,Tablet,Oral,"Relaxed, Irregular Heartbeat, Memory Loss",Alprazolam,,0,0
 W070348,2025-11-05,DL12,DIAZEPAM,DIAZEPAM 10MG,Green,Tablet,Oral,Relaxed,Ethylbromazolam,,54.560157142857136,-1.9837321428571428
 000237521,2025-11-05,CF47,VALIUM ,VALIUM (DIAZEPAM),Blue,Tablet,Oral,"No Effect, Relaxed",Ethylbromazolam,,51.7479,-3.3778
 W070488,2025-11-05,BN2,DIAZEPAM,DIAZEPAM,White,Tablet,Not Stated,Not Stated,Diazepam,,50.823825,-0.082825
@@ -4494,7 +4494,7 @@ W071083,2025-11-18,NW1,Diazepam,Teva,White,Tablet,Not Stated,Not Stated,Diazepam
 W071041,2025-11-18,OX11,Alprazolam,Alxan,White,Tablet,Oral,"Confusion, Panic Attack, Agitation, Insomnia, Headache, Tinnitus, Dizziness",Tramadol,,51.58721666666667,-1.2355166666666666
 W070627,2025-11-18,PO30,Diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,50.68416538461538,-1.3289153846153847
 W071073,2025-11-18,CF24,Alprazolam,Not Stated,White,Tablet,Oral,No Effect,Tramadol,,51.48,-3.18
-W070309,2025-11-18,E27,Lorazepam,Not Stated,Pink,Tablet,Not Stated,Not Stated,Lorazepam,,,
+W070309,2025-11-18,E27,Lorazepam,Not Stated,Pink,Tablet,Not Stated,Not Stated,Lorazepam,,51.53964,-0.01659
 W070712,2025-11-18,IM4,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.21202380952381,-4.712890476190476
 W071085,2025-11-18,NW1,Diazepam,Bensedin Galenika,White,Tablet,Not Stated,Not Stated,Diazepam,,51.52988181818182,-0.1471818181818182
 W071056,2025-11-18,SE9,Diazepam,martin Dow Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.44698000000001,0.0542799999999999
@@ -4550,12 +4550,12 @@ W071188,2025-11-24,KT12,Xanax,Alprazolam,White,Tablet,Not Stated,Not Stated,Alpr
 W071171,2025-11-24,SY13,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,52.94580322580645,-2.675132258064516
 W071209,2025-11-24,GL53,Diazepam 10mg,Diazepam 10mg martin dow ,Blue,,Not Stated,Not Stated,Diazepam,,51.8192,-2.05427
 W071096,2025-11-24,S421,diazepam 5mg,diazepam 5mg Almus ,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,53.21066,-1.4471733333333332
-W071097,2025-11-24,S241,diazepam 10mg,diazepam 10mg teva,Black,Tablet,Not Stated,Not Stated,Diazepam,,,
+W071097,2025-11-24,S241,diazepam 10mg,diazepam 10mg teva,Black,Tablet,Not Stated,Not Stated,Diazepam,,53.36415,-1.37866
 W071126,2025-11-24,GU22,xanax,alprazolam,White,Tablet,Not Stated,Not Stated,"Tramadol, Tramadol",,51.3157,-0.535
 W071068,2025-11-24,DN14,alprazolam ,ALPRX-1,White,Tablet,Oral,No Effect,Alprazolam,,53.7121625,-0.9026825
 W071092,2025-11-24,KY12,diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,56.087095,-3.539235
 W071163,2025-11-24,CH2,Alprazolam,Alprazolam,White,Tablet,Oral,Relaxed,Bromazolam,,53.25357,-2.85961
-W070897,2025-11-24,W7G,XANAX,ALXAN 1 BATCH MNT24035 MRG 05/2024,White,Tablet,Oral,"Tiredness, Increased Confidence, Fatigue, Depression, Memory Loss",Alprazolam,,,
+W070897,2025-11-24,W7G,XANAX,ALXAN 1 BATCH MNT24035 MRG 05/2024,White,Tablet,Oral,"Tiredness, Increased Confidence, Fatigue, Depression, Memory Loss",Alprazolam,,51.50726,-0.2037
 W071174,2025-11-24,CW9,Valium,Bensedin A,White,Tablet,Not Stated,Not Stated,Diazepam,,53.264406666666666,-2.5003200000000003
 W071175,2025-11-24,CW9,Valium,Bensedin B,White,Tablet,Not Stated,Not Stated,Diazepam,,53.264406666666666,-2.5003200000000003
 W071224,2025-11-24,NG5,Alprazolam,Alxan,White,Tablet,Not Stated,Not Stated,Alprazolam,,53.0006,-1.1315
@@ -4589,7 +4589,7 @@ W071469,2025-11-28,YO10,Lorazepam,Neurodelm-2 Lorazepam,Yellow,Tablet,Not Stated
 W071389,2025-11-28,HX7,Diazepam,Not Stated,Blue,Tablet,Oral,"No Effect, Memory Loss, Loss of consciousness, Insomnia",Zopiclone,,53.734109090909094,-2.0200181818181817
 W071454,2025-11-28,LU13,Valium,Valium,Blue,,Not Stated,Not Stated,Ethylbromazolam,,51.8693,-0.42528
 W071372,2025-11-28,PA10,Lorazepam,Lorazepam,White,Tablet,Oral,Relaxed,Lorazepam,,55.8316,-4.544733333333333
-W071467,2025-11-28,E96J,Diazepam,Accord Diazepam,Blue,Tablet,Oral,No Effect,Ethylbromazolam,,,
+W071467,2025-11-28,E96J,Diazepam,Accord Diazepam,Blue,Tablet,Oral,No Effect,Ethylbromazolam,,51.53964,-0.01659
 W071251,2025-11-28,CF63,"Midazolam ""Incepta Pharmacy""",Hypofast Midazolam,White,Tablet,Not Stated,Not Stated,Midazolam,,51.4172,-3.2614
 W071227,2025-11-28,WA7,Diazepam,Diazepam,White,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed",Diazepam,,53.324125,-2.7118
 W071376,2025-11-28,NW10,Lorazepam,Lorazepam,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.53758571428572,-0.2431214285714285
@@ -4601,7 +4601,7 @@ W071350,2025-12-03,ME10,Diazepam,Diazepam,Yellow,Granules,Oral,"Increased Confid
 000034689,2025-12-03,SA15,Xanax/Alprazolam,Not Stated,White,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed, Paranoia, Memory Loss, Insomnia, Depression",Ethylbromazolam,,51.74003,-4.187250000000001
 W071503,2025-12-03,GL56,Alprazolam,Galenika ksalol,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.985225,-1.69868
 W071610,2025-12-03,TW7,Alprazolam,Alprax XR2 Alprazolam,"White, Yellow",Tablet,Not Stated,Not Stated,Alprazolam,,51.4752,-0.3425
-W071518,2025-12-03,KG12,Valium,Loose,Blue,Tablet,Oral,No Effect,Ethylbromazolam,,,
+W071518,2025-12-03,KG12,Valium,Loose,Blue,Tablet,Oral,No Effect,Ethylbromazolam,,0,0
 W071505,2025-12-03,B77,Diazepam,Diazepam,Blue,Tablet,Oral,Relaxed,Diazepam,,52.6158,-1.666383333333333
 W071228,2025-12-03,WA8,Valium,Diazepam,Blue,Tablet,Oral,Relaxed,Ethylbromazolam,,53.36992857142857,-2.7397142857142858
 W071450,2025-12-03,NG5,Valium (Diazepam),Elipam,White,Tablet,Oral,"Empathy, Relaxed",Diazepam,,53.0006,-1.1315
@@ -4630,7 +4630,7 @@ W071590,2025-12-09,B29,Lorazepam,Lorazepam,White,Tablet,Not Stated,Not Stated,Lo
 W071608,2025-12-09,ML3,Diazepam,V-10 Diazepam,White,Tablet,Oral,"Increased Confidence, Relaxed, Confusion",Clonazolam,,55.76254285714286,-4.045457142857143
 W071667,2025-12-09,MK18,Xanax,Xanax,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.968651515151514,-0.965221212121212
 W071633,2025-12-09,BT12,Alprazolam,Alxan,White,Tablet,Oral,"Relaxed, Confusion",Alprazolam,,54.583299999999994,-5.9333
-W071636,2025-12-09,AB,Diazepam,Diazepam,Yellow,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed",Diazepam,,,
+W071636,2025-12-09,AB,Diazepam,Diazepam,Yellow,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed",Diazepam,,57.33961,-2.56026
 W071676,2025-12-09,SK14,Midazolam,Benquil Midazolam,White,Tablet,Not Stated,Not Stated,Midazolam,,53.45065,-2.04802
 W071572,2025-12-09,AL5,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Flualprazolam,,51.8168,-0.3571
 W071663,2025-12-09,AL5,Diazepam,MBL Dextripam,Blue,Tablet,Not Stated,Not Stated,Flualprazolam,,51.8168,-0.3571
@@ -4705,7 +4705,7 @@ W072004,2025-12-19,SR3,Bromazolam,Not Stated,"White, Grey",Powder,Not Stated,"Eu
 W072027,2025-12-19,NE23,Diazepam,Accord Diazepam,Blue,Tablet,Oral,Relaxed,Diazepam,,55.067877777777774,-1.560788888888889
 W072030,2025-12-19,NE23,Xanax,Pfizer Alprazolam,Pink,Tablet,Not Stated,Relaxed,Alprazolam,,55.067877777777774,-1.560788888888889
 W072033,2025-12-19,NE23,Clonazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazepam,,55.067877777777774,-1.560788888888889
-W071941,2025-12-19,GG13,Xanax Bars,Tankimazim,White,,Not Stated,Not Stated,Alprazolam,,,
+W071941,2025-12-19,GG13,Xanax Bars,Tankimazim,White,,Not Stated,Not Stated,Alprazolam,,0,0
 W072147,2025-12-19,BN1,Alprazolam,Galenika Ksalol Xanax,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,50.8614,-0.1204166666666666
 W072078,2025-12-19,BT9,Xanax,Alxan,White,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed, Loss of consciousness",Alprazolam,,54.575,-5.925
 W072084,2025-12-19,BT47,Diazepam,Diazepam Roche Ltd,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.94983333333333,-7.084177777777778
@@ -4714,7 +4714,7 @@ W071885,2025-12-19,SE9,Diazepam 2mg tablet,Diazepam 2mg tablet,White,Tablet,Not 
 W072082,2025-12-19,BT47,Clonazepam,Clonazepam Novumgem,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,54.94983333333333,-7.084177777777778
 W071971,2025-12-19,BT67,Diazepam,Accord Diazepam- Pharmachoice,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,54.48503333333334,-6.287166666666667
 W072048,2025-12-19,SE5,Xanax,Alprazolam,White,Tablet,Oral,No Effect,Tramadol,Paracetamol,51.474575,-0.090125
-W071939,2025-12-19,GG13,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Zolpidem,,,
+W071939,2025-12-19,GG13,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Zolpidem,,0,0
 W071990,2025-12-19,BS70,Diazepam,Valium,Blue,Tablet,Not Stated,No Effect,Diazepam,,51.4767,-2.5572
 W071955,2025-12-19,OX10,Alprazolam,Alprx,White,Tablet,Oral,No Effect,"Tramadol, Alprazolam",,51.61514705882353,-1.1267411764705884
 W072023,2025-12-19,SG14,Lorazepam,Not Stated,Yellow,Tablet,Oral,"Increased Confidence, Relaxed, Nausea, Paranoia, Memory Loss, Confusion, Loss of consciousness, Agitation, Insomnia, Depression, Suicidal Ideation","Lorazepam, Propanolol",,51.811775,-0.11705
@@ -4779,7 +4779,7 @@ W072165,2025-12-24,SE14,Diazepam,Diazepam (Martin Dow),Blue,Tablet,Not Stated,No
 W072239,2025-12-24,GL53,Lorazepam,Lorazepam Nerodelm,Yellow,Tablet,Not Stated,Not Stated,"Citalopram, Lorazepam",,51.8192,-2.05427
 W072249,2025-12-24,GU23,Valium,Valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.30242,-0.48888
 W072267,2025-12-24,HA3,Xanax Alprazolam,Ksalol Galenika,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.59936666666667,-0.3307333333333333
-W072275,2025-12-24,BG2,Clonazepam,Clonazepam Auden,White,Tablet,Oral,"Empathy, Relaxed",Clonazepam,,,
+W072275,2025-12-24,BG2,Clonazepam,Clonazepam Auden,White,Tablet,Oral,"Empathy, Relaxed",Clonazepam,,0,0
 W072273,2025-12-24,AL5,Martin Dow Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.8168,-0.3571
 W072365,2025-12-31,NW3,Diazepam,Martin Dow Valium,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.5462,-0.168075
 W072344,2025-12-31,G63,4MG ALPRAZOLAM ,4MG XANAX (SUPER),White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,56.03654399999999,-4.3500119999999995
@@ -4805,14 +4805,14 @@ W072332,2025-12-31,EH25,Diazepam,Sedil Diazepam,Pink,Tablet,Not Stated,Not State
 W072431,2026-01-04,NN56,Diazepam ,accord diazepam 5mg,Yellow,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Relaxed",Diazepam,,52.242575,-0.93795
 W072495,2026-01-04,B240,Clonazepam 2mg,Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,52.526349999999994,-1.809
 W072478,2026-01-05,S427,DIAZEPAM,BENSEDIN DIAZEPAM 10MG,White,Tablet,Not Stated,Not Stated,Diazepam,,53.21066,-1.4471733333333332
-W072432,2026-01-05,N67,TRMAZEPAM,REMESTAN,Colourless,Capsule,Not Stated,Not Stated,Temazepam,,,
+W072432,2026-01-05,N67,TRMAZEPAM,REMESTAN,Colourless,Capsule,Not Stated,Not Stated,Temazepam,,51.58307,-0.11961
 W072479,2026-01-05,SE17,VALIUM,VALIUM,"White, Blue",Liquid,Not Stated,Not Stated,Diazepam,,51.48563333333333,-0.1028333333333333
 W072471,2026-01-05,S40,diazepam 10mg,diazepam 10mg (bensedin),White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.234,-1.4462
 W072454,2026-01-05,GU15,alprazolam ,alprex 1mg,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.337,-0.7426
 W072470,2026-01-05,S40,DIAZEPAM 10MG,DIAZEPAM 10MG (BENSEDIN),White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.234,-1.4462
 100004525,2026-01-05,EX32,DIAZEPAM 10MG,BENSEDIN 10MG (DIAZEPAM),White,Tablet,Not Stated,"Empathy, Relaxed",Diazepam,,51.07364,-3.97823
 W072489,2026-01-05,DL2,xanax,xanax 1mg (alprx-1),White,Tablet,Oral,No Effect,Alprazolam,,54.53115,-1.624575
-W072433,2026-01-05,N67,TENAZEPAM,TEMAZAP-CT,"Colourless, White",Capsule,Not Stated,Not Stated,Temazepam,,,
+W072433,2026-01-05,N67,TENAZEPAM,TEMAZAP-CT,"Colourless, White",Capsule,Not Stated,Not Stated,Temazepam,,51.58307,-0.11961
 W072491,2026-01-05,SE1,DIAZEPAM,DIAZEPAM,White,Tablet,Not Stated,Not Stated,Diazepam,,51.49874615384616,-0.0930384615384615
 W072428,2026-01-05,G63,ALPRAZOLAM (XANAX-4MG),4MG XANAX,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,56.03654399999999,-4.3500119999999995
 W072494,2026-01-06,B240,Clonazepam 2mg,Clonazepm 2mg alison,White,Tablet,Not Stated,Not Stated,Clonazepam,,52.526349999999994,-1.809
@@ -4937,18 +4937,18 @@ W073008,2026-01-23,NG18,Diazepam 10mg,Galenika bensedin bl4cksven ,White,Tablet,
 W072961,2026-01-23,BT28,MSJ,MSJ,Yellow,Tablet,Not Stated,Increased Strength,Methylclonazepam,,54.5421,-6.1562
 W067941,2026-01-23,NR4,Alprazolam,Alprazolam,Yellow,Tablet,Not Stated,Not Stated,Alprazolam,,52.61646,1.24368
 W073056,2026-01-26,B14,Clonazepam,ritotril 2mg (radiant pharma),White,Tablet,Not Stated,Not Stated,Clonazepam,,52.4174,-1.8898
-000239602,2026-01-26,NP1,Valium ,valium 10mg,Blue,Tablet,Oral,"Increased Energy, Increased Confidence, Relaxed",Diazepam,,,
+000239602,2026-01-26,NP1,Valium ,valium 10mg,Blue,Tablet,Oral,"Increased Energy, Increased Confidence, Relaxed",Diazepam,,51.77681,-3.04241
 W073117,2026-01-26,LD8,Valium,Not Stated,Yellow,Tablet,Oral,"Relaxed, Anxiety",Diazepam,,52.262570833333335,-3.0537541666666663
 W073143,2026-01-26,SW33,Diazepam 10mg,diazepam 10mg,White,Tablet,Oral,No Effect,Ethylbromazolam,,51.487975000000006,-0.165875
 W073138,2026-01-26,PL18,Diazepam,Valium (diazepam),Blue,Tablet,Oral,Relaxed,Diazepam,,50.5103,-4.209883333333334
 W073259,2026-01-26,FY3,Valium,Not Stated,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,53.8119,-3.0226
 W073046,2026-01-26,TR18,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,50.120720000000006,-5.537180000000001
 W073136,2026-01-26,SA12,valium,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,51.61181666666667,-3.7703
-W073116,2026-01-26,LO8,Valium,Diazepam,Blue,Tablet,Oral,Relaxed,Diazepam,,,
+W073116,2026-01-26,LO8,Valium,Diazepam,Blue,Tablet,Oral,Relaxed,Diazepam,,0,0
 W073144,2026-01-26,LD8,valium,Diazepam,White,Tablet,Oral,Relaxed,Diazepam,,52.262570833333335,-3.0537541666666663
 W073103,2026-01-26,NP20,Xanax,Not Stated,Grey,Tablet,Oral,Not Stated,Alprazolam,,51.5877,-2.9984
 W073113,2026-01-26,W3,Xanax,Maprazax/ alprazolam,Grey,Tablet,Oral,Not Stated,Alprazolam,,51.51048333333333,-0.2657166666666666
-W073150,2026-01-26,D11,Xanax /alprazolam,Rlam,White,Tablet,Not Stated,Not Stated,Methylclonazepam,,,
+W073150,2026-01-26,D11,Xanax /alprazolam,Rlam,White,Tablet,Not Stated,Not Stated,Methylclonazepam,,0,0
 W073125,2026-01-26,LL11,Xanax ( alprazolam),Not Stated,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.064506666666674,-3.052973333333333
 W073164,2026-01-26,TD9,diazepam,Diazepam,White,Tablet,Oral,"Euphoria, Relaxed",Diazepam,,55.39354782608696,-2.707571739130435
 W073167,2026-01-26,DD8,Alprazolam,Alprazolam (rlam-1),White,Tablet,Not Stated,Not Stated,Alprazolam,,56.61369895833334,-2.9763291666666665
@@ -5020,7 +5020,7 @@ W073556,2026-02-03,OL42,Xanax,Alpzar,White,Tablet,Not Stated,Not Stated,Alprazol
 W073403,2026-02-03,GU16,Temazepam,Teva Temazepam,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.298275,-0.71955
 W073370,2026-02-03,SS0,Diazepam,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.54745,0.6974
 000237880,2026-02-03,CF72,Diazepam,Accord Diazepam,Blue,Tablet,Oral,"Relaxed, Agitation",Bromazolam,,51.530146153846154,-3.408415384615384
-W073410,2026-02-03,W84B,Lorazepam 2mg,Not Stated,White,Tablet,Not Stated,Not Stated,Lorazepam,,,
+W073410,2026-02-03,W84B,Lorazepam 2mg,Not Stated,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.50726,-0.2037
 W073317,2026-02-03,CH5,Clonazepam,Clonazepam,White,Tablet,Not Stated,Not Stated,Clonazepam,,53.19930000000001,-3.03614
 W073402,2026-02-03,SA12,Valium,Bensedin,White,Tablet,Not Stated,Not Stated,Diazepam,,51.61181666666667,-3.7703
 W073440,2026-02-03,NW1,Valium,Bensedin Galenika,White,Tablet,Not Stated,Not Stated,Diazepam,,51.52988181818182,-0.1471818181818182
@@ -5031,7 +5031,7 @@ W073448,2026-02-03,NW10,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Di
 W073446,2026-02-03,NW10,Diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,51.53758571428572,-0.2431214285714285
 W073180,2026-02-03,SS0,Xanax,Xanax,Pink,Tablet,Not Stated,Not Stated,Alprazolam,,51.54745,0.6974
 W073287,2026-02-03,LE15,Clobromazolam Raw Powder,UK Logistics TOR,Yellow,Powder,Not Stated,Not Stated,Clobromazolam,,52.64713725490195,-0.6979862745098039
-W073491,2026-02-03,E97R,Alprazolam,Ksalol Alprazolam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,,
+W073491,2026-02-03,E97R,Alprazolam,Ksalol Alprazolam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.53964,-0.01659
 W073433,2026-02-03,BN10,Alprazolam,Alprazolam,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,50.7927,-0.0065
 W073542,2026-02-03,S70,Diazepam,Diazepam Accord,Blue,Tablet,Oral,"Euphoria, Empathy, Relaxed, Depression",Ethylbromazolam,,53.53123333333334,-1.4773333333333334
 000237884,2026-02-03,CF72,Diazepam,Diazepam Elipam,White,Tablet,Oral,"Relaxed, Paranoia, Agitation, Tiredness",Diazepam,,51.530146153846154,-3.408415384615384
@@ -5064,7 +5064,7 @@ W072425,2026-02-03,IP15,Diazepam,Diazepam (martin dow),Blue,Tablet,Oral,Anxiety,
 W073430,2026-02-03,TS12,Alprazolam 1mg,Alprazolam 1mg,White,Tablet,Oral,"Chest Pains, Irregular Heartbeat, Paranoia, Confusion, Panic Attack",Tramadol,,54.5516,-0.963011111111111
 W073427,2026-02-03,E8,Diazepam,Diazepam,Blue,Tablet,Oral,"Increased Confidence, Enhanced Senses, Relaxed, Memory Loss, Confusion",Diazepam,,51.548,-0.0629
 W073416,2026-02-03,SA1,Alprazolam xanax 1mg,Alprazolam xanax 1mg,Blue,Tablet,Not Stated,"Euphoria, Auditory Hallucinations, Relaxed, Paranoia, Memory Loss",Alprazolam,,51.633979999999994,-3.94848
-W073311,2026-02-03,E34,Valium diazpeam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,,
+W073311,2026-02-03,E34,Valium diazpeam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.53964,-0.01659
 000239603,2026-02-03,NP23,Valium,Not Stated,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.7771,-3.2079
 W073313,2026-02-03,E3,Xanax/ alprazolam,Not Stated,White,Tablet,Not Stated,Not Stated,"Bromazolam, Tramadol",,51.527657142857144,-0.0265714285714285
 W073271,2026-02-03,PR4,Diazepam 10mg,Diazpam 10mg,White,Tablet,Oral,"Euphoria, Relaxed",Ethylbromazolam,,53.755025714285715,-2.8387542857142853
@@ -5099,7 +5099,7 @@ W073551,2026-02-06,OL42,Diazepam 10mg,Diazepam 10mg,White,Tablet,Not Stated,Not 
 W073555,2026-02-06,WF2,Xanax,Xanax,Green,Tablet,Not Stated,Not Stated,Bromazolam,,53.66534,-1.51568
 W073354,2026-02-06,CM1,Eppam clonazepam 2mg,Not Stated,White,Tablet,Not Stated,Not Stated,Clonazepam,,51.76435714285714,0.4079
 W073428,2026-02-06,FK3,Diazepam,d/5 JHL,Yellow,Tablet,Oral,Relaxed,Diazepam,,56.0114,-3.7218
-W073590,2026-02-06,TS01,Diazepam,martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W073590,2026-02-06,TS01,Diazepam,martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.56398,-1.18343
 W073501,2026-02-06,TR2,Diazepam,Bensedin 10mg,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,50.22666071428572,-4.961603571428571
 W073535,2026-02-06,NP19,Diazepam,Bensedin galenika diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,51.5888,-2.9638
 W073338,2026-02-06,DN31,Alprazolam,alprazolam,Orange,Tablet,Oral,Relaxed,Alprazolam,,53.5702,-0.088
@@ -5269,7 +5269,7 @@ W074258,2026-02-25,M33,Diazepam,Accord ,Yellow,Tablet,Not Stated,Not Stated,Diaz
 W073570,2026-02-25,B179,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.4585,-1.9573
 W074343,2026-02-25,E9,Alprazolam ,alprazolam Procalm,White,Tablet,Not Stated,Not Stated,Alprazolam,,51.5394,-0.0414
 W073522,2026-02-25,B179,Diazepam 10mg,Daizepam 10mg accord,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.4585,-1.9573
-W074340,2026-02-25,B39,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Oral,"Increased Energy, Breathlesness, Irregular Heartbeat, Memory Loss, Paranoia, Confusion, Agitation, Insomnia",Ethylbromazolam,,,
+W074340,2026-02-25,B39,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Oral,"Increased Energy, Breathlesness, Irregular Heartbeat, Memory Loss, Paranoia, Confusion, Agitation, Insomnia",Ethylbromazolam,,52.42641,-1.85659
 W074349,2026-02-25,CR01,Xanax,4mg xanax yellow r039,Yellow,Tablet,Oral,Not Stated,Bromazolam,,51.3703,-0.060975
 W074358,2026-02-25,NW5,Diazepam 10mg,Diazepam (galenika bensedin) 10mg,White,Tablet,Not Stated,Not Stated,Diazepam,,51.5517,-0.1413
 W074353,2026-02-25,NW5,Nitrazepam,nitrazepam,White,Tablet,Oral,"No Effect, Insomnia",Nitrazepam,,51.5517,-0.1413
@@ -5303,7 +5303,7 @@ W074442,2026-02-27,TS5,Diazepam,Diazepam (galenika),White,Tablet,Not Stated,Not 
 W073569,2026-02-27,B179,Diazepam 10mg,Diazepam 10mg accord ,Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.4585,-1.9573
 W074310,2026-02-27,B240,Rivotril 2mg,Galenika rivotril,White,Tablet,Not Stated,Not Stated,Clonazepam,,52.526349999999994,-1.809
 W074416,2026-02-27,YO23,Valium Martin dow diazepam 10mg,Martin dow diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.914883333333336,-1.1672333333333331
-W074433,2026-02-27,G59,Diazepam,Not Stated,White,Tablet,Oral,Relaxed,Bromazolam,,,
+W074433,2026-02-27,G59,Diazepam,Not Stated,White,Tablet,Oral,Relaxed,Bromazolam,,55.94832,-4.39039
 W074371,2026-02-27,LE2,Xanax,Xanax,Grey,Tablet,Not Stated,Not Stated,Alprazolam,,52.60181666666667,-1.1167166666666668
 W074461,2026-02-27,AB51,Diazepam,Sedil 5mg,Orange,Tablet,Oral,"Anxiety, Euphoria, Paranoia, Memory Loss, Confusion, Agitation",Diazepam,,57.276892045454545,-2.442275
 W074374,2026-02-27,E2,Xanax,Alprazolam trman 1mg,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,51.5386,-0.055525
@@ -5321,7 +5321,7 @@ W074598,2026-03-09,G403,Xanax,Alprazolam 1mg,Orange,Tablet,Not Stated,Not Stated
 W074589,2026-03-09,YO8,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.77469393939394,-1.0269030303030302
 W074624,2026-03-09,BT67,Diazepam 10mg,Diazepam 10,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.48503333333334,-6.287166666666667
 000239671,2026-03-09,NP4,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,51.718515789473685,-3.030521052631579
-W074615,2026-03-09,G7,alprazolam,Ksalol,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,,
+W074615,2026-03-09,G7,alprazolam,Ksalol,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,55.94832,-4.39039
 W074551,2026-03-09,OX1,Diazepam,Bensedin diazepam 10mg,White,Tablet,Oral,Relaxed,Ethylbromazolam,,51.72478,-1.275
 000235891,2026-03-09,CF10,Valium,Not Stated,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.48,-3.18
 W074632,2026-03-09,SW1,Diazepam,Martin dow valium,Purple,Tablet,Not Stated,Not Stated,Diazepam,,51.495583333333336,-0.1417916666666666
@@ -5347,7 +5347,7 @@ W074518,2026-03-09,ML3,Diazepam,sedil 5mg Diazepam,Yellow,Tablet,Oral,"Increased
 W074457,2026-03-09,EH54,valium,Not Stated,White,Powder,Oral,"Euphoria, Relaxed, Loss of consciousness",Etizolam,,55.9029,-3.5226
 000236992,2026-03-09,CF45,Valium,Not Stated,Blue,,Oral,"Euphoria, Relaxed",Diazepam,,51.66452,-3.3537
 W074530,2026-03-09,PA26,diazepam,valium (diazepam),Blue,Tablet,Not Stated,Not Stated,Diazepam,,56.25834285714286,-4.9370714285714286
-W074409,2026-03-09,TS01,Alprazolam,Alpzar 1,White,Tablet,Not Stated,Not Stated,"Chlorpheniramine, Paracetamol",,,
+W074409,2026-03-09,TS01,Alprazolam,Alpzar 1,White,Tablet,Not Stated,Not Stated,"Chlorpheniramine, Paracetamol",,54.56398,-1.18343
 W074492,2026-03-09,KT2,5MG TEVA DIAZEPAM,Not Stated,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.4186,-0.2904
 W074326,2026-03-09,CF10,MSJ,Not Stated,Yellow,Tablet,Not Stated,Not Stated,Methylclonazepam,,51.48,-3.18
 W074718,2026-03-10,SR4,diazepam,accord diazepam 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,54.9004,-1.4255
@@ -5368,7 +5368,7 @@ W074672,2026-03-10,RG14,XANAX 1MG,TEHRAN DAROU 1MG XANAX,Blue,Tablet,Oral,"Eupho
 W073391,2026-03-10,BT67,DIAZEPAM 10MG,DIAZEPAM 10MG,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.48503333333334,-6.287166666666667
 W074611,2026-03-10,TF42,DIAZEPAM 5MG,DIAZEPAM 5MG ACCORD ,Yellow,Tablet,Oral,No Effect,Diazepam,,52.66903333333334,-2.4797666666666665
 W074676,2026-03-10,BN1,ALPRAZOLAM,ALPRASFE 1MG,White,Tablet,Oral,"Relaxed, Nausea",Alprazolam,,50.8614,-0.1204166666666666
-W074660,2026-03-10,E27N,DIAZEPAM 10MG,DIAZEPAM 10MG,Blue,Tablet,Oral,"Relaxed, Loss of consciousness",Diazepam,,,
+W074660,2026-03-10,E27N,DIAZEPAM 10MG,DIAZEPAM 10MG,Blue,Tablet,Oral,"Relaxed, Loss of consciousness",Diazepam,,51.53964,-0.01659
 W074662,2026-03-10,HP13,DIAZEPAM,DIAZEPAM,White,Tablet,Not Stated,Not Stated,Diazepam,,51.6374,-0.7626
 W074382,2026-03-10,FK10,VALIUM,Not Stated,Blue,Tablet,Oral,"Relaxed, Vomiting",Bromazolam,,56.10687777777778,-3.7534
 W074567,2026-03-10,CF14,ksaloalprazolam 1mg,galenika ksalon 1mg,Blue,Tablet,Oral,"Increased Confidence, Empathy, Relaxed, Memory Loss, Confusion",Alprazolam,,51.5199,-3.204
@@ -5395,13 +5395,13 @@ W074697,2026-03-13,G12,DIAZEPAM 10MG,BENSEDIN - 69364,White,Powder,Not Stated,No
 W074851,2026-03-13,BN1,CLONAZEPAM,MSJ,White,,Not Stated,Not Stated,Bromazolam,,50.8614,-0.1204166666666666
 000239670,2026-03-13,NP4GB,VALIUM,VALIUM (DIAZEPAM),Blue,Tablet,Oral,"Increased Confidence, Increased Stamina, Relaxed, Chest Pains, Paranoia, Confusion, Agitation, Violence/Aggression",Diazepam,,51.718515789473685,-3.030521052631579
 W074812,2026-03-13,W2,ALPRAZOLAM ,GALENIKA KSALOL,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,51.51413636363636,-0.1886454545454545
-W074808,2026-03-13,SLO,DIAZEPAM,DIAZEPAM / VALIUM,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W074808,2026-03-13,SLO,DIAZEPAM,DIAZEPAM / VALIUM,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.51155,-0.65291
 W074809,2026-03-13,CO15,DIAZEPAM,VALLIUM,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.8002,1.168175
 000237524,2026-03-13,CF48,VALIUM / DIAZEPAM,VALIUM / DIAZEPAM,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.73028000000001,-3.37198
 W074850,2026-03-13,BN1,DIAZEPAM ,"'DIAZEPAM 10MG""",Blue,Tablet,Not Stated,Not Stated,Clobromazolam,,50.8614,-0.1204166666666666
 W074811,2026-03-13,W2,DIAZEPAM,GALENIKA BENSEDIN,White,Tablet,Not Stated,Not Stated,Diazepam,,51.51413636363636,-0.1886454545454545
-W074821,2026-03-13,B56,DIAZEPAM 10MG,GALENIKA BENSEDIN,White,Tablet,Oral,Relaxed,Ethylbromazolam,,,
-W074826,2026-03-13,B56,DIAZEPAM 10MG,VALIUM (MARTIN DOW / ROCHE),Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W074821,2026-03-13,B56,DIAZEPAM 10MG,GALENIKA BENSEDIN,White,Tablet,Oral,Relaxed,Ethylbromazolam,,52.42641,-1.85659
+W074826,2026-03-13,B56,DIAZEPAM 10MG,VALIUM (MARTIN DOW / ROCHE),Blue,Tablet,Not Stated,Not Stated,Diazepam,,52.42641,-1.85659
 W074757,2026-03-13,GL50,diazepam,diazpam 10 oigital vision diazepam,White,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed",Diazepam,,51.9,-2.0833
 W074969,2026-03-17,DE1,DIAZEPAM 10MG,DIAZEPAM TERPIA 10MG COMPRIMATE,White,Tablet,Oral,Relaxed,No Active Component Identified,,52.9228,-1.4766
 W074956,2026-03-17,S21,alprax xr2 alprazolam 2mg,alprax xr2 alprazolam BP 2mg ,Yellow,Tablet,Oral,Not Stated,Alprazolam,,53.3123,-1.3394
@@ -5411,7 +5411,7 @@ W073796,2026-03-17,BS13,valium,martin dow,Blue,Tablet,Oral,"Euphoria, Empathy, R
 000236542,2026-03-17,CF37,benzodiazepine: clonazepam,clonazepam,Yellow,Tablet,Oral,Not Stated,Clonazepam,,51.613815384615386,-3.3598076923076925
 W075010,2026-03-17,OX13,diazepam,valium (diazepam) 10mg martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,51.673544444444445,-1.3561166666666666
 W074857,2026-03-17,DT4,DIAZEPAM,DIAZEPAM,Blue,Tablet,Not Stated,Not Stated,Diazepam,,50.60802,-2.4613799999999997
-W074951,2026-03-17,N66D,DIAZEPAM 10MG,NO MARKING ON TABLET,White,Tablet,Oral,"No Effect, Relaxed",Ethylbromazolam,,,
+W074951,2026-03-17,N66D,DIAZEPAM 10MG,NO MARKING ON TABLET,White,Tablet,Oral,"No Effect, Relaxed",Ethylbromazolam,,51.58307,-0.11961
 W074871,2026-03-17,BT1,CLONAZEPAM 2MG,PSICOFARMA CLONAZEPAM 2MG,White,Tablet,Not Stated,Not Stated,Clonazepam,,54.5833,-5.9333
 W074965,2026-03-17,KA14,NITRAZAPAM,NITRAZAPAM (ACCORD),White,Tablet,Not Stated,Not Stated,Nitrazepam,,55.7393,-4.6776
 W074945,2026-03-17,FK7,DIAZEPAM,DIAZEPAM,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,56.0861125,-3.9108875
@@ -5424,14 +5424,14 @@ W074968,2026-03-17,DE1,diazepam 10mg,accord diazepam 10mg,Blue,Tablet,Oral,Relax
 W074970,2026-03-17,DE1,diazepam 10mg,Not Stated,Blue,Tablet,Oral,Relaxed,Diazepam,,52.9228,-1.4766
 W074868,2026-03-17,EH15 2RG,LORAZEPAM 2MG,LORAZEPAM 2MG,Pink,Tablet,Oral,Relaxed,Lorazepam,,55.948033333333335,-3.1120666666666668
 W074902,2026-03-17,SK22,DIAZEPAM,BLUE MARTIN DOWE,Blue,,Not Stated,Not Stated,Diazepam,,53.3733,-1.9875
-W074886,2026-03-17,P197,MARTIN DOW DIAZEPAM 10MG,MARTIN DOW DIAZEPAM 10MG,Blue,,Oral,"Euphoria, Empathy, Relaxed, Memory Loss",Diazepam,,,
+W074886,2026-03-17,P197,MARTIN DOW DIAZEPAM 10MG,MARTIN DOW DIAZEPAM 10MG,Blue,,Oral,"Euphoria, Empathy, Relaxed, Memory Loss",Diazepam,,0,0
 W074884,2026-03-17,KT12,DIAZEPAM,DIAZPAM-10 (DIGITAL VISION),White,Tablet,Not Stated,Not Stated,Diazepam,,51.3765,-0.4111
 W074913,2026-03-17,SA1,DIAZEPAM,NO LABEL,Blue,Tablet,Oral,"Relaxed, Memory Loss, Confusion, Loss of consciousness",Ethylbromazolam,,51.633979999999994,-3.94848
 W072613,2026-03-17,FK4,valium,valium,Blue,Tablet,Oral,Not Stated,"Bromazolam, N-ethylpentedrone",,55.99558,-3.9131
 W074931,2026-03-17,BS37 5EV,XANAX + KETAMINE,2 CLEAN ,"White, Grey",Crystalline,Snort / Sniff,"Euphoria, Empathy, Auditory Hallucinations, Visual Hallucinations, Chest Pains, Irregular Heartbeat, Nosebleeds, Nausea, Paranoia, Memory Loss, Confusion, Panic Attack, Agitation, Depression, Insomnia, Suicidal Ideation",Ketamine,,51.53419375,-2.4391125
 W074916,2026-03-17,BS2,benzodiazepine,loose,Blue,Tablet,Not Stated,Not Stated,Bromazolam,,51.4552,-2.5966
 W075016,2026-03-18,LS6,ALPRAZOLAM,ALPRAZ XR2,Yellow,Tablet,Oral,"Increased Confidence, Relaxed",No Active Component Identified,,53.8201,-1.5704
-W075059,2026-03-18,W55J,DIAZEPAM,Not Stated,White,,Not Stated,Not Stated,Paracetamol,,,
+W075059,2026-03-18,W55J,DIAZEPAM,Not Stated,White,,Not Stated,Not Stated,Paracetamol,,51.50726,-0.2037
 W075063,2026-03-18,SK13,DIAZEPAM,ACCORD 10MG DIAZEPAM ,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.4433,-1.949
 W075025,2026-03-18,BS2,DIAZEPAM,BENSIDIN,White,Tablet,Oral,"Increased Confidence, Relaxed",Ethylbromazolam,,51.4552,-2.5966
 W075026,2026-03-18,BS2,DIAZEPAM,BENSIDIN,White,Tablet,Oral,"Increased Confidence, Relaxed",Ethylbromazolam,,51.4552,-2.5966
@@ -5473,10 +5473,10 @@ W075150,2026-03-24,BS2,Clonazepam,Clonazepam,Yellow,Tablet,Not Stated,Not Stated
 W075109,2026-03-24,N128,Alprazolam,Alprazolam,White,Tablet,Not Stated,"Relaxed, Memory Loss, Agitation",Tramadol,,51.6077,-0.166
 W075142,2026-03-24,HU55,MSJ diazepam,Msj,Blue,Tablet,Oral,Not Stated,Ethylbromazolam,,53.7603,-0.3758
 W075196,2026-03-24,PE28,klonopin,Clonazepam,White,Tablet,Oral,"Euphoria, Increased Confidence, Relaxed, Nausea, Dizziness",Clonazepam,,52.3305,-0.1865
-W075033,2026-03-24,F31E,Alprazolam,Not Stated,Blue,,Not Stated,Not Stated,Alprazolam,,,
+W075033,2026-03-24,F31E,Alprazolam,Not Stated,Blue,,Not Stated,Not Stated,Alprazolam,,0,0
 W075175,2026-03-24,SO51,diazepam,Pingu valium,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.01539047619048,-1.494095238095238
 W075049,2026-03-24,PR76,Diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,53.64461428571428,-2.6670142857142856
-W075032,2026-03-24,F31E,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,,
+W075032,2026-03-24,F31E,Diazepam,Not Stated,Blue,Tablet,Not Stated,Not Stated,Diazepam,,0,0
 W075161,2026-03-24,SA12,Daizepam 10mg MSJ,Diazepam 10mg MSJ,Blue,Tablet,Oral,"Relaxed, Nausea, Memory Loss, Confusion",Ethylbromazolam,,51.61181666666667,-3.7703
 W075159,2026-03-24,SA12,Diazepam 10mg MSJ,MSj,Blue,Tablet,Oral,Relaxed,Ethylbromazolam,,51.61181666666667,-3.7703
 W075188,2026-03-24,LU6,Xanax 500 Microgram,Xanax Alprazolam viatris 500 microgram,Pink,Tablet,Not Stated,Not Stated,Alprazolam,,51.8686,-0.5463600000000001
@@ -5494,7 +5494,7 @@ W075299,2026-03-25,NW5,temazepam,temazepam,White,Tablet,Oral,Not Stated,Ethylbro
 W075201,2026-03-25,MK18,Diazepam,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,51.968651515151514,-0.965221212121212
 W075254,2026-03-25,GU14,diazepam,valium 10mg,Blue,Tablet,Not Stated,"Euphoria, Relaxed",Diazepam,,51.2955,-0.7908
 W075228,2026-03-26,CV2,galenika ksalol 1mg,galenika kslol 1mg,Black,Tablet,Not Stated,"Euphoria, Increased Energy, Increased Confidence, Increased Strength, Relaxed",Alprazolam,,52.424525,-1.459175
-W075296,2026-03-27,W36,Xanax (alpazolam),Xanax (aplazolam),Grey,Tablet,Oral,Not Stated,Alprazolam,,,
+W075296,2026-03-27,W36,Xanax (alpazolam),Xanax (aplazolam),Grey,Tablet,Oral,Not Stated,Alprazolam,,51.50726,-0.2037
 W075325,2026-03-27,OX49,valium,valium,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.6433,-1.0045
 W075330,2026-03-31,PL15,Alprazolam,Alprazolam,"White, Green",Tablet,Oral,Not Stated,Alprazolam,,50.636073333333336,-4.411035
 W075389,2026-03-31,CV32,Diazepam,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,52.303333333333335,-1.5231666666666666
@@ -5524,7 +5524,7 @@ W075335,2026-04-07,DL8,Lorazepam,Lorazpam 1mg genesis europe,White,Tablet,Not St
 W075378,2026-04-07,AB43,Diazepam 5mg,JHL D5,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,57.65489545454545,-2.046884090909091
 W075462,2026-04-07,BT15,Diazepam,Daizepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,54.5833,-5.9333
 W075452,2026-04-07,G65,Diazepam,Nitrazepam,White,Tablet,Not Stated,Not Stated,Nitrazepam,,55.97357000000001,-4.05812
-W075459,2026-04-08,DEAT,diazepam 10mg,Elipam diazepam 10mg,White,Tablet,Oral,Relaxed,Diazepam,,,
+W075459,2026-04-08,DEAT,diazepam 10mg,Elipam diazepam 10mg,White,Tablet,Oral,Relaxed,Diazepam,,52.96649,-1.56867
 W075548,2026-04-08,DY7,Clonazepam 2mg,Clonazepam rudharjack,Orange,Tablet,Oral,"No Effect, Nausea",Clonazepam,,52.479425,-2.243125
 W075575,2026-04-08,PH2,Alprazolam,Alprazolam,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,56.37225438596491,-3.356345614035088
 W075504,2026-04-08,EH53,valium,Not Stated,Yellow,Tablet,Not Stated,Relaxed,Diazepam,,55.897575,-3.479025
@@ -5541,7 +5541,7 @@ W075502,2026-04-08,B37,"Alazipan, nitrozipan, pregablin",Not Stated,,Tablet,Oral
 W075550,2026-04-08,BH25,MSJ 10mg Valium,MSj 10mg Valium,Blue,Tablet,Oral,Not Stated,Methylclonazepam,,50.75084,-1.66298
 W075644,2026-04-09,SY4,Diazepam,Diazepam accord 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,52.7651,-2.7190144927536233
 W075580,2026-04-09,SS71,Diazepam 40mg,Diazepam 10mg,White,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.55652,0.58128
-W075634,2026-04-09,N36,Diazepam,Diazepam 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,,
+W075634,2026-04-09,N36,Diazepam,Diazepam 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,51.58307,-0.11961
 W075684,2026-04-09,ML66,Valium,martin dow 10mg diazepam,Blue,Tablet,Oral,Increased Confidence,Diazepam,,55.876992307692305,-3.925407692307692
 W075683,2026-04-09,ML66,10mg diazepam,10mg diazepam martin dow,Blue,Tablet,Not Stated,Not Stated,Diazepam,,55.876992307692305,-3.925407692307692
 W075641,2026-04-09,SY4,diazepam,Diazepam - accord 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,52.7651,-2.7190144927536233
@@ -5580,7 +5580,7 @@ W075666,2026-04-13,G83,street valium,Not Stated,White,Tablet,Oral,"Relaxed, Naus
 W075779,2026-04-14,G4,diazepam,Diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,55.8651,-4.2576
 W075692,2026-04-14,PR76,diazepam,Diazepam,Blue,Tablet,Not Stated,Not Stated,Diazepam,,53.64461428571428,-2.6670142857142856
 W075726,2026-04-14,HP13,Alprazolam,ksalol 1mg alprazolam,Blue,Tablet,Not Stated,Not Stated,Alprazolam,,51.6374,-0.7626
-W075701,2026-04-14,N66,Xanax,galenika alprozolam 1mg,White,Tablet,Not Stated,Not Stated,Bromazolam,,,
+W075701,2026-04-14,N66,Xanax,galenika alprozolam 1mg,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.58307,-0.11961
 W075742,2026-04-14,PL14,Valium (diazepam),martin dow valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,50.46451290322581,-4.464809677419355
 W075700,2026-04-14,GU16,Alprazolam 1mg,Ksaslol 1mg,Blue,Tablet,Not Stated,Not Stated,Ethylbromazolam,,51.298275,-0.71955
 W075665,2026-04-14,KY14,10mg diazepam,martin dow valium,Blue,Tablet,Not Stated,Not Stated,Diazepam,,56.3091,-3.2373083333333335
@@ -5591,8 +5591,8 @@ W075921,2026-04-14,LS28,Diazepam,martin dow 10mg,Blue,Tablet,Not Stated,Not Stat
 W075669,2026-04-14,KY14,accord nitrazepam 5mg,acord nitrazepam tablet 5mg NA1668,White,Tablet,Not Stated,Not Stated,Nitrazepam,,56.3091,-3.2373083333333335
 W075686,2026-04-14,SY23,Xanax 1mg,Alprazolam,White,Tablet,Oral,Not Stated,Chlorpheniramine,,52.34458541666667,-3.9885
 W075687,2026-04-14,SY23,Red devil xanax,red devil,Red,Tablet,Oral,Not Stated,"Caffeine, Diazepam",Clobromazolam,52.34458541666667,-3.9885
-W075735,2026-04-14,G7,valium,Not Stated,White,Tablet,Oral,"Paranoia, Memory Loss, Confusion, Loss of consciousness",Clonazolam,,,
-W075668,2026-04-14,G8,Diazepam,Not Stated,White,Tablet,Oral,Not Stated,Bromazolam,,,
+W075735,2026-04-14,G7,valium,Not Stated,White,Tablet,Oral,"Paranoia, Memory Loss, Confusion, Loss of consciousness",Clonazolam,,55.94832,-4.39039
+W075668,2026-04-14,G8,Diazepam,Not Stated,White,Tablet,Oral,Not Stated,Bromazolam,,55.94832,-4.39039
 W075818,2026-04-14,WA6,Diazepam,Diazepam 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,53.26614166666667,-2.732791666666667
 W075785,2026-04-14,BN17,Diazepam,Elipam,White,Tablet,Not Stated,Not Stated,Diazepam,,50.81636,-0.5498000000000001
 W075795,2026-04-14,PE28,Xanax,Alprazolam,White,Tablet,Not Stated,Not Stated,Alprazolam,,52.3305,-0.1865
@@ -5610,7 +5610,7 @@ W075830,2026-04-15,CT68,10mg diazepam,martin dow valium 10mg,Blue,Tablet,Oral,"E
 000232424,2026-04-15,SY21,Diazepam,diazepam 10mg,Blue,Tablet,Oral,Not Stated,Ethylbromazolam,,52.670813513513515,-3.1976945945945947
 W076000,2026-04-16,S11,Lorazepam 2mg,Lorazepam,Orange,Tablet,Not Stated,Not Stated,Lorazepam,,53.3608,-1.5084
 W075775,2026-04-16,PH1,Diazepam,Roche 10,White,Tablet,Oral,"Chest Pains, Breathlesness, Nausea, Vomiting, Memory Loss, Confusion, Loss of consciousness",Bromazolam,,56.43174736842105,-3.4980552631578945
-W075998,2026-04-16,England,Lorazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Lorazepam,,,
+W075998,2026-04-16,England,Lorazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Lorazepam,,51.69058,-0.08817
 W075970,2026-04-16,SR3,Diazepam,Sedil diazepam 5mg,Yellow,Tablet,Not Stated,Not Stated,Diazepam,,54.874233333333336,-1.4153666666666669
 W075967,2026-04-16,SR3,Diazepam,Accord diazepam,Yellow,Tablet,Not Stated,Not Stated,Diazepam,Paracetamol,54.874233333333336,-1.4153666666666669
 W075982,2026-04-16,BL00,Diazepam,Diazepam,White,Tablet,Not Stated,Not Stated,Diazepam,,53.654875,-2.312775
@@ -5621,7 +5621,7 @@ W075999,2026-04-17,HA3,Lorazepam,Not Stated,White,Tablet,Not Stated,Not Stated,L
 W075953,2026-04-17,ZE2,Valium,Valium (diazepam) 10mg,Blue,Tablet,Not Stated,Not Stated,Diazepam,,60.381213580246914,-1.2736148148148148
 W075988,2026-04-17,CF48,Diazepam,Diazepam 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,51.73028000000001,-3.37198
 000234167,2026-04-17,CF10,Diazepam,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,51.48,-3.18
-W076050,2026-04-22,Unknown,Diazepam,Not Stated,White,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss, Confusion",Diazepam,,,
+W076050,2026-04-22,Unknown,Diazepam,Not Stated,White,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss, Confusion",Diazepam,,0,0
 W076130,2026-04-22,TA2,Diazepam 10mg,Not Stated,Blue,Tablet,Not Stated,Not Stated,No Active Component Identified,,51.04662,-3.08832
 W076121,2026-04-22,DA16,Xanax,Xanax,Pink,Tablet,Oral,"Not stated,  ",Alprazolam,,51.4625,0.1075999999999999
 W076117,2026-04-22,L8,Diazepam,Galenika besedin 10mg diazepam,White,Tablet,Oral,"Not stated,  ",Diazepam,,53.4106,-2.9779
@@ -5691,7 +5691,7 @@ W075756,2026-04-29,NE29,NITRAZEPAM 5MG (ACCORD PHARMACUTICAL'S),NITRAZEPAM 5MG A
 W100102,2026-04-29,PH1,VALIUM,Not stated,White,Tablet,Oral,"Chest pains, Irregular heartbeat, Memory loss, Confusion, Loss of consciousness",No active compound identified,,56.43174736842105,-3.4980552631578945
 W100109,2026-04-29,NE21,DIAZAPAM 5MG,DIAZAPAM 5MG,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,54.9583,-1.718925
 W100100,2026-04-29,PH1,VALIUM,Not stated,White,Tablet,Not stated,"Not stated,  ",Dihydrocodeine,,56.43174736842105,-3.4980552631578945
-W073581,2026-04-29,EK8,XANAX,Not stated,Blue,Tablet,Oral,Relaxed,Alprazolam,,,
+W073581,2026-04-29,EK8,XANAX,Not stated,Blue,Tablet,Oral,Relaxed,Alprazolam,,0,0
 W075753,2026-04-29,NE29,BENSEDIN 10MG (DIAZEPAM 10MG),GALENIKA PHARMACUTICAL'S BENSEDIN 10MG (DIAZEPAM),White,Tablet,Not stated,"Not stated,  ",Diazepam,,55.0165,-1.4493
 W076141,2026-04-29,BH6,DIAZEPAM,Not stated,Blue,Tablet,Oral,"Increased stamina, Relaxed, Depression",Diazepam,,50.72485,-1.7821
 000237208,2026-04-30,CF36,valium,Msj,Blue,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,51.48453333333333,-3.6951
@@ -5703,14 +5703,14 @@ W100171,2026-04-30,SW9,ALPRAZOLAM,SUBZENTUS LABOTORIES - ALPZAR 1MG ALPRAZOLAM,C
 W100144,2026-04-30,SY4,LORAZEPAM,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Lorazepam,,52.7651,-2.7190144927536233
 W100146,2026-04-30,SY4,LORAZEPAM,Not stated,Blue,Tablet,Not stated,"Not stated,  ","Diazepam, Lorazepam",,52.7651,-2.7190144927536233
 W075755,2026-04-30,NE29,LORAZEPAM 1MG (GENUS),LORAZEPAM 1MG GENUS PHARMACUTICALS,Blue,Tablet,Not stated,"Not stated,  ",Lorazepam,,55.0165,-1.4493
-W100091,2026-04-30,Not stated,ALPRAZOLAM BP 1MG,Not stated,Colourless,Tablet,Oral,Euphoria,No active compound identified,,,
+W100091,2026-04-30,Not stated,ALPRAZOLAM BP 1MG,Not stated,Colourless,Tablet,Oral,Euphoria,No active compound identified,,0,0
 W100145,2026-04-30,SY4,LORAZEPAM,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Lorazepam,,52.7651,-2.7190144927536233
 W100123,2026-04-30,BN6,LORAZAPAM 2.5MG,HEMOFARM LORAZEPAM 2.5MG,Blue,Tablet,Not stated,"Not stated,  ",Lorazepam,,50.92262,-0.14494
 W100199,2026-04-30,ST10,REPLEK XANAX,ALPRAZOLAM,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.994534615384616,-1.9419576923076924
 W100098,2026-04-30,LL49,Diazepam,martin dow,Blue,Tablet,Oral,"Not stated,  ",Diazepam,,52.942910000000005,-4.16
 W100026,2026-04-30,PA23,valium 10mg,Diazepam 10mg bensidine,White,Tablet,Oral,"Relaxed, Chest pains",Diazepam,,55.988997142857144,-4.98592
 W100110,2026-04-30,SN25,XANAX,NONE,Pink,Tablet,Oral,Relaxed,Bromazepam,,51.558,-1.7812
-W100126,2026-04-30,W68,DIAZEPAM,CRESCENT DIAZEPAM 10MG A/278,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,,
+W100126,2026-04-30,W68,DIAZEPAM,CRESCENT DIAZEPAM 10MG A/278,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,51.50726,-0.2037
 W100156,2026-04-30,SY4,DIAZEPAM,DIAZEPAM - ROCHE 10MG,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,52.7651,-2.7190144927536233
 W075754,2026-04-30,NE29,Alprazolam,Alprax-2-xr Alprazolam 2mg Opsogn pharmacuticals,Yellow,Tablet,Not stated,"Not stated,  ",Alprazolam,,55.0165,-1.4493
 W100165,2026-04-30,SY4,DIAZEPAM,DIAZEPAM - ROCHE 10MG,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,52.7651,-2.7190144927536233
@@ -5745,14 +5745,14 @@ W100164,2026-05-01,SY4,Diazepam,Diazepam roche 10mg,Blue,Tablet,Not stated,"Not 
 000234327,2026-05-01,CF11,Lorazepam,MA holder genethics europe ltd,White,Tablet,Oral,"Euphoria, Increased confidence, Relaxed, Vomiting, Memory loss, Confusion, Suicidal ideation",Lorazepam,,51.48,-3.18
 W100257,2026-05-01,TN1,Diazepam,Bensedin 10mg,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.1325,0.2633
 W100255,2026-05-01,TQ46,Diazepam,Elikem elipam-10,White,Tablet,Not stated,"Not stated,  ",Diazepam,,50.424,-3.5713
-000232925,2026-05-01,Not stated,Diazepam,Not stated,Blue,Tablet,Oral,Loss of consciousness,Diazepam,,,
+000232925,2026-05-01,Not stated,Diazepam,Not stated,Blue,Tablet,Oral,Loss of consciousness,Diazepam,,0,0
 W100149,2026-05-01,SY4,Lorazepam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Lorazepam,,52.7651,-2.7190144927536233
 W100143,2026-05-01,SY4,Lorazepam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Lorazepam,,52.7651,-2.7190144927536233
 W100137,2026-05-01,SY4,Alprazolam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.7651,-2.7190144927536233
 W100202,2026-05-01,LE2,Kaslol xanax 1mg,ksalol xanax 1mg,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.60181666666667,-1.1167166666666668
 000039757,2026-05-01,LL65,diazepam,10,Blue,Tablet,Oral,Relaxed,Diazepam,,53.289686206896555,-4.534455172413793
 W100201,2026-05-01,LE1,Ksalol xanax fresh stock,ksalol xanax fresh stock,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.6386,-1.1317
-W100272,2026-05-01,G6,Bensedins,bensedin 10mg,White,Tablet,Oral,"Euphoria, Increased confidence, Empathy, Memory loss, Agitation, Panic attack",Diazepam,,,
+W100272,2026-05-01,G6,Bensedins,bensedin 10mg,White,Tablet,Oral,"Euphoria, Increased confidence, Empathy, Memory loss, Agitation, Panic attack",Diazepam,,55.94832,-4.39039
 W100162,2026-05-01,SY4,Diazepam,Diazepam roche 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,52.7651,-2.7190144927536233
 W100152,2026-05-01,SY4,Alprazolam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.7651,-2.7190144927536233
 W100138,2026-05-01,SY4,Alprazolam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.7651,-2.7190144927536233
@@ -5770,13 +5770,13 @@ W100362,2026-05-06,KY4,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  "
 W100329,2026-05-06,BB11,Diazepam,Diazepam,Blue,Tablet,Not stated,"Euphoria, No effect",Diazepam,,53.79165,-2.275
 W100332,2026-05-06,LS18,Diazepam 10mg,bensedin 10mg diazepam,White,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,53.838,-1.6404
 W100392,2026-05-06,BA6,Xanax,Alprazolam,White,Tablet,Oral,No effect,Tramadol,,51.140458333333335,-2.708916666666666
-W100264,2026-05-06,Not stated,Diazepam and dihydrocodeine,Not stated,White,Tablet,Not stated,"Not stated,  ",Dihydrocodeine,,,
+W100264,2026-05-06,Not stated,Diazepam and dihydrocodeine,Not stated,White,Tablet,Not stated,"Not stated,  ",Dihydrocodeine,,0,0
 W100429,2026-05-06,DH99,Clonazepam 2mg neuraxpharm,Clonazepam neauraxpham,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.786,-1.5566
 W100371,2026-05-06,EH22,Diazepam,diazepam,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,55.90278333333333,-3.078175
 W100428,2026-05-06,DH99,Clonazepam 2mg neuraxpharm,Not stated,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.786,-1.5566
 W100398,2026-05-06,W7,Diazepam 10mg,Diazepam Ip 10mg,White,Tablet,Oral,No effect,Diazepam,,51.5118,-0.3358999999999999
 W100430,2026-05-06,DH99,Clonazepam 2mg neuraxphram,clonazepam,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.786,-1.5566
-W100311,2026-05-06,Not stated,Diazepam,Not stated,Blue,Tablet,Oral,"Euphoria, Relaxed",Ethylbromazolam,,,
+W100311,2026-05-06,Not stated,Diazepam,Not stated,Blue,Tablet,Oral,"Euphoria, Relaxed",Ethylbromazolam,,0,0
 W100426,2026-05-06,DH99,Clonazepam 2mg neuraxpharm,clonazepam 2mg neuraxpharm,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.786,-1.5566
 W100366,2026-05-06,G83,Street valium,Not stated,Brown,Capsule,Oral,"Euphoria, Increased confidence, Increased senses, Auditory hallucinations, Visual hallucinations, Relaxed, Memory loss, Confusion, Agitation, Suicidal ideation, Violence",No active compound identified,,56.03989166666666,-4.6006583333333335
 W076236,2026-05-07,LL12,diazepam,diazepam,White,Powder,Oral,"Euphoria, Relaxed",Paracetamol,,53.104020000000006,-3.0036
@@ -5793,8 +5793,8 @@ W076223,2026-05-07,HD1,Diazepam 5mg,Diazepam 5mg accord,Yellow,Tablet,Not stated
 W100408,2026-05-07,S63,Alprazolam,xanax,White,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,53.50789999999999,-1.34018
 W076225,2026-05-07,WR10,Alprazolam,alprazolam,White,Tablet,Not stated,"Not stated,  ",Chlorpheniramine,,52.11444545454546,-2.047613636363636
 W100382,2026-05-07,KY12,Diazepam,Diazepam,Blue,Tablet,Oral,"Relaxed, Confusion",Diazepam,,56.087095,-3.539235
-W100336,2026-05-07,B22,Galenika rivotril 2mg,galenika rivotril 2mg,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,,
-W100344,2026-05-07,B22,Galenika ksalol 1mg,Galenika ksalol 1mg,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,,
+W100336,2026-05-07,B22,Galenika rivotril 2mg,galenika rivotril 2mg,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,52.42641,-1.85659
+W100344,2026-05-07,B22,Galenika ksalol 1mg,Galenika ksalol 1mg,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,52.42641,-1.85659
 W100445,2026-05-07,PH2,Diazepam,valium martin dow,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,56.37225438596491,-3.356345614035088
 W100409,2026-05-07,S63,Diazepam,Diazepam,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,53.50789999999999,-1.34018
 W100578,2026-05-11,EH32,Etizolam,Not stated,Pink,Powder,Snort / Sniff,"Increased confidence, Increased stamina, Increased libido, Increased strength, Auditory hallucinations, Chest pains, Vomiting, Memory loss","Ketamine, MDMA",Cocaine,55.97811428571429,-2.9193571428571423
@@ -5810,11 +5810,11 @@ W100450,2026-05-11,B24,Clonazepam 2mg,Not stated,White,Tablet,Not stated,"Not st
 W100537,2026-05-11,M14,diazepam,galenika bensedin (diazepam),White,Tablet,Not stated,"Not stated,  ",Diazepam,,53.4482,-2.2257
 W100536,2026-05-11,M14,alprazolam,gelenika ksalol alprazolam,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,53.4482,-2.2257
 W100590,2026-05-11,TN16,Diazepam,Diazepam accord,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,51.2871,0.0597833333333333
-W100571,2026-05-11,Not stated,Valium,Not stated,White,Tablet,Not stated,Relaxed,Diazepam,,,
+W100571,2026-05-11,Not stated,Valium,Not stated,White,Tablet,Not stated,Relaxed,Diazepam,,0,0
 W100509,2026-05-11,FK9,valium,Not stated,White,Tablet,Oral,"Relaxed, Loss of consciousness",Diazepam,,56.1436875,-3.9315
-W100588,2026-05-11,AB1,Clonazepam,Clonazepam,White,Tablet,Oral,"Euphoria, Relaxed",Clonazepam,,,
-W100582,2026-05-11,AB1,Diazepam,Diazepam,Blue,Tablet,Oral,"Euphoria, Relaxed",Diazepam,,,
-W100587,2026-05-11,AB1,Clonazepam,Clonazepam,White,Tablet,Oral,"Euphoria, Relaxed",Clonazepam,,,
+W100588,2026-05-11,AB1,Clonazepam,Clonazepam,White,Tablet,Oral,"Euphoria, Relaxed",Clonazepam,,57.33961,-2.56026
+W100582,2026-05-11,AB1,Diazepam,Diazepam,Blue,Tablet,Oral,"Euphoria, Relaxed",Diazepam,,57.33961,-2.56026
+W100587,2026-05-11,AB1,Clonazepam,Clonazepam,White,Tablet,Oral,"Euphoria, Relaxed",Clonazepam,,57.33961,-2.56026
 W100538,2026-05-11,M14,Alprazolam,uptohn xanax alprazolam,Pink,Tablet,Not stated,"Not stated,  ",Alprazolam,,53.4482,-2.2257
 W100581,2026-05-11,SA73,lorazepam 2mg,lorazepam tablets lora-2,White,Tablet,Not stated,"Not stated,  ",Lorazepam,,51.719835714285715,-4.983364285714286
 W100493,2026-05-11,BA10,xanax (alprazolam),Alprazolam 1mg Alxan-1 medicross,White,Tablet,Oral,No effect,Tramadol,,51.11111428571429,-2.4373142857142858
@@ -5822,7 +5822,7 @@ W100606,2026-05-13,SN2,TEMAZEPAM,TEMAZEPAM TEVA,Colourless,Tablet,Not stated,"No
 W100564,2026-05-13,CR4,Xanax alprazolam,2mg xanax alprazolam,White,Powder,Snort / Sniff,No effect,Caffeine,Clobromazolam,51.3936,-0.163
 W100607,2026-05-13,SN2,ALPRAZOLAM,KERN ALPROZOLAM,Colourless,Tablet,Oral,"Relaxed, Nausea, Confusion, Agitation, No effect",Ethylbromazolam,,51.58286666666667,-1.7952333333333332
 W100579,2026-05-13,CF40,DIAZEPAM,DOW,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,51.627316666666665,-3.461883333333333
-W100619,2026-05-13,Not stated,Xanax,Not stated,White,Tablet,Not stated,"Memory loss, Confusion",Tramadol,,,
+W100619,2026-05-13,Not stated,Xanax,Not stated,White,Tablet,Not stated,"Memory loss, Confusion",Tramadol,,0,0
 W076247,2026-05-13,CR4,Xanax / alprazolam,1mg ksalol xanax alprazolam,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,51.3936,-0.163
 W100567,2026-05-13,GL12,diazepam,bensedin galenika,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.62172777777778,-2.3947055555555554
 W100621,2026-05-13,SY23,Diazepam,Diazepam,White,Tablet,Oral,Relaxed,Diazepam,,52.34458541666667,-3.9885
@@ -5864,7 +5864,7 @@ W100647,2026-05-14,EH6,DIAZEPAM,DIAZEPAM,Blue,Tablet,Not stated,"Not stated,  ",
 W076264,2026-05-14,W6,XANAX,ALPRAZOLAM 1MG,Blue,Tablet,Oral,Relaxed,Alprazolam,,51.49248333333333,-0.2204
 W100865,2026-05-19,LA13,clonazepam,Galenika,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.11367142857143,-3.193485714285714
 W100945,2026-05-19,BT67,Diazepam 10mg,Bensedin 10,White,Tablet,Not stated,"Not stated,  ",Diazepam,,54.48503333333334,-6.287166666666667
-W100909,2026-05-19,G8,Diazepam 5mg,Diazepam accord/almus,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,,
+W100909,2026-05-19,G8,Diazepam 5mg,Diazepam accord/almus,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,55.94832,-4.39039
 W100946,2026-05-19,IV36,Xanax (alprazolam),Alprazolam 1mg,White,Tablet,Oral,Relaxed,Chlorpheniramine,,57.61094054054054,-3.6021297297297297
 W076273,2026-05-19,BS48,Diazepam 10mg,Bensedin,White,Tablet,Oral,Relaxed,Diazepam,,51.4253,-2.7484
 W076272,2026-05-19,BS48,Nitrazepam 10mg,Not stated,White,Tablet,Not stated,"Not stated,  ",Nitrazepam,,51.4253,-2.7484
@@ -5894,7 +5894,7 @@ W100693,2026-05-19,CO7,Diazepam,Bensedin,White,Tablet,Not stated,"Not stated,  "
 W100692,2026-05-19,CO7,Alprazolam,Ksalol,Blue,Tablet,Not stated,"Not stated,  ",Alprazolam,,51.887447826086955,1.0088478260869564
 W100783,2026-05-19,FK8,VALIUM,Not stated,Blue,Tablet,Oral,"Relaxed, Irregular heartbeat",Paracetamol,,56.12892702702703,-4.228913513513514
 W076283,2026-05-19,PL97,XANAX,ALPRX-1 ALPRAZOLAM,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,50.34709090909091,-4.0945
-000235792,2026-05-19,Not stated,Diazepam,Diazepam,Blue,Tablet,Oral,No effect,Ethylbromazolam,,,
+000235792,2026-05-19,Not stated,Diazepam,Diazepam,Blue,Tablet,Oral,No effect,Ethylbromazolam,,0,0
 W100803,2026-05-19,GL53,LORAZEPAM,ATIVAN 2MG,Pink,Tablet,Not stated,"Not stated,  ",Lorazepam,,51.8192,-2.05427
 000041793,2026-05-19,SA48,alprazolam,Not stated,White,Tablet,Oral,"Not stated,  ",Tramadol,,52.154116,-4.1118
 W100887,2026-05-19,YO32,alprazolam,"medicross, alprazolam 2mg",White,Tablet,Not stated,Anxiety,Tramadol,,54.0114375,-1.0430625
@@ -5907,7 +5907,7 @@ W100883,2026-05-19,PL22,Diazepam 10mg,diazepam 10mg,White,Tablet,Oral,"Relaxed, 
 W100864,2026-05-19,LA13,Clonazepam,Galenika,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.11367142857143,-3.193485714285714
 W100706,2026-05-19,LU7,Alprazolam,rlam-1,White,Tablet,Not stated,"Not stated,  ",Tramadol,,51.89277307692308,-0.6581499999999999
 W100866,2026-05-19,LA13,Clonazepam,Galenika,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.11367142857143,-3.193485714285714
-W100716,2026-05-19,Not stated,Diazepam,Elipam,White,Tablet,Oral,Relaxed,Diazepam,,,
+W100716,2026-05-19,Not stated,Diazepam,Elipam,White,Tablet,Oral,Relaxed,Diazepam,,0,0
 W100791,2026-05-19,AB24,Diazepam,Diazepam,Yellow,Tablet,Not stated,No effect,Diazepam,,57.1437,-2.0981
 W101019,2026-05-21,E17,Etizolam,Etizolam,Blue,Tablet,Oral,"Relaxed, No effect",Desalkylgidazepam,,51.58758,-0.02048
 W100969,2026-05-26,SR3,diazepam,sedil diazepam 5mg,Orange,Tablet,Not stated,"Not stated,  ",Diazepam,,54.874233333333336,-1.4153666666666669
@@ -5919,11 +5919,11 @@ W100868,2026-05-26,SS71,Diazepam 10mg,Valium Diazepam 10mg,Blue,Tablet,Not state
 W100915,2026-05-26,BS3,benzo,Valium,Blue,Tablet,Oral,"Relaxed, Nosebleeds, Nausea, Memory loss, Confusion, Agitation, Suicidal ideation, Violence, Panic attack, Loss of consciousness",Diazepam,,51.4552,-2.5966
 W100914,2026-05-26,YO31,Valium (diazepam),Not stated,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,53.9576,-1.0827
 W100913,2026-05-26,YO31,Valium (diazepam),Valium (diazepam),Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,53.9576,-1.0827
-W076256,2026-05-26,Not stated,Street valium,Not stated,White,Tablet,Oral,"Increased confidence, Relaxed, Agitation, Depression, Loss of consciousness",Medetomidine,,,
+W076256,2026-05-26,Not stated,Street valium,Not stated,White,Tablet,Oral,"Increased confidence, Relaxed, Agitation, Depression, Loss of consciousness",Medetomidine,,0,0
 W100053,2026-05-26,CF45,Temazepam,Temazepam,White,Tablet,Not stated,"Not stated,  ",Temazepam,,51.66452,-3.3537
 W100907,2026-05-26,GL88,xanax,Xanax,White,Tablet,Not stated,"Not stated,  ",No active compound identified,,51.6456705882353,-2.1885529411764706
 000237982,2026-05-26,CF37,Lorazepam,Lorazepam,Blue,Tablet,Oral,"Not stated,  ",Lorazepam,,51.613815384615386,-3.3598076923076925
-W101234,2026-05-28,G8,Street valium,Not stated,Blue,Tablet,Oral,"Increased energy, Increased confidence",Diazepam,,,
+W101234,2026-05-28,G8,Street valium,Not stated,Blue,Tablet,Oral,"Increased energy, Increased confidence",Diazepam,,55.94832,-4.39039
 W101231,2026-05-28,G82,Street valium,Not stated,White,Tablet,Oral,"Increased confidence, Relaxed",Clonazolam,,55.954800000000006,-4.5815222222222225
 W100989,2026-05-29,HG11,Diazepam,Diazepam,White,Tablet,Oral,"Euphoria, Relaxed",Diazepam,,53.99700000000001,-1.5357666666666667
 W076258,2026-05-29,FK7,valium,Not stated,White,Tablet,Oral,"Increased energy, Increased confidence, Relaxed",Clonazolam,,56.0861125,-3.9108875
@@ -5935,7 +5935,7 @@ W101249,2026-05-29,SW12,Diazepam 10mg,ISG Diazepam 10mg,Blue,Tablet,Not stated,"
 W101158,2026-05-29,SR47,Diazepam,10mg Diazepam,Blue,Tablet,Oral,"Euphoria, Increased confidence, Relaxed, Memory loss, Depression, Loss of consciousness",Diazepam,,54.9004,-1.4255
 W076309,2026-05-29,WF12,Clonazepam,Rivotril,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,53.68023333333334,-1.6275333333333333
 W101177,2026-05-29,SE13,Diazepam,valium martin dow,Blue,Tablet,Oral,"Relaxed, Memory loss, Loss of consciousness",Diazepam,,51.4643,-0.0119
-W101212,2026-05-29,G8,Street valium,Not stated,White,Tablet,Oral,Loss of consciousness,Medetomidine,,,
+W101212,2026-05-29,G8,Street valium,Not stated,White,Tablet,Oral,Loss of consciousness,Medetomidine,,55.94832,-4.39039
 W101267,2026-05-29,NW3,Diazepam,martin dow valium 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,51.5462,-0.168075
 W101037,2026-05-29,PO4,Alprazolam,Alprax-2,White,Tablet,Oral,No effect,Tramadol,,50.78925,-1.06255
 000236512,2026-05-29,CF39,DIAZEPAM,BENSEDIN,White,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,51.5988125,-3.447975
@@ -6100,7 +6100,7 @@ W102325,2026-06-26,S20,Diazepam 5mg,Diazepam 5mg,Yellow,Tablet,Oral,Relaxed,Diaz
 W101902,2026-06-26,EH26,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  ",Clonazolam,,55.82387142857142,-3.241371428571429
 W101903,2026-06-26,EH26,Diazepam,Not stated,White,Tablet,Not stated,"Not stated,  ",Clonazolam,,55.82387142857142,-3.241371428571429
 000237958,2026-06-28,CF38,Diazepam,Diazepam,White,Tablet,Oral,"Empathy, Relaxed",Zopiclone,,51.5543,-3.34528
-W102151,2026-06-29,Not stated,Diazepam,Not stated,White,Tablet,Oral,Pain relief,Diazepam,,,
+W102151,2026-06-29,Not stated,Diazepam,Not stated,White,Tablet,Oral,Pain relief,Diazepam,,0,0
 000239421,2026-06-29,NP20,Diazepam (Elikem brand),Not stated,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.5877,-2.9984
 W102196,2026-06-29,PH1,Valium,Not stated,Blue,Tablet,Oral,Other,Promethazine,,56.43174736842105,-3.4980552631578945
 W102304,2026-06-29,BN16,Alprazolam,Rlam-1 Alprazolam,White,Tablet,Oral,"Relaxed, Irregular heartbeat, Nausea, Memory loss, Confusion, Violence",Tramadol,,50.81518,-0.4855
@@ -6152,7 +6152,7 @@ W102581,2026-07-06,NW1,Nitrazepam,Nitrazepam,White,Tablet,Not stated,"Not stated
 W102587,2026-07-06,NW1,Nitrazepam,Nitrazepam accord,White,Tablet,Not stated,"Not stated,  ",Nitrazepam,,51.52988181818182,-0.1471818181818182
 W102585,2026-07-06,NW1,Valium,Bensedin Galenika,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.52988181818182,-0.1471818181818182
 W102584,2026-07-06,NW4,Diazepam 5mg,Teva 5mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,51.6,-0.2166999999999999
-W102491,2026-07-06,Not stated,Diazepam 5mg,Diazepam 5mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,,
+W102491,2026-07-06,Not stated,Diazepam 5mg,Diazepam 5mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,0,0
 W102586,2026-07-06,NW1,Nitrazepam,Nitrazepam,White,Tablet,Not stated,"Not stated,  ",Nitrazepam,,51.52988181818182,-0.1471818181818182
 W102733,2026-07-14,IV3,Valium,Tub,Blue,Tablet,Oral,"Relaxed, Memory loss, Confusion",Diazepam,,57.472566666666665,-4.254588888888889
 W102702,2026-07-14,SE19,10mg Diazepam,10mg Diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.417875,-0.085075
@@ -6224,8 +6224,8 @@ W103466,2026-07-27,RM12,Diazepam,Diazepam,White,Tablet,Oral,"Increased confidenc
 000239444,2026-07-27,NP20,Diazepam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,51.5877,-2.9984
 W102967,2026-07-27,SA6,Lorazepam,Lorazepam,Yellow,Powder,Not stated,"Not stated,  ",Unable to Identify,,51.6766,-3.9147
 W102946,2026-07-27,WD3,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.65108,-0.49022
-W103265,2026-07-27,Not stated,Alprazolam,Alprazolam,Blue,Tablet,Oral,Relaxed,Alprazolam,,,
-W103262,2026-07-27,Not stated,Nitrazepam,Not stated,Yellow,Tablet,Oral,Relaxed,Nitrazepam,,,
+W103265,2026-07-27,Not stated,Alprazolam,Alprazolam,Blue,Tablet,Oral,Relaxed,Alprazolam,,0,0
+W103262,2026-07-27,Not stated,Nitrazepam,Not stated,Yellow,Tablet,Oral,Relaxed,Nitrazepam,,0,0
 000233451,2026-07-27,LL65,Xanax,Not stated,White,Tablet,Not stated,"Not stated,  ","Ethylbromazolam, Promethazine",,53.289686206896555,-4.534455172413793
 W103387,2026-07-27,LS18,Diazepam,Martin Down Diazepam,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,53.838,-1.6404
 W103032,2026-07-27,AB51,Diazepam,Valium,Blue,Tablet,Oral,Relaxed,Diazepam,,57.276892045454545,-2.442275
@@ -6279,7 +6279,7 @@ W103899,2026-08-11,BN29,Alprazolam,Alprx-1,White,Tablet,Not stated,"Not stated, 
 W103785,2026-08-11,N16,Xanax,KSALOL,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,51.5625,-0.074
 W103676,2026-08-11,BN3,Diazepam,Diazepam,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,50.836725,-0.179625
 W103802,2026-08-11,LL30,Diazepam,Diazepam,Blue,Tablet,Oral,"Increased confidence, Relaxed, Tiredness",Diazepam,,53.325,-3.8315
-W103815,2026-08-11,NI28,Alprazolam,Alprazolam,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,,
+W103815,2026-08-11,NI28,Alprazolam,Alprazolam,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,0,0
 W103615,2026-08-11,NE46,Diazepam,10mg,White,Tablet,Not stated,"Not stated,  ",Diazepam,,54.9934,-2.09518125
 W103703,2026-08-11,DD5,Teva diazepam 5mg,Accord diazepam 5mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,56.48408823529412,-2.8548705882352943
 W103735,2026-08-11,NE61,diazepam,diazepam,Blue,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,55.165690000000005,-1.7111625
@@ -6310,7 +6310,7 @@ W104102,2026-08-14,BR6,Valium/ diazepam 10mg,Valium/Diazepam 10mg Exclusive phar
 W104150,2026-08-14,DN58,Lorazepam 2mg,Lorazepam 2mg,Orange,Tablet,Not stated,"Not stated,  ",Lorazepam,,53.53578181818182,-1.229072727272727
 W103970,2026-08-14,CH51,lorazepam,Lorazepam,Orange,Tablet,Not stated,"Not stated,  ",Lorazepam,,53.19930000000001,-3.03614
 W104089,2026-08-14,WF11,Xanax 2mg,Not stated,White,Tablet,Oral,"Nausea, Memory loss, Confusion","Ethylbromazolam, Promethazine",,53.71866666666667,-1.25085
-W104107,2026-08-14,G8,Diazepam,"Diazepam, valium",Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,,
+W104107,2026-08-14,G8,Diazepam,"Diazepam, valium",Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,55.94832,-4.39039
 W104004,2026-08-14,G75,alprazolam,alpzar 1mg,White,Tablet,Oral,Relaxed,Chlorpheniramine,,55.7511,-4.1977
 W104139,2026-08-14,PL13,Valium/Diazepam,martin dow,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,50.36005,-4.514007142857143
 W104056,2026-08-14,EH15,lorazepam 3mg,lorazepam 3mg,Grey,Tablet,Not stated,"Not stated,  ",Lorazepam,,55.948033333333335,-3.1120666666666668
@@ -6337,14 +6337,14 @@ W076389,2026-08-19,RG20,Lorazepam,hemofarm,Blue,Tablet,Oral,"Not stated,  ","Lor
 W104248,2026-08-19,BR35,Lorazepam 2mg,Loraz 2 2mg,Orange,Tablet,Not stated,"Not stated,  ",Lorazepam,,51.4088,-0.0253
 W104290,2026-08-19,PL28,Xanax,Xanax,Blue,Tablet,Oral,Relaxed,Alprazolam,,50.5278,-4.9516875
 000239971,2026-08-21,NP20,Diazepam,Not stated,Blue,Tablet,Oral,"Relaxed, Memory loss",Diazepam,,51.5877,-2.9984
-000237460,2026-08-25,Not stated,Diazepam,Not stated,Blue,Tablet,Oral,Relaxed,Bromazolam,,,
-000237461,2026-08-25,Not stated,diazepam,Not stated,Blue,Tablet,Oral,"Not stated,  ",Diazepam,,,
+000237460,2026-08-25,Not stated,Diazepam,Not stated,Blue,Tablet,Oral,Relaxed,Bromazolam,,0,0
+000237461,2026-08-25,Not stated,diazepam,Not stated,Blue,Tablet,Oral,"Not stated,  ",Diazepam,,0,0
 W103240,2026-08-25,BT7,Alprx-1 alprazolam,Not stated,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,54.58144,-5.9185
 W103694,2026-08-25,EH22,Diazepam,Roche 10,White,Tablet,Oral,"Increased confidence, Increased senses, Relaxed, Memory loss",Paracetamol,Etizolam,55.90278333333333,-3.078175
 W104383,2026-08-25,CF40,10mg Valium,Bensedin 10mg diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.627316666666665,-3.461883333333333
 W104382,2026-08-25,CF40,Clonazepam 2mg,Clonazepam 2mg,Blue,Tablet,Not stated,"Not stated,  ",Clonazepam,,51.627316666666665,-3.461883333333333
 W104378,2026-08-25,CF40,Diazepam 10mg,Valium 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,51.627316666666665,-3.461883333333333
-W104338,2026-08-25,Not stated,diazepam,Not stated,Blue,Tablet,Oral,"Increased confidence, Empathy, Relaxed",Diazepam,,,
+W104338,2026-08-25,Not stated,diazepam,Not stated,Blue,Tablet,Oral,"Increased confidence, Empathy, Relaxed",Diazepam,,0,0
 W104346,2026-08-25,EH22,Diazepam,DC/C,White,Tablet,Not stated,"Relaxed, Memory loss, Confusion, Loss of consciousness, Breathlessness",Bromazolam,,55.90278333333333,-3.078175
 W104430,2026-08-25,KT2,Diazepam 10mg,bensedin,White,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,51.4186,-0.2904
 W104466,2026-08-25,LA13,Rivotril,Galenika 2mg,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.11367142857143,-3.193485714285714
@@ -6379,7 +6379,7 @@ W104742,2026-09-02,SA1,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  "
 W104711,2026-09-02,YO24,Alprazolam,ksalol (fresh batch),Blue,Tablet,Oral,Confusion,Alprazolam,,53.946,-1.1169
 W104693,2026-09-02,RM16,bensedin valium,Not stated,White,Tablet,Oral,No effect,Ethylbromazolam,,51.4959,0.343575
 W104739,2026-09-02,SA1,Valium,Not stated,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,51.633979999999994,-3.94848
-W104638,2026-09-02,Not stated,Valium,Not stated,White,Tablet,Not stated,"Not stated,  ",Dimethocaine,,,
+W104638,2026-09-02,Not stated,Valium,Not stated,White,Tablet,Not stated,"Not stated,  ",Dimethocaine,,0,0
 W104648,2026-09-02,CF52,Diazepam,Martin Dow,Blue,Tablet,Oral,"Euphoria, Increased confidence, Relaxed",Diazepam,,51.471875,-3.275816666666667
 W104738,2026-09-02,SA1,Valium,Alprazolam,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,51.633979999999994,-3.94848
 W104740,2026-09-02,SA1,valium,Alprazolam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.633979999999994,-3.94848
@@ -6396,11 +6396,11 @@ W104653,2026-09-02,CF52,Clonazepam,Rnaze 2,White,Tablet,Oral,"Euphoria, Relaxed"
 W076395,2026-09-02,DD8,Diazepam,Diazepam 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,56.61369895833334,-2.9763291666666665
 W104542,2026-09-04,LA2,Clonazepam,Rivotril 2mg,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.05346590909091,-2.6209113636363637
 W104587,2026-09-04,DH15,Diazepam,Valium,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,54.77482,-1.56714
-000232977,2026-09-04,Not stated,Valium,Not stated,Blue,Tablet,Oral,"Increased confidence, Relaxed, Paranoia, Memory loss, Violence",Alprazolam,,,
-W104627,2026-09-04,Not stated,Valium,Valium 10mg Diazepam,Blue,Tablet,Oral,"Loss of consciousness, Seizure",Diazepam,,,
+000232977,2026-09-04,Not stated,Valium,Not stated,Blue,Tablet,Oral,"Increased confidence, Relaxed, Paranoia, Memory loss, Violence",Alprazolam,,0,0
+W104627,2026-09-04,Not stated,Valium,Valium 10mg Diazepam,Blue,Tablet,Oral,"Loss of consciousness, Seizure",Diazepam,,0,0
 W104575,2026-09-04,PR3,Klonazepam,galenika Rivotril,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,53.903882857142854,-2.707102857142857
 W104680,2026-09-04,SK14,Xanax,Alprazolam,Pink,Tablet,Not stated,"Not stated,  ",Alprazolam,,53.45065,-2.04802
-W104702,2026-09-04,EW6,Valium/nemzodiazepam,Not stated,White,Tablet,Smoked,"Relaxed, Agitation, Insomnia",No active compound identified,,,
+W104702,2026-09-04,EW6,Valium/nemzodiazepam,Not stated,White,Tablet,Smoked,"Relaxed, Agitation, Insomnia",No active compound identified,,0,0
 W104762,2026-09-04,SY10,Lorazepam,Elikem lorazepam 3mg,White,Tablet,Not stated,"Not stated,  ",Unable to Identify,,52.83394150943396,-3.1469735849056604
 W104749,2026-09-04,KY11,diazepm,Not stated,Yellow,Tablet,Oral,"Relaxed, Memory loss, Loss of consciousness",Alprazolam,,56.037644444444446,-3.422588888888889
 W104748,2026-09-04,KY11,Diazepam,Not stated,White,Tablet,Oral,"Relaxed, Memory loss, Confusion",Alprazolam,,56.037644444444446,-3.422588888888889
@@ -6417,9 +6417,9 @@ W104734,2026-09-04,SA15,Valium,Diazepam Valium,Blue,Tablet,Oral,"Euphoria, Incre
 W104539,2026-09-04,LA2,Clonazepam,Rivotril 2mg,White,Tablet,Not stated,"Not stated,  ",Clonazepam,,54.05346590909091,-2.6209113636363637
 W104706,2026-09-04,DG13,Diazepam 10mg,martin dow valium 10mg,Blue,Tablet,Oral,Relaxed,Diazepam,,55.19315625,-3.0605625
 W104715,2026-09-04,NR18,Diazepam 10mg,Crescent diazepam 10mg,Blue,Tablet,Oral,"Relaxed, Memory loss",Diazepam,,52.57489230769231,1.0953538461538463
-100004565,2026-09-07,Not stated,Lorazepam 2.5mg,Lorazepam 2.5mg,White,Tablet,Oral,"Not stated,  ",No active compound identified,,,
+100004565,2026-09-07,Not stated,Lorazepam 2.5mg,Lorazepam 2.5mg,White,Tablet,Oral,"Not stated,  ",No active compound identified,,0,0
 W105001,2026-09-07,SE9,Clonazepam,Nezimz/Elikem,Blue,Powder,Not stated,"Not stated,  ",No active compound identified,,51.44698000000001,0.0542799999999999
-W104977,2026-09-07,Not stated,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Oral,"Increased confidence, Relaxed",Ethylbromazolam,,,
+W104977,2026-09-07,Not stated,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Oral,"Increased confidence, Relaxed",Ethylbromazolam,,0,0
 W104887,2026-09-07,BN11,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,50.81425,-0.38285
 W104797,2026-09-07,EH1,Valium 10mg,roche,White,Tablet,Not stated,"Not stated,  ",Bromazolam,,55.9521,-3.1965
 W104713,2026-09-07,BN2,Diazepam,Accord 10mg Diazepam,Blue,Tablet,Oral,"Euphoria, Increased confidence, Relaxed, Confusion, Agitation",Diazepam,,50.823825,-0.082825
@@ -6441,7 +6441,7 @@ W104772,2026-09-07,SA15,Valium,Not stated,White,Tablet,Not stated,"Euphoria, Inc
 W104816,2026-09-07,TR18,Diazepam,Diazepam,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,50.120720000000006,-5.537180000000001
 W104892,2026-09-07,YO24,Alprazolam,ksalol-alprazolam 1mg,Blue,Tablet,Not stated,"Euphoria, Relaxed, Anxiety",Alprazolam,,53.946,-1.1169
 W104935,2026-09-07,SK4,Clonazepam,Alissa,White,Tablet,Not stated,"Not stated,  ",No active compound identified,,53.4191,-2.1812
-W105155,2026-09-08,Not stated,Diazepam,Alprazolam BP 2mg,Yellow,Tablet,Oral,"Not stated,  ",Alprazolam,,,
+W105155,2026-09-08,Not stated,Diazepam,Alprazolam BP 2mg,Yellow,Tablet,Oral,"Not stated,  ",Alprazolam,,0,0
 W105026,2026-09-10,SA1,Valium,Not stated,White,Tablet,Oral,"Nausea, Confusion",Medetomidine,,51.633979999999994,-3.94848
 W104971,2026-09-10,HP3,Diazepam 10mg,Diazepam crescent pharma 10mg,White,Tablet,Oral,"Not stated,  ",Diazepam,,51.731966666666665,-0.4895
 W105025,2026-09-10,SA1,valium,MSJ,Pink,Tablet,Oral,"Not stated,  ","Ethylbromazolam, Promethazine",,51.633979999999994,-3.94848
@@ -6456,7 +6456,7 @@ W105130,2026-09-10,SK4,Diazepam,martin dows,Blue,Tablet,Not stated,"Not stated, 
 000233446,2026-09-10,LL55,Diazepam,Not stated,White,Tablet,Not stated,"Not stated,  ",Diazepam,,53.12915357142857,-4.195053571428572
 W105098,2026-09-10,IP16,Diazepam,Diazepam martin dow,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,52.20417142857143,1.5910428571428572
 W105059,2026-09-10,S40,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,53.234,-1.4462
-W105171,2026-09-10,Not stated,Alprazolam aka Xanax,alprazolam (admeva labs),White,Tablet,Oral,No effect,"Alprazolam, Tramadol",,,
+W105171,2026-09-10,Not stated,Alprazolam aka Xanax,alprazolam (admeva labs),White,Tablet,Oral,No effect,"Alprazolam, Tramadol",,0,0
 W104944,2026-09-10,E14,valium,Valium 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,51.50563529411765,-0.0187647058823529
 W104845,2026-09-10,NN14,Diazepam 10mg,Diazepam 10mg,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,52.403597222222224,-0.6400250000000001
 W105195,2026-09-15,CT17,Pressed Xanax (bromazolam),Xanax,White,Tablet,Not stated,"Not stated,  ",Bromazolam,,51.129,1.2939
@@ -6465,13 +6465,13 @@ W105201,2026-09-15,RG1,Xanax,Not stated,White,Tablet,Not stated,"Not stated,  ",
 W105239,2026-09-15,PE47,5mg Diazepam (valium),Accord 5mg Diazepam,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,52.607,-0.2694999999999999
 W105179,2026-09-15,SY23,diazepam,Diazepam,White,Tablet,Oral,"Increased confidence, Relaxed",Diazepam,,52.34458541666667,-3.9885
 W105212,2026-09-15,E3,Alprazolam,Xanax,White,Tablet,Oral,"Relaxed, Memory loss",Alprazolam,,51.527657142857144,-0.0265714285714285
-W105169,2026-09-15,GD1,Diazepam,Diazepam,White,Tablet,Oral,"Increased stamina, Memory loss, Confusion, Violence",Diazepam,,,
+W105169,2026-09-15,GD1,Diazepam,Diazepam,White,Tablet,Oral,"Increased stamina, Memory loss, Confusion, Violence",Diazepam,,0,0
 W105244,2026-09-15,SW9,Alprazolam,Alprazolam,Blue,Tablet,Oral,"Relaxed, Memory loss",Alprazolam,,51.474,-0.1168
 W105260,2026-09-15,B31,Xanax Bromazolam,bromazolam,Pink,Tablet,Not stated,"Not stated,  ",Bromazolam,,52.40835,-1.975
 W105215,2026-09-15,SR3,Diazepam,Sedil Diazepam 5mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,54.874233333333336,-1.4153666666666669
 W105213,2026-09-15,E3,Diazepam,Diazepam,White,Tablet,Oral,Relaxed,"Diazepam, Phenacetin",,51.527657142857144,-0.0265714285714285
 W105191,2026-09-15,CT17,bromazolam,Bromazolam,White,Powder,Not stated,"Not stated,  ",Bromazolam,,51.129,1.2939
-000234491,2026-09-15,Not stated,Valium,MSJ,Blue,Tablet,Oral,"Relaxed, Stomach pains",Ethylbromazolam,,,
+000234491,2026-09-15,Not stated,Valium,MSJ,Blue,Tablet,Oral,"Relaxed, Stomach pains",Ethylbromazolam,,0,0
 W105305,2026-09-17,BN3,Diazepam 10mg,Diazepam 10mg matin dow,Blue,Tablet,Oral,No effect,Diazepam,,50.836725,-0.179625
 W105318,2026-09-17,N6,Alprazolam (xanax),Alprazolam 1mg,White,Tablet,Oral,"Euphoria, Relaxed, Memory loss",Alprazolam,,51.56570000000001,-0.159
 W105334,2026-09-17,DD53,diazepam 10mg,marin dow valium 10mg,Blue,Tablet,Oral,Increased confidence,Diazepam,,56.48408823529412,-2.8548705882352943
@@ -6482,9 +6482,9 @@ W105288,2026-09-17,SA1,Diazepam,Diazepam,Blue,Tablet,Oral,"Not stated,  ",Diazep
 W105304,2026-09-17,BN3,Nitrazepam,Nitrozep Nitraepam BN NTF0076,White,Tablet,Oral,"Relaxed, Insomnia",Nitrazepam,,50.836725,-0.179625
 W105395,2026-09-17,CW9,Diazepam 10mg,Valium 10mg,Blue,Tablet,Not stated,"Increased confidence, Relaxed",Diazepam,,53.264406666666666,-2.5003200000000003
 W105394,2026-09-17,CW9,Diazepam 10mg,Elikam diazepam,White,Tablet,Not stated,"Increased confidence, Irregular heartbeat, Nausea, Paranoia, Confusion, Panic attack",Diazepam,,53.264406666666666,-2.5003200000000003
-W105287,2026-09-17,Not stated,Diazepam,Diazepam,White,Tablet,Oral,"Irregular heartbeat, Vomiting, Seizure",Medetomidine,,,
+W105287,2026-09-17,Not stated,Diazepam,Diazepam,White,Tablet,Oral,"Irregular heartbeat, Vomiting, Seizure",Medetomidine,,0,0
 000238548,2026-09-17,NP4,Temazepam,Diazepam 10mg,White,Tablet,Oral,"Not stated,  ",Diazepam,,51.718515789473685,-3.030521052631579
-W105282,2026-09-17,Not stated,Diazepam,Diazepam,White,Tablet,Not stated,Relaxed,Chlorpheniramine,,,
+W105282,2026-09-17,Not stated,Diazepam,Diazepam,White,Tablet,Not stated,Relaxed,Chlorpheniramine,,0,0
 W105327,2026-09-17,CW9,Valium,Martin Dow,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,53.264406666666666,-2.5003200000000003
 W105363,2026-09-17,LL11,Xanax,Xanax,White,Tablet,Not stated,"Relaxed, Chest pains, Irregular heartbeat, Memory loss, Agitation, Depression",Alprazolam,,53.064506666666674,-3.052973333333333
 W105010,2026-09-17,BR14,Diazepam,bensedin diazepam,White,Tablet,Oral,"Euphoria, Increased confidence, Increased senses, Empathy, Relaxed",Diazepam,,51.4037,0.0305
@@ -6576,7 +6576,7 @@ W106230,2026-10-07,TQ46,Diazepam,Diazetan-10,White,Tablet,Not stated,"Not stated
 W105945,2026-10-07,GL6,Diazepam 5mg,Diazepam 5mg,Yellow,Tablet,Oral,"Relaxed, Nausea",Diazepam,,51.738542307692306,-2.1929
 W106069,2026-10-07,DD5,Martin dows diazepam 10mg,Martin Dow Valium 10mg,Blue,Tablet,Not stated,"Confusion, Agitation, Insomnia",Diazepam,,56.48408823529412,-2.8548705882352943
 000236444,2026-10-07,NP20,Elikem Diazepam,Not stated,White,Tablet,Not stated,"Not stated,  ",Chlorpheniramine,,51.5877,-2.9984
-W106039,2026-10-07,Not stated,Valium,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,,
+W106039,2026-10-07,Not stated,Valium,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,0,0
 W105672,2026-10-07,L36,Diazepam,Valium,Blue,Tablet,Oral,"Increased confidence, Relaxed",Diazepam,,53.4103,-2.8480499999999997
 W076442,2026-10-07,ML66,5mg Diazepam,Sedil Diazepam 5mg,White,Tablet,Not stated,"Not stated,  ",Diazepam,,55.876992307692305,-3.925407692307692
 W076441,2026-10-07,ML66,5mg Diazepam,Sedil Diazepam 5mg,White,Tablet,Not stated,"Not stated,  ",Diazepam,,55.876992307692305,-3.925407692307692
@@ -6636,7 +6636,7 @@ W106622,2026-10-20,M12,Diazepam 10mg,Not stated,Blue,Tablet,Not stated,"Not stat
 W106575,2026-10-20,NW1,Diazepam,Accord 5mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,51.52988181818182,-0.1471818181818182
 W076457,2026-10-20,AL5,diazepam,Sedil Diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,51.8168,-0.3571
 W106470,2026-10-21,SY35,Diazepam 10mg,Diazepam rat 10 pharm 10mg,White,Tablet,Not stated,"Not stated,  ",Diazepam,,52.69885714285714,-2.7749142857142854
-W106545,2026-10-21,B55,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,,
+W106545,2026-10-21,B55,Diazepam,Diazepam,White,Tablet,Not stated,"Not stated,  ",Diazepam,,52.42641,-1.85659
 W106471,2026-10-21,SY35,Diazepam 10mg,Diazepam 10mg bensedin strip,White,Tablet,Not stated,"Not stated,  ",Diazepam,,52.69885714285714,-2.7749142857142854
 W106603,2026-10-21,L8,Diazepam (10mg),Diazepam (ratiopharm) 10mg,White,Tablet,Oral,"Increased senses, Relaxed, Confusion, Depression, Agression",Diazepam,,53.4106,-2.9779
 W106466,2026-10-21,LS8,Clonazepam,Clonazepam,White,Tablet,Oral,"Increased confidence, Relaxed",Clonazepam,,53.8245,-1.5099
@@ -6670,7 +6670,7 @@ W106777,2026-10-27,BH14,Galenika diazepam 10mg,Galenika diazepam 10mg,White,Tabl
 W106705,2026-10-27,NG34,Diazepam,Diazepam elipam 10,White,Tablet,Not stated,"Not stated,  ",Diazepam,,52.960240909090906,-0.3849454545454545
 W106758,2026-10-27,S21,Alprazolam,Alprazolam,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,53.3123,-1.3394
 W106828,2026-10-27,BT67,diazepam 10mg,bensedin diazepam 10mg,Yellow,Tablet,Not stated,"Not stated,  ",Diazepam,,54.48503333333334,-6.287166666666667
-000239560,2026-10-27,Not stated,Diazepam,Not stated,White,Tablet,Oral,"Not stated,  ",Diazepam,,,
+000239560,2026-10-27,Not stated,Diazepam,Not stated,White,Tablet,Oral,"Not stated,  ",Diazepam,,0,0
 000236446,2026-10-27,NP20,Diazepam,Not stated,White,Tablet,Not stated,"Not stated,  ",Chlorpheniramine,,51.5877,-2.9984
 W106865,2026-10-29,HA3,Lorazepam,Lorazepam 2.5mg,Yellow,Tablet,Not stated,"Not stated,  ",Lorazepam,,51.59936666666667,-0.3307333333333333
 W106923,2026-10-29,CW9,Diazepam,Bensedin,White,Tablet,Not stated,"Not stated,  ",Diazepam,,53.264406666666666,-2.5003200000000003
@@ -6682,11 +6682,11 @@ W106992,2026-10-29,BT48,Diazepam 10mg,Bensedin Galenika Diazepam 10mg,White,Tabl
 W106990,2026-10-29,BT45,Diazepam 10mg,Bensedin Galenika Diazepam 10mg,White,Tablet,Oral,"Increased confidence, Empathy, Relaxed, Memory loss",Diazepam,,54.771116666666664,-6.6285750000000005
 W106866,2026-10-29,HA3,Lorazepam,Lorazepam 2.5mg,Yellow,Tablet,Not stated,"Not stated,  ",Lorazepam,,51.59936666666667,-0.3307333333333333
 W107026,2026-10-29,WR1,Xanax,Alpraxrt 2mg,Yellow,Tablet,Oral,No effect,Alprazolam,,52.1894,-2.22
-W106783,2026-10-29,NP33,Temazepam,Temazepam 20mg,White,Tablet,Not stated,"Not stated,  ","Bromazolam, Metonitazene",,,
+W106783,2026-10-29,NP33,Temazepam,Temazepam 20mg,White,Tablet,Not stated,"Not stated,  ","Bromazolam, Metonitazene",,51.77681,-3.04241
 W106842,2026-10-29,EH21,Diazepam,Diazepam,Blue,Tablet,Oral,"Relaxed, No effect",Diazepam,,55.94169999999999,-3.0499
 W075772,2026-10-29,NE29,Diazepam 10mg Bensenin Galenika Phls,Diazepam 10mg (Bensedin) Galenika Pharma,White,Tablet,Not stated,"Not stated,  ",Diazepam,,55.0165,-1.4493
-000236498,2026-10-29,Not stated,Valium,Not stated,White,Tablet,Oral,"Not stated,  ",Diazepam,,,
-000236499,2026-10-29,Not stated,Valium,Valium 10ml,White,Tablet,Oral,No effect,Ethylbromazolam,,,
+000236498,2026-10-29,Not stated,Valium,Not stated,White,Tablet,Oral,"Not stated,  ",Diazepam,,0,0
+000236499,2026-10-29,Not stated,Valium,Valium 10ml,White,Tablet,Oral,No effect,Ethylbromazolam,,0,0
 W106864,2026-10-29,HA3,Alprazolam,KSA LOL,White,Tablet,Not stated,"Not stated,  ",Alprazolam,,51.59936666666667,-0.3307333333333333
 000236442,2026-10-29,NP20,Diazepam,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Diazepam,,51.5877,-2.9984
 000237736,2026-10-29,CF42,Valium / MSJ,N/A,Blue,Tablet,Oral,Relaxed,Ethylbromazolam,,51.66798333333333,-3.5247833333333336
