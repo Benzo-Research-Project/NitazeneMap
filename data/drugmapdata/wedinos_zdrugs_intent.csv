@@ -94,7 +94,7 @@ W050588,2024-04-22,DA14,Zolpidem,Hemofarm belbien Zolpidem 10mg,White,Tablet,Ora
 W050706,2024-04-23,TS26,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.7,-1.25
 W051169,2024-04-25,ML36,Zopiclone,Zopiclone,White,Tablet,Oral,"Relaxed, Tiredness",Zopiclone,,55.76254285714286,-4.045457142857143
 W051150,2024-04-25,SA14,Zolpidem,belbien,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zolpidem,,51.76378235294118,-4.089482352941177
-W051149,2024-04-30,CF4,Zopiclone,Zopiclone,Blue,Tablet,Oral,Not Stated,Zopiclone,,,
+W051149,2024-04-30,CF4,Zopiclone,Zopiclone,Blue,Tablet,Oral,Not Stated,Zopiclone,,51.55733,-3.41384
 W051415,2024-04-30,LE2,Zopiclone,Zopisign HAB,White,Array,Oral,Relaxed,Zopiclone,,52.60181666666667,-1.1167166666666668
 W051593,2024-05-07,YO8,Zopiclone,Zopisign,White,Tablet,Oral,"Increased Confidence, Relaxed, Array, Memory Loss, Depression, Suicidal Ideation",Zopiclone,,53.77469393939394,-1.0269030303030302
 W051529,2024-05-10,DL1,Zopiclone,Zopiclone,White,Tablet,Oral,"Relaxed, Breathlesness, Irregular Heartbeat, Paranoia, Memory Loss, Confusion, Loss of consciousness, Suicidal Ideation",Zopiclone,,54.55433333333334,-1.5298166666666664
@@ -158,7 +158,7 @@ W055089,2024-08-15,DY11,Zopiclone,Zop Tablets,White,Tablet,Not Stated,Not Stated
 W055090,2024-08-15,DY11,Zopiclone,Zopip B/n 129,White,Tablet,Not Stated,"Relaxed, Memory Loss, Loss of consciousness",Zopiclone,,52.375,-2.2416875
 W056867,2024-08-15,AL4,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Not Stated,"Visual Hallucinations, Relaxed, Memory Loss, Confusion, Loss of consciousness",Zopiclone,,51.776783333333334,-0.2842833333333333
 W056869,2024-08-15,AL4,Zopiclone 20mg,Zopiclone 20mg,White,Tablet,Not Stated,"Memory Loss, Confusion, Loss of consciousness, Visual Hallucinations, Relaxed",Zopiclone,,51.776783333333334,-0.2842833333333333
-W056868,2024-08-15,A44,Zopiclone 7.5,Zopiclone,Blue,,Oral,"Visual Hallucinations, Relaxed, Memory Loss, Confusion, Loss of consciousness",Zopiclone,,,
+W056868,2024-08-15,A44,Zopiclone 7.5,Zopiclone,Blue,,Oral,"Visual Hallucinations, Relaxed, Memory Loss, Confusion, Loss of consciousness",Zopiclone,,0,0
 W055750,2024-08-15,TF2,Zopiclone,Medsporter HAB Zop 7.5mg,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,52.704975,-2.449375
 W055751,2024-08-15,TF2,Zolpidem,Nearo Vision Zoltrate 10,White,Tablet,Not Stated,Not Stated,Zolpidem,,52.704975,-2.449375
 W056925,2024-08-20,CM16,Zopiclone,Accord,White,Tablet,Not Stated,Not Stated,Bromazolam,,51.70625555555556,0.1061333333333333
@@ -210,7 +210,7 @@ W059433,2024-11-12,TN12,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,
 000043039,2024-11-12,LL55,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.12915357142857,-4.195053571428572
 W059450,2024-11-14,DH32,Zolpidem,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,54.86006666666666,-1.5611666666666668
 W059416,2024-11-14,AB42,Zolpidem,Hemofarm Belbien Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,57.48231142857143,-1.924825714285714
-W059458,2024-11-14,W53,zopiclone,Not Stated,White,Tablet,Oral,"Enhanced Senses, Enhanced Senses, Relaxed, Relaxed, Nausea, Confusion, Memory Loss, Agitation, Insomnia, Depression, Suicidal Ideation",Zopiclone,,,
+W059458,2024-11-14,W53,zopiclone,Not Stated,White,Tablet,Oral,"Enhanced Senses, Enhanced Senses, Relaxed, Relaxed, Nausea, Confusion, Memory Loss, Agitation, Insomnia, Depression, Suicidal Ideation",Zopiclone,,51.50726,-0.2037
 W059803,2024-11-19,YO10,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.9576,-1.0827
 W059836,2024-11-19,CM16,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,51.70625555555556,0.1061333333333333
 W059739,2024-11-19,RH1,Zolpidem,Not Stated,White,Tablet,Not Stated,Not Stated,Zolpidem,,51.2289125,-0.1439625
@@ -220,17 +220,17 @@ W058270,2024-11-21,E15,Zopiclone,Zopiclone/Zopisign,White,Tablet,Oral,"Euphoria,
 W059724,2024-11-21,TS18,Zopiclone,Not Stated,White,Tablet,Oral,"Increased Confidence, Relaxed, Memory Loss, Confusion, Insomnia",Zopiclone,,54.5613,-1.3243
 W052808,2024-11-26,AB24,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,57.1437,-2.0981
 W059950,2024-11-26,SR3,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.874233333333336,-1.4153666666666669
-W060962,2025-01-08,COZ,Zolpidem,Zolpidem (teva),White,Tablet,Not Stated,Not Stated,Diazepam,,,
+W060962,2025-01-08,COZ,Zolpidem,Zolpidem (teva),White,Tablet,Not Stated,Not Stated,Diazepam,,51.94358,0.85253
 W061026,2025-01-09,BS32,Zopiclone,Zopisign - zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.5441,-2.5582
 W061041,2025-01-09,TR1,Zopiclone,Zopsign 10mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,50.2637,-5.06268
 W061167,2025-01-16,LU7,Zopiclone,Not Stated,Blue,Tablet,Oral,"Relaxed, Memory Loss",Zopiclone,,51.89277307692308,-0.6581499999999999
 W061166,2025-01-16,LU7,Zopiclone,Not Stated,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,51.89277307692308,-0.6581499999999999
 W061134,2025-01-16,CA11,Zopiclone,Not Stated,White,Tablet,Oral,"Relaxed, Agitation, Insomnia",Zopiclone,,54.62787027027027,-2.8327162162162165
 000234985,2025-01-16,CF37,Zopiclone,Not Stated,Blue,Tablet,Oral,No Effect,Zopiclone,,51.613815384615386,-3.3598076923076925
-W061215,2025-01-17,EX2,Zolpidem,Hemofarm Bebien,White,Tablet,Oral,Relaxed,Zolpidem,,50.70541666666667,-3.529533333333333
 W060682,2025-01-17,KA11,Zopiclone,Not Stated,Blue,Tablet,Oral,"Increased Energy, Increased Stamina, Relaxed",Zopiclone,,55.613125,-4.617725
 W061234,2025-01-17,RG12,Zopiclone,Zopix,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.4007,-0.7635
 W060683,2025-01-17,KA11,Eszopiclone,Not Stated,Pink,Tablet,Oral,"Increased Energy, Increased Confidence, Enhanced Senses, Increased Stamina, Relaxed",Zopiclone,,55.613125,-4.617725
+W061215,2025-01-17,EX2,Zolpidem,Hemofarm Bebien,White,Tablet,Oral,Relaxed,Zolpidem,,50.70541666666667,-3.529533333333333
 W061248,2025-01-20,PE1,Zopiclone,Accord,White,Tablet,Oral,"Relaxed, Memory Loss, Loss of consciousness",No Active Component Identified,,52.58253333333334,-0.2419333333333333
 W061120,2025-01-20,SR3,Zopiclone,Milpharm Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.874233333333336,-1.4153666666666669
 W061311,2025-01-22,DT3,Zopiclone,Zopisign,White,Tablet,Not Stated,Not Stated,Zopiclone,,50.64597333333334,-2.4782066666666664
@@ -250,11 +250,11 @@ W061944,2025-02-11,CT10,Zopiclone 10mg,Zoplic 10mg,White,Tablet,Oral,Not Stated,
 W061962,2025-02-11,BT51,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,55.064172727272734,-6.6975181818181815
 W061822,2025-02-11,YO10,Zolpidem,Zolpidem teva 10mg,White,Tablet,Not Stated,Not Stated,Bromazolam,,53.9576,-1.0827
 W061949,2025-02-11,TS3,Pregabalin/Zopiclone,Chinese unity,"White, Red",Capsule,Oral,"Breathlesness, Chest Pains, Irregular Heartbeat, Paranoia, Memory Loss, Loss of consciousness",Pregabalin,,54.562099999999994,-1.1877666666666666
-W062109,2025-02-12,PL04,Zopiclone,Zopiclone,White,Tablet,Oral,Not Stated,Zopiclone,,,
+W062109,2025-02-12,PL04,Zopiclone,Zopiclone,White,Tablet,Oral,Not Stated,Zopiclone,,50.48414,-4.45451
 W062116,2025-02-12,LL77,Zopiclone,Zopiclone,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,53.27263333333334,-4.3066
 W062002,2025-02-12,S10,Zolpidem,Zoltrate Zolpidem tartrate,White,Tablet,Oral,"Memory Loss, Loss of consciousness",Zolpidem,,53.35,-1.55
 W062013,2025-02-12,HA90,Zopiclone,Zopiclone,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,51.5531,-0.3023
-W061986,2025-02-12,AR42,Zopiclone,Not Stated,White,Tablet,Oral,Not Stated,Zopiclone,,,
+W061986,2025-02-12,AR42,Zopiclone,Not Stated,White,Tablet,Oral,Not Stated,Zopiclone,,0,0
 W062222,2025-02-17,SN4,zopiclone ,zopisign,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.50309473684211,-1.8051631578947367
 W062076,2025-02-17,HP3,ZOPICLONE ,ZOPICLONE 7.5MG,Black,Tablet,Oral,"Visual Hallucinations, Relaxed, Loss of consciousness",Zopiclone,,51.731966666666665,-0.4895
 W062217,2025-02-17,YO12,ZOPICLONE,ZOPICLONE,White,Tablet,Oral,"No Effect, Relaxed",Bromazolam,,54.231975,-0.4602125
@@ -274,7 +274,7 @@ W062708,2025-03-03,TS4,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Relaxed, Nausea, Vo
 W062657,2025-03-04,DL12,Zopiclone,Not Stated,Blue,Tablet,Oral,"Relaxed, Tiredness",Zopiclone,,54.560157142857136,-1.9837321428571428
 W062675,2025-03-04,DN21,Zopiclone,Not Stated,Blue,Tablet,Oral,"Relaxed, Breathlesness, Loss of consciousness",Zopiclone,,53.42313611111111,-0.6708333333333333
 W062854,2025-03-11,SR3,Zopiclone,Zopiclone Milpharm Ltd,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.874233333333336,-1.4153666666666669
-000231900,2025-03-12,IL18,Zopiclone,Zopiclone,,Tablet,Oral,Not Stated,Zopiclone,,,
+000231900,2025-03-12,IL18,Zopiclone,Zopiclone,,Tablet,Oral,Not Stated,Zopiclone,,0,0
 W063290,2025-03-20,BS50,Zopiclone,Zopiclone,Blue,Tablet,Oral,No Effect,Zopiclone,,51.462,-2.5519
 W063050,2025-03-20,PE3,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,Not Stated,Zopiclone,,52.567,-0.283
 W063055,2025-03-20,WR13,Zopiclone,Zopiclone 10mg,White,Tablet,Oral,Relaxed,Zopiclone,,52.09508421052632,-2.3295421052631577
@@ -285,7 +285,7 @@ W063279,2025-03-27,TS18,Zolpidem,Not Stated,White,Tablet,Not Stated,Not Stated,Z
 W063182,2025-03-27,SA12,Zopiclone,Not Stated,White,Tablet,Oral,Agitation,Zopiclone,,51.61181666666667,-3.7703
 W063126,2025-03-27,YO10,Zolpidem,Hemofarm Belbien Zolpidem,White,Tablet,Oral,Relaxed,Zolpidem,,53.9576,-1.0827
 W063023,2025-04-01,HU11,Zopiclone,Eszopiclone,Pink,Tablet,Oral,"Memory Loss, Confusion, Agitation, Depression",Zopiclone,,53.830327272727274,-0.206840909090909
-W063418,2025-04-03,W41,Zolpidem,Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,,
+W063418,2025-04-03,W41,Zolpidem,Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,51.50726,-0.2037
 W063378,2025-04-03,DE24,Zopiclone,Zopiclone,Pink,Tablet,Not Stated,Not Stated,Zopiclone,,52.89066666666667,-1.4422666666666668
 W063554,2025-04-03,SW22,Zopiclone 7.5mg Tablet,Zopiclone 7.5mg RIA Generic,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.4548,-0.1158
 W063227,2025-04-03,NE28,Zolpidem 10mg,Not Stated,White,Tablet,Snort / Sniff,"Euphoria, Confusion, Memory Loss",Zolpidem,,54.9956,-1.52705
@@ -318,7 +318,7 @@ W064444,2025-05-08,CH65,Zolpidem 10mg,Zolpidem 10mg,White,Tablet,Oral,Relaxed,Zo
 W064488,2025-05-08,TS2,Zopiclone,Zopiclone 7.5mg,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,54.587,-1.2274
 W064448,2025-05-13,BS30,ZOPICLONE,ZOPICLONE,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.44770909090909,-2.4621636363636363
 W064390,2025-05-13,EH21,zopiclone,zopiclone 7.5mg ,Blue,Tablet,Oral,Loss of consciousness,Zopiclone,,55.94169999999999,-3.0499
-W064399,2025-05-13,EO16,ZOLPIDEM,ZOLPIDEM TARTRATE 10MG KEY PHARMACEUTICALS Ltd,White,Liquid,Oral,"Memory Loss, Loss of consciousness",Zolpidem,,,
+W064399,2025-05-13,EO16,ZOLPIDEM,ZOLPIDEM TARTRATE 10MG KEY PHARMACEUTICALS Ltd,White,Liquid,Oral,"Memory Loss, Loss of consciousness",Zolpidem,,0,0
 W064540,2025-05-13,CF14,Zopiclone,Zopiclone,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,51.5199,-3.204
 W064526,2025-05-13,BH23,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Bromazolam,,50.755406666666666,-1.7577666666666665
 W063995,2025-05-13,AB24,Zopiclone,Zopiclone Zopsign 10mg,White,Tablet,Oral,Not Stated,Zopiclone,,57.1437,-2.0981
@@ -472,7 +472,7 @@ W071144,2025-11-24,AB45,zopiclone 10mg,yes,,Tablet,Oral,"Increased Energy, Incre
 W071225,2025-11-24,KT9,Zopiclone,Zopiclone tablets (HAB pharmaceuticals Ltd),"White, Blue",Tablet,Oral,Relaxed,Zopiclone,,51.365199999999994,-0.3054
 W071226,2025-11-24,DD1,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,56.461,-2.9766
 W071183,2025-11-24,BH25,zopiclone,zopiclone,White,Tablet,Oral,"Panic Attack, Agitation, Nausea, Insomnia, Depression, Irregular Heartbeat",Zopiclone,,50.75084,-1.66298
-W070696,2025-11-27,G87,zopiclone,zopiclone TEVA ,White,Tablet,Not Stated,Not Stated,Zopiclone,,,
+W070696,2025-11-27,G87,zopiclone,zopiclone TEVA ,White,Tablet,Not Stated,Not Stated,Zopiclone,,55.94832,-4.39039
 W071287,2025-11-28,CF63,Zopiclone,Zopisign HAB pharmaceuticals,White,Tablet,Oral,Relaxed,Zopiclone,,51.4172,-3.2614
 W071473,2025-12-03,BH23,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,50.755406666666666,-1.7577666666666665
 W071539,2025-12-03,BN43,Zopiclone,Zopiclone tablets,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,50.8341,-0.2743
@@ -504,108 +504,108 @@ W072018,2025-12-24,TN39,Zopiclone sleeping tablets,Zopiclone,Blue,Tablet,Oral,"E
 W072361,2025-12-31,NW11,Zolpidem Tartrate,Zolpidem Tartrate,White,Tablet,Not Stated,Not Stated,Zolpidem,,51.578133333333334,-0.1980499999999999
 W072458,2026-01-05,N128,ZOPICLONE TABLETS ,ZOPICLONE TABLETS,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.6077,-0.166
 W072492,2026-01-05,SE1,ZOPICLONE,ZOPICLONE,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.49874615384616,-0.0930384615384615
-W072107,2026-01-05,G87,zopiclone 7.5,zopiclone TEVA,White,Tablet,Not Stated,Not Stated,Zopiclone,,,
+W072107,2026-01-05,G87,zopiclone 7.5,zopiclone TEVA,White,Tablet,Not Stated,Not Stated,Zopiclone,,55.94832,-4.39039
 W072412,2026-01-06,YO8,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.77469393939394,-1.0269030303030302
-W072255,2026-01-13,BR7,zolpidem,zolpidem 10mg - zoltrate 10,White,Tablet,Oral,Relaxed,Zolpidem,,51.4171,0.0686
 W072295,2026-01-13,LL77,Zopiclone,zopliclone,White,,Not Stated,Not Stated,Zopiclone,,53.27263333333334,-4.3066
 W072653,2026-01-13,CF11,Zolpidem,zolpidem,White,Tablet,Oral,"Relaxed, Chest Pains, Irregular Heartbeat",Zolpidem,,51.48,-3.18
 W072620,2026-01-13,SE16,Zopiclone,zopiclone,Blue,Tablet,Oral,"Relaxed, Loss of consciousness, Nausea",Zopiclone,,51.49742,-0.0528
 W072632,2026-01-13,CH65,Zolpidem 10mg,belbien zolpidem 10mg,White,Tablet,Oral,Not Stated,Zolpidem,,53.2787,-2.9013
 W072633,2026-01-13,CH65,Zolpidem 10mg,zolpidem zolitrate 10,White,Tablet,Not Stated,Not Stated,Zolpidem,,53.2787,-2.9013
 W072622,2026-01-13,NE35,zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Diazepam,,54.9503,-1.469
+W072255,2026-01-13,BR7,zolpidem,zolpidem 10mg - zoltrate 10,White,Tablet,Oral,Relaxed,Zolpidem,,51.4171,0.0686
 W072570,2026-01-13,SR3,ZOPICLONE,RIA GENERICS 7.5MG ZOPICLONE,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.874233333333336,-1.4153666666666669
 W072778,2026-01-15,BR2,Zolpidem,Zolpidem Teva,White,Tablet,Oral,No Effect,Ethylbromazolam,,51.370025,0.02375
 W072858,2026-01-19,TS12,Zopiclone ,zopiclone 7mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.5516,-0.963011111111111
 W073073,2026-01-23,G206,Zopiclone 7.5mg,Zopiclone tablet ip 7.5mg zop tablet,White,Tablet,Not Stated,Not Stated,Zopiclone,,55.8906,-4.2904
-W073215,2026-01-26,BD4,Zopiclone,Zopiclone 7.5mg,Blue,Tablet,Oral,Not Stated,Zopiclone,,53.770725,-1.729375
 W073007,2026-01-26,PE11,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,"Enhanced Senses, Relaxed",Zopiclone,,52.8163,-0.2212722222222222
-W073210,2026-01-28,YO12,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.231975,-0.4602125
+W073215,2026-01-26,BD4,Zopiclone,Zopiclone 7.5mg,Blue,Tablet,Oral,Not Stated,Zopiclone,,53.770725,-1.729375
+000234126,2026-01-28,NP19,Zopiclone,Not Stated,White,Tablet,Not Stated,"Empathy, Relaxed",Zopiclone,,51.5888,-2.9638
 W073298,2026-01-28,NW5,Zolpidem,Zoplidem,White,Tablet,Oral,Not Stated,Ethylbromazolam,,51.5517,-0.1413
 W073209,2026-01-28,PE11,10mg Zopiclone,10mg Zopiclone,White,Tablet,Oral,"Euphoria, Enhanced Senses, Confusion",Zopiclone,,52.8163,-0.2212722222222222
-000234126,2026-01-28,NP19,Zopiclone,Not Stated,White,Tablet,Not Stated,"Empathy, Relaxed",Zopiclone,,51.5888,-2.9638
-W073559,2026-02-03,PL22,Zopiclone,Zopiclone,White,Tablet,Oral,"Relaxed, Nausea",Zopiclone,,50.39221111111111,-4.640277777777778
-W073351,2026-02-03,DH1,Zopiclone,Cresent zopiclone 7.5mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.77482,-1.56714
-W073417,2026-02-03,SA1,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,"Auditory Hallucinations, Relaxed, Breathlesness, Paranoia, Memory Loss, Confusion, Loss of consciousness",Zopiclone,,51.633979999999994,-3.94848
-W073431,2026-02-03,PE11,Zopiclone,Zopiclone,White,Tablet,Oral,Not Stated,Zopiclone,,52.8163,-0.2212722222222222
-W073450,2026-02-03,NG18,Zopiclone,Zopiclone film coated tablets by crescent,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.1333,-1.2
-W073506,2026-02-03,CF11,Zolpidem,Crescent Pharma zolpidem,White,Tablet,Oral,"Relaxed, Chest Pains, Irregular Heartbeat, Nausea, Memory Loss, Depression",Zolpidem,,51.48,-3.18
+W073210,2026-01-28,YO12,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.231975,-0.4602125
 W073541,2026-02-03,SW9,Zolpidem,Zolpidem tartrate,White,Tablet,Not Stated,Not Stated,Zolpidem,,51.474,-0.1168
+W073506,2026-02-03,CF11,Zolpidem,Crescent Pharma zolpidem,White,Tablet,Oral,"Relaxed, Chest Pains, Irregular Heartbeat, Nausea, Memory Loss, Depression",Zolpidem,,51.48,-3.18
+W073450,2026-02-03,NG18,Zopiclone,Zopiclone film coated tablets by crescent,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.1333,-1.2
+W073559,2026-02-03,PL22,Zopiclone,Zopiclone,White,Tablet,Oral,"Relaxed, Nausea",Zopiclone,,50.39221111111111,-4.640277777777778
+W073417,2026-02-03,SA1,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,"Auditory Hallucinations, Relaxed, Breathlesness, Paranoia, Memory Loss, Confusion, Loss of consciousness",Zopiclone,,51.633979999999994,-3.94848
+W073351,2026-02-03,DH1,Zopiclone,Cresent zopiclone 7.5mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.77482,-1.56714
+W073431,2026-02-03,PE11,Zopiclone,Zopiclone,White,Tablet,Oral,Not Stated,Zopiclone,,52.8163,-0.2212722222222222
 W073347,2026-02-06,BH14,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,50.7299,-1.9449
 000234486,2026-02-06,CF10,Zolpidem,Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,51.48,-3.18
 W073613,2026-02-06,E140,Zolpidem 10mg,zolpidem 10mg,"Colourless, White",Tablet,Not Stated,Not Stated,Zolpidem,,51.50563529411765,-0.0187647058823529
 W073612,2026-02-06,E14,Zolpidem 10mg,zolpidem 10mg,"Colourless, White",Tablet,Not Stated,Not Stated,Zolpidem,,51.50563529411765,-0.0187647058823529
 W073690,2026-02-10,G12,Zaleplon,Not Stated,Orange,Capsule,Not Stated,Not Stated,Zaleplon,,55.8804,-4.3007
 W073854,2026-02-13,SR4,zopiclone,flamingo pharma zopiclone 6.5mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.9004,-1.4255
-W073890,2026-02-13,DY10,zopiclone,hab zopiclone ip fine ,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,52.3848,-2.212788888888889
 W073891,2026-02-13,DY10,zopiclone,hab zopiclone bold ,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,52.3848,-2.212788888888889
-W073842,2026-02-13,G83,zopiclone,zopiclone TEVA,White,Tablet,Not Stated,Not Stated,Zopiclone,,56.03989166666666,-4.6006583333333335
+W073890,2026-02-13,DY10,zopiclone,hab zopiclone ip fine ,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,52.3848,-2.212788888888889
 W073878,2026-02-13,NG7,Zopiclone,Zopiclone teva,White,Tablet,Not Stated,Not Stated,Zopiclone,,52.9536,-1.1505
-W073644,2026-02-13,TS18,Zopiclone,Not Stated,White,Tablet,Oral,"Relaxed, No Effect",Zopiclone,,54.5613,-1.3243
 W073806,2026-02-13,WF1,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Oral,"Relaxed, Memory Loss, Confusion",Zopiclone,,53.69246666666667,-1.4771
 W073461,2026-02-13,WF1,Zopiclone 10mg,Zopiclone ,White,Tablet,Not Stated,"Relaxed, Memory Loss, Confusion",Zopiclone,,53.69246666666667,-1.4771
-W074005,2026-02-17,S61,zopiclone 7.5mg,HAB pharmaceyticals ZOP tablets ,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zopiclone,,53.4567,-1.3738
+W073842,2026-02-13,G83,zopiclone,zopiclone TEVA,White,Tablet,Not Stated,Not Stated,Zopiclone,,56.03989166666666,-4.6006583333333335
+W073644,2026-02-13,TS18,Zopiclone,Not Stated,White,Tablet,Oral,"Relaxed, No Effect",Zopiclone,,54.5613,-1.3243
 W073898,2026-02-17,WN24BT,zopiclone,zopiclone tablets IP 7.5mg,Blue,Tablet,Oral,"Relaxed, Memory Loss, Insomnia, Depression",Zopiclone,,53.54412857142857,-2.589871428571428
 W074003,2026-02-17,S61 ,ZOPICLONE 7.5MG,HAB PHARMACEUTICALS ZOP TABLETS ,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zopiclone,,53.4567,-1.3738
 W074012,2026-02-17,S61,zopiclone 7.5mg,HAB pharmaceuticals ZOP tablets ,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zopiclone,,53.4567,-1.3738
+W074005,2026-02-17,S61,zopiclone 7.5mg,HAB pharmaceyticals ZOP tablets ,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zopiclone,,53.4567,-1.3738
 000233436,2026-02-17,LL57,zopiclone,Not Stated,"White, Blue",Tablet,Not Stated,Not Stated,Promethazine,,53.203925000000005,-4.106675
 W074021,2026-02-18,EH3,Zopiclone,Not Stated,Orange,Capsule,Not Stated,Not Stated,Zaleplon,,55.9521,-3.1965
-W074203,2026-02-20,EX5,Zolpidem 10mg,Zolpidem 10mg Belbein,White,Tablet,Oral,No Effect,Bromazolam,,50.77390714285714,-3.44315
+W074201,2026-02-20,EX5,Zolpidem 10mg,Lunard 10mg Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,50.77390714285714,-3.44315
 W074196,2026-02-20,PR4,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Oral,Not Stated,Zopiclone,,53.755025714285715,-2.8387542857142853
 W074084,2026-02-20,S40,Zopiclone,Zopiclone 7.5mg (crescent),White,Tablet,Not Stated,Not Stated,Zopiclone,,53.234,-1.4462
-W074201,2026-02-20,EX5,Zolpidem 10mg,Lunard 10mg Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,50.77390714285714,-3.44315
-W074368,2026-02-25,B44,Zopiclone,Zopiclone,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,52.5457,-1.8851
+W074203,2026-02-20,EX5,Zolpidem 10mg,Zolpidem 10mg Belbein,White,Tablet,Oral,No Effect,Bromazolam,,50.77390714285714,-3.44315
 W074211,2026-02-25,SA73,Zopiclone ,Zopiclone,White,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Enhanced Senses, Empathy, Memory Loss",Zopiclone,,51.719835714285715,-4.983364285714286
 W074230,2026-02-25,SA1,Zopiclone 7.5mg,Not Stated,Blue,Tablet,Oral,"Relaxed, Paranoia, Memory Loss, Agitation, Violence/Aggression, Insomnia, Depression, Suicidal Ideation",Zopiclone,,51.633979999999994,-3.94848
-W074112,2026-02-25,CH1,Zopiclone 10mg,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.2239,-2.9434428571428577
+W074205,2026-02-25,YO13,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.288025000000005,-0.5161100000000001
+W074403,2026-02-25,WS3,Zopisign Zopiclone,Zopsign,White,Tablet,Oral,No Effect,Zopiclone,,52.6236,-1.9858333333333336
 W074217,2026-02-25,ME12,Zopiclone,Hemofarm belbien zolpidem 10mg,White,Tablet,Oral,"Relaxed, Euphoria, Memory Loss",Zolpidem,,51.41452857142857,0.8513999999999999
 W074214,2026-02-25,ME12,Zopiclone 10mg,Not Stated,Blue,Tablet,Oral,"Relaxed, Irregular Heartbeat, Confusion, Loss of consciousness, Agitation",Zopiclone,,51.41452857142857,0.8513999999999999
-W074205,2026-02-25,YO13,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.288025000000005,-0.5161100000000001
+W074112,2026-02-25,CH1,Zopiclone 10mg,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.2239,-2.9434428571428577
+W074368,2026-02-25,B44,Zopiclone,Zopiclone,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,52.5457,-1.8851
 W074404,2026-02-25,WS3,Zop Zopiclone,Zop Zopiclone,White,Tablet,Oral,Not Stated,Zopiclone,,52.6236,-1.9858333333333336
-W074403,2026-02-25,WS3,Zopisign Zopiclone,Zopsign,White,Tablet,Oral,No Effect,Zopiclone,,52.6236,-1.9858333333333336
+W074130,2026-02-27,LA14,Zopiclone,Zopiclone,White,Tablet,Oral,"Empathy, Relaxed, Chest Pains, Irregular Heartbeat, Paranoia, Confusion, Panic Attack, Suicidal Ideation",Zopiclone,,54.11596666666667,-3.23425
 W074436,2026-02-27,CM1,Zopiclone 10mg,Zopix 10mg,White,Tablet,Oral,Relaxed,Zopiclone,,51.76435714285714,0.4079
 W074437,2026-02-27,CM1,Zopiclone 10mg,Not Stated,White,Tablet,Oral,Relaxed,Zolpidem,,51.76435714285714,0.4079
-W074130,2026-02-27,LA14,Zopiclone,Zopiclone,White,Tablet,Oral,"Empathy, Relaxed, Chest Pains, Irregular Heartbeat, Paranoia, Confusion, Panic Attack, Suicidal Ideation",Zopiclone,,54.11596666666667,-3.23425
 W074370,2026-02-27,LL18,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,Not Stated,Zopiclone,,53.291819999999994,-3.45482
 W074443,2026-02-27,TS5,Zopiclone,Zopiclone (HAB),Blue,Tablet,Not Stated,Not Stated,Zopiclone,,54.5507,-1.2521
 000232757,2026-02-27,CF83,"Morphine, lorazepam, zopiclone",Not Stated,White,Tablet,Oral,"Memory Loss, Confusion, Loss of consciousness",Zopiclone,,51.59288333333333,-3.2333833333333337
 W074449,2026-02-27,PO9,Zopiclone,zopiclone,White,Tablet,Oral,"Relaxed, Chest Pains, Irregular Heartbeat, Paranoia, Memory Loss, Confusion, Insomnia, Depression",Zopiclone,,50.8505,-0.9909
 000232758,2026-02-27,CF83,"Morpine, lorazepam, zopiclone",Not Stated,Blue,Tablet,Oral,"Memory Loss, Confusion, Loss of consciousness",Lorazepam,,51.59288333333333,-3.2333833333333337
 000239686,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
-000233442,2026-03-09,NP4,Zopiclone,Zopiclone 10mg,White,Tablet,Oral,Relaxed,Zopiclone,,51.718515789473685,-3.030521052631579
 000239656,2026-03-09,NP4,zopiclone,zopiclone 3.75mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239655,2026-03-09,NP4,zopiclone,Zopiclone 37.5mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
-000239675,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
-000239674,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239684,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
+000239675,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
+000233442,2026-03-09,NP4,Zopiclone,Zopiclone 10mg,White,Tablet,Oral,Relaxed,Zopiclone,,51.718515789473685,-3.030521052631579
+000239674,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
+000239697,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 W074505,2026-03-09,EN10,Zolpidem,Zolpidem,White,Tablet,Oral,"Relaxed, Chest Pains, Nausea, Paranoia, Memory Loss, Confusion, Agitation, Depression, Suicidal Ideation",Zolpidem,Paracetamol,51.73976666666667,-0.0216999999999999
-W074546,2026-03-09,S61,Zopiclone 7.5mg,Zopiclone tablet 7.5mg Wa13 Pharamaceuticals ,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.4567,-1.3738
 000239673,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg film coated tabets,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239676,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239679,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239678,2026-03-09,NP4,Zopiclone,Zopiclone 7.5mg RIA Generics LTD,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239681,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg film coated tablet,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239680,2026-03-09,NP4,Zopiclone,Zopilcone,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
+W074546,2026-03-09,S61,Zopiclone 7.5mg,Zopiclone tablet 7.5mg Wa13 Pharamaceuticals ,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.4567,-1.3738
 000239665,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239687,2026-03-09,NP4,Zopiclone 37.5mg,Zopiclone 37.5mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000236454,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239659,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
+000236490,2026-03-09,NP4,Zopiclone,Zopiclc,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 W074578,2026-03-09,SA73,Zopiclone/Zopsign,Zopiclone/ Zopsign,White,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence",Zopiclone,,51.719835714285715,-4.983364285714286
-000239697,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
-000239658,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000236489,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239683,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239660,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000236492,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000236491,2026-03-09,NP4,Zopiclone,Zopiclone 3.75mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
-000236490,2026-03-09,NP4,Zopiclone,Zopiclc,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239685,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Oral,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 000239689,2026-03-09,CF10,Zopiclone,Zopiclone 3.75mg,White,Tablet,Oral,Not Stated,Zopiclone,,51.48,-3.18
-W074412,2026-03-09,TS01,Zolpidem,Zoltrate 10,White,Tablet,Not Stated,Not Stated,Zopiclone,,,
-W074410,2026-03-09,TS01,Zopiclone,Zopsign,White,Tablet,Not Stated,Not Stated,Zopiclone,,,
+W074412,2026-03-09,TS01,Zolpidem,Zoltrate 10,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.56398,-1.18343
+W074410,2026-03-09,TS01,Zopiclone,Zopsign,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.56398,-1.18343
 W067776,2026-03-09,KY1,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,56.1345,-3.121411111111111
 W074547,2026-03-09,S61,Zopiclone 7.5mg,Zopiclone tablet 7.5mg HAB Pharmaceuticals,White,Tablet,Not Stated,Not Stated,Zopiclone,,53.4567,-1.3738
-W074720,2026-03-10,SR2,zopiclone,flamingo pharma zopiclone 7.5mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.8792,-1.37365
+000239658,2026-03-09,NP4,Zopiclone,Not Stated,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.718515789473685,-3.030521052631579
 W074746,2026-03-10,SW9,zolpidem 5mg,zolpidem 5m,White,Tablet,Not Stated,Not Stated,No Active Component Identified,,51.474,-0.1168
+W074720,2026-03-10,SR2,zopiclone,flamingo pharma zopiclone 7.5mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.8792,-1.37365
 W074778,2026-03-10,DD1,ZOPICLONE,ZOPICLONE,White,Tablet,Not Stated,Not Stated,Zopiclone,,56.461,-2.9766
 W074766,2026-03-10,MK18,ZOPICLONE,NOT LABELLED,White,Tablet,Not Stated,Not Stated,Zopiclone,,51.968651515151514,-0.965221212121212
 W074218,2026-03-10,NN11,ZOPICLONE,ZOPICLONE,White,Tablet,Oral,No Effect,Zopiclone,,52.21614,-1.179288
@@ -628,15 +628,15 @@ W075562,2026-04-08,NN14,Zolpidem 5mg,Zolpidem tarteate 5mg,White,Tablet,Not Stat
 W075581,2026-04-08,DG1,Zopiclone 7.5mg,Zopiclone,Blue,Tablet,Oral,Relaxed,Zopiclone,,55.0743962962963,-3.5466296296296296
 W075460,2026-04-08,TA66,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Increased Energy, Relaxed, Memory Loss, Panic Attack, Insomnia, Depression",Zopiclone,,51.139228571428575,-3.006471428571429
 W075497,2026-04-09,AL1,Zopiclone,Not Stated,Not stated Sample form Not stated Consumption method Not Stated Self-reported effects Not Stated,Not stated,Not Stated,Not Stated,Zopiclone,,51.75,-0.3333
+000039573,2026-04-13,LL18,Zopiclone 10mg,Zopiclone Zoisign 10mg,White,Tablet,Not Stated,"Relaxed, Memory Loss, Confusion, Agitation, Depression",Zopiclone,,53.291819999999994,-3.45482
 W075288,2026-04-13,YO13,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,54.288025000000005,-0.5161100000000001
 W075718,2026-04-13,BH23,Zopiclone,Zopiclone,White,Tablet,Not Stated,Not Stated,Zopiclone,,50.755406666666666,-1.7577666666666665
-000039573,2026-04-13,LL18,Zopiclone 10mg,Zopiclone Zoisign 10mg,White,Tablet,Not Stated,"Relaxed, Memory Loss, Confusion, Agitation, Depression",Zopiclone,,53.291819999999994,-3.45482
 W075933,2026-04-14,BN17,Zopiclone,Zopisign 10mg,White,Tablet,Not Stated,Not Stated,Zopiclone,,50.81636,-0.5498000000000001
 W075055,2026-04-15,TS8,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Increased Confidence, Relaxed, Irregular Heartbeat, Panic Attack, Depression",Zopiclone,,54.51546,-1.24278
 W076006,2026-04-17,SA73,Zopiclone 7.5mg,Zopiclone tablet 7.5mg,Blue,Tablet,Not Stated,Not Stated,Zopiclone,,51.719835714285715,-4.983364285714286
 W076107,2026-04-22,BR2,Zolpidem,Lunata 10mg Zolpidem,White,Tablet,Not Stated,Not Stated,Zolpidem,,51.370025,0.02375
-W100074,2026-04-28,CM77,Zopiclone 10mg,Zopiclone tablets Zopisign 10mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.8782,0.5529
 W100010,2026-04-28,SA13,Zopiclone,Not stated,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.63321111111111,-3.670888888888888
+W100074,2026-04-28,CM77,Zopiclone 10mg,Zopiclone tablets Zopisign 10mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.8782,0.5529
 000235447,2026-04-30,SY16,ZOPICLONE,ZOPICLONE,Blue,Tablet,Oral,"Increased confidence, Increased senses, Empathy, Relaxed, Panic attack",Zopiclone,,52.50787647058824,-3.3015823529411765
 W100135,2026-04-30,NW5,ZOLPIDEM,ZOLPIDEM,White,Tablet,Oral,"Relaxed, Loss of consciousness",Ethylbromazolam,,51.5517,-0.1413
 W100108,2026-05-01,AB25,Zopiclone 10mg,Not stated,White,Tablet,Oral,"Not stated,  ",Zopiclone,,57.1437,-2.0981
@@ -654,22 +654,22 @@ W100681,2026-05-14,EC1V,ZOPICLONE,ZOPICLONE,White,Tablet,Not stated,"Not stated,
 W076267,2026-05-14,SK4,ZOPICLONE,ZOPICIN,White,Tablet,Oral,"Relaxed, Irregular heartbeat, Memory loss, Insomnia, Depression",Zopiclone,,53.4191,-2.1812
 W100705,2026-05-14,NN29,ZOLPIDEM 5MG,ZOLPIDEM 5MG,White,Tablet,Oral,"Memory loss, Insomnia, Suicidal ideation",Zolpidem,,52.252833333333335,-0.6674777777777777
 W100684,2026-05-19,PR32,ZOPICLONE,Not stated,White,Tablet,Not stated,"Not stated,  ",Diazepam,,53.903882857142854,-2.707102857142857
-W076297,2026-05-19,NW5,Zopiclone,zopiclone,White,Tablet,Oral,"Not stated,  ",Zopiclone,,51.5517,-0.1413
 W100832,2026-05-19,CF24,Zopiclone,Zopiclone,White,Tablet,Oral,Relaxed,Zopiclone,,51.48,-3.18
 W100762,2026-05-19,RH10,ZOPICLONE,ZOPICLONE,White,Tablet,Oral,"Relaxed, Paranoia, Memory loss, Confusion, Agitation, Insomnia, Depression, Suicidal ideation, Loss of consciousness",Zopiclone,,51.120133333333335,-0.1191333333333333
+W076297,2026-05-19,NW5,Zopiclone,zopiclone,White,Tablet,Oral,"Not stated,  ",Zopiclone,,51.5517,-0.1413
 W100769,2026-05-19,SO40,ZOLPIDEM,CRESCENT ZOLPIDEM 10MG,White,Tablet,Oral,No effect,Zolpidem,,50.91249375,-1.51341875
-W100984,2026-05-26,PE8,Zopiclone,Zopiclone,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,52.509825,-0.4508083333333333
 000239351,2026-05-26,CF63,ZOLPIDEM 10MG,,White,Tablet,Oral,"Euphoria, Increased confidence, Relaxed, Memory loss, Confusion",Zolpidem,,51.4172,-3.2614
 000239352,2026-05-26,CF63,Zopiclone 10mg,Not stated,White,Tablet,Oral,"Euphoria, Increased confidence, Relaxed, Memory loss, Confusion",Zopiclone,,51.4172,-3.2614
+W100984,2026-05-26,PE8,Zopiclone,Zopiclone,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,52.509825,-0.4508083333333333
 W101014,2026-05-29,CH7,ZOPICLONE,Not stated,White,Tablet,Oral,Relaxed,Zopiclone,,53.17209696969697,-3.163118181818182
-W101270,2026-05-29,LL77,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.27263333333334,-4.3066
-W101102,2026-05-29,S40,Zopiclone 7.5mg,Zopiclone 7.5mg RIA generics,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.234,-1.4462
 W101161,2026-05-29,FY8,Zopiclone 7.5mg,Zopiclone 7.5mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.7435,-2.9898
+W101102,2026-05-29,S40,Zopiclone 7.5mg,Zopiclone 7.5mg RIA generics,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.234,-1.4462
+W101270,2026-05-29,LL77,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.27263333333334,-4.3066
 W101415,2026-06-05,G12,ZOLPIDEM,Not stated,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,55.8804,-4.3007
 W101495,2026-06-09,BS32,Zopiclone,Zopiclone,White,Tablet,Oral,Memory loss,Zopiclone,,51.5441,-2.5582
 000234186,2026-06-10,NP20,ZOPICLONE,Not stated,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.5877,-2.9984
-W076312,2026-06-11,WF12,ZOPICLONE,ZOPICLONE 3,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.68023333333334,-1.6275333333333333
 W076311,2026-06-11,WF12,ZOPICLONE,ZOPICLONE 7.5,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.68023333333334,-1.6275333333333333
+W076312,2026-06-11,WF12,ZOPICLONE,ZOPICLONE 3,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.68023333333334,-1.6275333333333333
 W101713,2026-06-15,BS6,Zolpidem,Zolpidem Tartrate,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.465599999999995,-2.599066666666667
 W101732,2026-06-15,EX10,Zopiclone,Zopisign,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.70001666666667,-3.258891666666667
 000239410,2026-06-15,NP20,Zopiclone,Not stated,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.5877,-2.9984
@@ -680,97 +680,103 @@ W102013,2026-06-18,E3,Zolpidem,Not stated,White,Tablet,Oral,"Not stated,  ",Zolp
 W102048,2026-06-18,IG1,Zopiclone,Zopiclone,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.5576,0.0728
 W102047,2026-06-18,IG1,Zopiclone,Zopiclone,Blue,Crystalline,Not stated,"Not stated,  ",Zopiclone,,51.5576,0.0728
 W102038,2026-06-19,ST5,Zopiclone,Zopisign zopiclone,White,Powder,Not stated,"Not stated,  ",Zopiclone,,53.00718,-2.253533333333333
-W102209,2026-06-24,N16,Zolpidem Tartrate 10mg,Zolpidem Tartrate 10mg (Teva),White,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,51.5625,-0.074
 W102163,2026-06-24,BT20,Zopiclone,Zopiclone ZOP,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,54.6534,-5.6689
+W102209,2026-06-24,N16,Zolpidem Tartrate 10mg,Zolpidem Tartrate 10mg (Teva),White,Tablet,Not stated,"Not stated,  ",Ethylbromazolam,,51.5625,-0.074
 W102272,2026-06-26,SR3,Zopiclone,Crescent pharma zopiclone 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,54.874233333333336,-1.4153666666666669
 W102333,2026-06-26,AB43,Zopiclone 10mg,Not stated,White,Tablet,Oral,Relaxed,Zopiclone,,57.65489545454545,-2.046884090909091
 W102241,2026-06-26,SK4,Zolpidem,Teva Zolpidem tartrate,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,53.4191,-2.1812
 W102313,2026-06-26,SA1,Zopiclone,Zopigard-20,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.633979999999994,-3.94848
 000233468,2026-06-29,LL65,Zolpidem,Not stated,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.289686206896555,-4.534455172413793
-W100987,2026-06-30,Not stated,Zopiclone,Not stated,Blue,Tablet,Oral,"Relaxed, Depression, Panic attack",Zopiclone,,,
+W100987,2026-06-30,Not stated,Zopiclone,Not stated,Blue,Tablet,Oral,"Relaxed, Depression, Panic attack",Zopiclone,,0,0
 W102399,2026-06-30,TN27,Zopiclone,Zopiclone,Blue,Capsule,Not stated,"Not stated,  ",Zopiclone,,51.170506249999995,0.71509375
+W102616,2026-07-06,NW4,Generic zolpidem indian sedative,Not stated,White,Tablet,Not stated,"Not stated,  ",Paracetamol,,51.6,-0.2166999999999999
 W102596,2026-07-06,NR15,7.5 Zopiclone,7.5 Zopiclone,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,52.501371428571424,1.2747428571428572
 W102419,2026-07-06,KY11,Zopiclone 7.5mg,Zopiclone 7.5mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,56.037644444444446,-3.422588888888889
-W102616,2026-07-06,NW4,Generic zolpidem indian sedative,Not stated,White,Tablet,Not stated,"Not stated,  ",Paracetamol,,51.6,-0.2166999999999999
-W102782,2026-07-14,BN6,Zopiclone 10mg,Zopiclone Zopisign 10mg HAB,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.92262,-0.14494
-W102617,2026-07-14,BN6,7.5mg Zopiclone,Zop Zopiclone IP 7.5mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.92262,-0.14494
 W102607,2026-07-14,SE24,Zolpidem 10mg tablets,Zolpidem,White,Tablet,Oral,"Euphoria, Increased energy, Increased confidence, Increased senses, Relaxed, Memory loss, Confusion, Agitation, Depression",Zolpidem,,51.4542,-0.0983
+W102782,2026-07-14,BN6,Zopiclone 10mg,Zopiclone Zopisign 10mg HAB,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.92262,-0.14494
 W102538,2026-07-14,YO12,Zopiclone,7.5 Zopiclone,Blue,Tablet,Oral,"Increased confidence, Irregular heartbeat, Paranoia, Memory loss, Panic attack, Breathlessness, Diarrhoea",Zopiclone,,54.231975,-0.4602125
-W102929,2026-07-16,CO1,Zopiclone 7.5mg,Zopiclone flamingo from darkweb,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.8892,0.9042
+W102617,2026-07-14,BN6,7.5mg Zopiclone,Zop Zopiclone IP 7.5mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.92262,-0.14494
 W102926,2026-07-16,NW4,Zopiclone,zopiclone,White,Tablet,Oral,"Relaxed, Tiredness",Zopiclone,,51.6,-0.2166999999999999
 W102771,2026-07-16,NN2,Zopiclone,Zopiclone tablets,White,Tablet,Not stated,"Not stated,  ",Promethazine,Ethylbromazolam,52.27265,-0.90015
+W102929,2026-07-16,CO1,Zopiclone 7.5mg,Zopiclone flamingo from darkweb,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.8892,0.9042
 W103225,2026-07-23,BS6,Zolpidem,Zolpidem,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.465599999999995,-2.599066666666667
 W103224,2026-07-23,BS6,Zolpidem,Zolpidem,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.465599999999995,-2.599066666666667
 W103257,2026-07-23,SN4,Zopiclone,Zopiclone 10mg,White,Tablet,Oral,"Euphoria, Increased confidence, Relaxed, Memory loss",Zopiclone,,51.50309473684211,-1.8051631578947367
-W103264,2026-07-27,Not stated,Zolpidem,Zolpidem,White,Tablet,Oral,Relaxed,Zolpidem,,,
 W103409,2026-07-27,BL1,Zopiclone,No Label,Yellow,Tablet,Oral,"Relaxed, Loss of consciousness, Breathlessness",Zopiclone,,53.5833,-2.4333
-W103455,2026-07-29,LE16,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,52.50364878048781,-0.8708170731707316
+W103264,2026-07-27,Not stated,Zolpidem,Zolpidem,White,Tablet,Oral,Relaxed,Zolpidem,,0,0
 W103307,2026-07-29,BN41,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Relaxed, Memory loss, Depression, Suicidal ideation, Other",Zopiclone,,50.8429,-0.2161
 W103517,2026-07-29,CF23,Eszopiclone,Eszopiclone 3mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.5144,-3.1545
+W103455,2026-07-29,LE16,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,52.50364878048781,-0.8708170731707316
 W103596,2026-07-30,TN34,Zopiclone,"Zopiclone 7,5mg",Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.8552,0.5729
+W103879,2026-08-11,G8,Zopiclone,Zopiclone Accord,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,55.94832,-4.39039
+W103891,2026-08-11,SW17,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.4307,-0.1647
+W076367,2026-08-11,BN3,Zolpidem,Zolpidem 10,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,50.836725,-0.179625
+W103726,2026-08-11,YO8,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.77469393939394,-1.0269030303030302
+W100294,2026-08-11,DL7,Zopiclone,Zopisign 10mg HAB,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,54.331325,-1.4880166666666668
 W076363,2026-08-11,SY6,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,52.53828461538462,-2.7839846153846155
 W103728,2026-08-11,YO8,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.77469393939394,-1.0269030303030302
-W103879,2026-08-11,G8,Zopiclone,Zopiclone Accord,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,,
-W100294,2026-08-11,DL7,Zopiclone,Zopisign 10mg HAB,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,54.331325,-1.4880166666666668
 W103841,2026-08-11,SE15,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.470175,-0.060325
-W076367,2026-08-11,BN3,Zolpidem,Zolpidem 10,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,50.836725,-0.179625
-W103891,2026-08-11,SW17,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.4307,-0.1647
-W103726,2026-08-11,YO8,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.77469393939394,-1.0269030303030302
 W104055,2026-08-13,M11,Zolpidem,Zopidem,White,Tablet,Not stated,"Not stated,  ",Paracetamol,Bromazolam,53.479,-2.1818
 W103961,2026-08-13,L10,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Increased confidence, Relaxed, Memory loss, Loss of consciousness",Zopiclone,,53.4754,-2.952
 W104075,2026-08-13,M16,zopiclone,Zopisign 10mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.4551,-2.2645
-W104170,2026-08-14,TQ13,Zolpidem 5mg,Zolpidem 5mg,White,Tablet,Oral,"Not stated,  ",Zolpidem,,50.593135,-3.68865
+W104133,2026-08-14,TA20,Zopiclone,Zopiclone,White,Tablet,Oral,No effect,Zopiclone,,50.872168421052635,-2.958178947368421
 W104074,2026-08-14,BN13,Zopiclone,Not stated,Blue,Tablet,Oral,"Not stated,  ",Zopiclone,,50.8387,-0.42806
+W104134,2026-08-14,TA20,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.872168421052635,-2.958178947368421
 W104128,2026-08-14,ST74,Zolpidem 10mg,Zolpidem 10mg,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,53.08970625,-2.2678125
 W104125,2026-08-14,KA15,Zopiclone 7.5mg,Zopiclone 7.5mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,55.73868,-4.61332
 W103944,2026-08-14,EH74,Zopiclone,Zopiclone IP 7.5mg,White,Tablet,Not stated,"Increased energy, Increased confidence, Increased stamina, Empathy, Relaxed",Zopiclone,,55.9521,-3.1965
-W104133,2026-08-14,TA20,Zopiclone,Zopiclone,White,Tablet,Oral,No effect,Zopiclone,,50.872168421052635,-2.958178947368421
-W104134,2026-08-14,TA20,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.872168421052635,-2.958178947368421
-W103896,2026-08-18,EH52,Zopiclone 7.5mg,Zopiclone ip 7.5mg,White,Tablet,Oral,Relaxed,Zopiclone,,55.9358,-3.4882625
-000236201,2026-08-18,CF83,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Increased energy, Increased senses, Relaxed, Nausea, Vomiting, Agitation, Depression, Suicidal ideation",Zopiclone,,51.59288333333333,-3.2333833333333337
+W104170,2026-08-14,TQ13,Zolpidem 5mg,Zolpidem 5mg,White,Tablet,Oral,"Not stated,  ",Zolpidem,,50.593135,-3.68865
 W103897,2026-08-18,EH52,Zopiclone 7.5mg,Zopiclone IP Zopsign 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,55.9358,-3.4882625
+000236201,2026-08-18,CF83,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Increased energy, Increased senses, Relaxed, Nausea, Vomiting, Agitation, Depression, Suicidal ideation",Zopiclone,,51.59288333333333,-3.2333833333333337
+W103896,2026-08-18,EH52,Zopiclone 7.5mg,Zopiclone ip 7.5mg,White,Tablet,Oral,Relaxed,Zopiclone,,55.9358,-3.4882625
+W104415,2026-08-25,N1,Zopiclone,zopisign,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.53669,-0.0944
 W104298,2026-08-25,DD1,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,56.461,-2.9766
 W104445,2026-08-25,WN2,Zopiclone,Zopiclone 10mg,White,Tablet,Oral,"Relaxed, Nausea, Agitation, Depression, Suicidal ideation, Violence, No effect",Zopiclone,,53.54412857142857,-2.589871428571428
-W104415,2026-08-25,N1,Zopiclone,zopisign,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.53669,-0.0944
 W076398,2026-08-26,SR3,Zopiclone,Crescent Zopiclone 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,54.874233333333336,-1.4153666666666669
+W104771,2026-09-04,TR26,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Oral,"Agitation, Headache, Numbness",Zopiclone,,50.19705,-5.502516666666666
 W104496,2026-09-04,S40,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.234,-1.4462
 W104619,2026-09-04,NW10,Zolpidem 5mg,Zolpidem 5mg,White,Tablet,Oral,"Irregular heartbeat, Nausea, Agitation, Stomach pains",Zolpidem,,51.53758571428572,-0.2431214285714285
-W104771,2026-09-04,TR26,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Oral,"Agitation, Headache, Numbness",Zopiclone,,50.19705,-5.502516666666666
 W104800,2026-09-07,EH1,Zopiclone 7.5mg sleeping tablet,Zopiclone 7.5mg Milpharm limted,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,55.9521,-3.1965
-W104857,2026-09-07,RG87,Zopiclone,Not stated,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zopiclone,,51.50568333333334,-1.1104555555555555
 W104858,2026-09-07,SG64,crescent zolpidem,Crescent zolpidem,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.9869,-0.2175
+W104857,2026-09-07,RG87,Zopiclone,Not stated,White,Tablet,Oral,"Relaxed, Loss of consciousness",Zopiclone,,51.50568333333334,-1.1104555555555555
 W105142,2026-09-10,GL52,zopiclone,zopiclone,White,Tablet,Oral,"Relaxed, Memory loss, Loss of consciousness",Zopiclone,,51.93145,-2.06022
 W104970,2026-09-10,HP3,Zopiclone,Zopiclone 7.5mg,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.731966666666665,-0.4895
 W105211,2026-09-15,E3,Zolpidem,Zolpidem,White,Tablet,Oral,Relaxed,Zolpidem,,51.527657142857144,-0.0265714285714285
 W105242,2026-09-15,SW9,Zolpidem,Zolpidem,White,Tablet,Oral,"Relaxed, No effect",Zolpidem,,51.474,-0.1168
 W105465,2026-09-21,SA61,Zopiclone 7.5mg,Zopiclone tablets 7.5g ZOP tablets,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.8017,-4.9691
+W105584,2026-09-22,DE11,Zopiclone,zopiclone,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,Diazepam,52.7698,-1.5538777777777777
 W105592,2026-09-22,SS17,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.5214375,0.458175
 W105430,2026-09-22,SG64,zolpidem,Belbien hemofarm,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.9869,-0.2175
+W105520,2026-09-25,PE6,Zopiclone 7.5mg,Zopiclone 7.5mg,White,Tablet,Oral,Relaxed,Zopiclone,,52.66211578947368,-0.2845105263157895
 W105855,2026-09-28,NW10,Zolpidem 5mg,Zolpidem 5mg,White,Tablet,Oral,"Chest pains, Irregular heartbeat, Nausea, Agitation, Insomnia, Suicidal ideation, Panic attack",Zolpidem,,51.53758571428572,-0.2431214285714285
 000232773,2026-09-28,LD3,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.99435362318841,-3.411075362318841
-W105587,2026-09-30,PL6,Zopiclone,Zopiclone,Blue,Tablet,Not stated,"Increased confidence, Empathy, Relaxed, Chest pains, Irregular heartbeat, Vomiting, Paranoia, Memory loss, Confusion, Agitation, Depression, Suicidal ideation",Zopiclone,,50.41898333333333,-4.113466666666667
 W105815,2026-09-30,SR3,Zopiclone,Crescent zopiclone 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,54.874233333333336,-1.4153666666666669
-W105935,2026-10-01,FY8,Zopiclone,Zopisign,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.7435,-2.9898
+W105587,2026-09-30,PL6,Zopiclone,Zopiclone,Blue,Tablet,Not stated,"Increased confidence, Empathy, Relaxed, Chest pains, Irregular heartbeat, Vomiting, Paranoia, Memory loss, Confusion, Agitation, Depression, Suicidal ideation",Zopiclone,,50.41898333333333,-4.113466666666667
 W105985,2026-10-01,L15,Zopiclone,Zopiclone zopisign 10mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.3975,-2.9206
+W105935,2026-10-01,FY8,Zopiclone,Zopisign,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.7435,-2.9898
 W106084,2026-10-07,M16,Zopiclone,Not stated,Blue,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.4551,-2.2645
-W106064,2026-10-07,DN15,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,Tiredness,Zopiclone,,53.63215789473684,-0.6457368421052632
 W106129,2026-10-07,TS3,Zopiclone,Not stated,White,Tablet,Oral,No effect,Zopiclone,,54.562099999999994,-1.1877666666666666
-W106123,2026-10-13,L18,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.3805,-2.9086
+W106132,2026-10-07,G40,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,55.8485,-4.2235
+W106092,2026-10-07,E34,zopiclone,Zopiclone tablets 7.5mg,Blue,Tablet,Oral,"Relaxed, Nausea, Loss of consciousness",Zopiclone,,51.53964,-0.01659
+W106064,2026-10-07,DN15,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,Tiredness,Zopiclone,,53.63215789473684,-0.6457368421052632
 000232765,2026-10-13,HR3,Zopiclone,Zopiclone,White,Tablet,Oral,"Relaxed, Headache",Zopiclone,,52.08754242424242,-3.049269696969697
+W106123,2026-10-13,L18,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.3805,-2.9086
 W105574,2026-10-14,WF13,Zopiclone,Zopiclone,White,Tablet,Oral,"Increased confidence, Relaxed, Depression, Breathlessness",Zopiclone,,53.6787,-1.6608
 W106429,2026-10-16,OX11,Zopiclone,Zopiclone,Blue,Tablet,Oral,"Not stated,  ",Zopiclone,,51.58721666666667,-1.2355166666666666
 W106340,2026-10-16,PL4,Zopiclone (20mg),Zopiclone (20mg),White,Tablet,Not stated,"Not stated,  ",Zopiclone,,50.3715,-4.143
 W106376,2026-10-20,MK40,Zopiclone 10mg,Zopiclone 10mg,White,Tablet,Oral,"Increased confidence, Increased stamina, Increased strength, Relaxed, Irregular heartbeat, Depression, Suicidal ideation",Zopiclone,,52.13655,-0.4866
-W106525,2026-10-20,ME1,Zolpidem,Zolpidem 10mg,White,Tablet,Not stated,"Not stated,  ","Ethylbromazolam, Promethazine",,51.36095,0.482575
-W106391,2026-10-20,CF25,Zolpidem,Zolpidem tartrate,White,Tablet,Oral,Memory loss,Zolpidem,,,
-W076456,2026-10-20,CF33,Zolpidem,Zolpidem,White,Tablet,Oral,"Not stated,  ",Zolpidem,,51.52158333333333,-3.6971833333333337
 W106524,2026-10-20,PE24,Zopiclone,Zopisgn 10mg,White,Tablet,Oral,"Euphoria, Increased confidence, Visual hallucinations, Relaxed, Nausea, Vomiting, Memory loss, Confusion, Agitation, Insomnia, Depression",Zopiclone,,53.17387647058824,0.2593999999999999
+W076456,2026-10-20,CF33,Zolpidem,Zolpidem,White,Tablet,Oral,"Not stated,  ",Zolpidem,,51.52158333333333,-3.6971833333333337
+W106525,2026-10-20,ME1,Zolpidem,Zolpidem 10mg,White,Tablet,Not stated,"Not stated,  ","Ethylbromazolam, Promethazine",,51.36095,0.482575
+W106391,2026-10-20,CF25,Zolpidem,Zolpidem tartrate,White,Tablet,Oral,Memory loss,Zolpidem,,51.55733,-3.41384
 W106448,2026-10-21,CA28,Zopiclone 10mg,Zopiclone,White,Tablet,Not stated,Relaxed,Zopiclone,,54.55781666666667,-3.5837
-W106730,2026-10-22,NW10,Zolpidem 5mg,Zolpidem 5mg,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.53758571428572,-0.2431214285714285
 W106685,2026-10-22,WA15,Zopiclone,Zopiclone,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,53.3761,-2.3331
-000237425,2026-10-23,Not stated,Zopiclone,Zopiclone,White,Tablet,Oral,"Not stated,  ",Zopiclone,,,
+W106730,2026-10-22,NW10,Zolpidem 5mg,Zolpidem 5mg,White,Tablet,Not stated,"Not stated,  ",Zolpidem,,51.53758571428572,-0.2431214285714285
 W106731,2026-10-23,SP4,Zopiclone,Zopiclone 7.5mg,White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.17019285714286,-1.7557571428571428
+000237425,2026-10-23,Not stated,Zopiclone,Zopiclone,White,Tablet,Oral,"Not stated,  ",Zopiclone,,0,0
+W106854,2026-10-29,OL11,Zopiclone,Zopiclone,White,Tablet,Not stated,"Increased confidence, Increased stamina, Confusion",Zopiclone,,53.5833,-2.1833
+W106818,2026-10-29,SE26,Zopiclone,Zopiclone,White,Tablet,Oral,Relaxed,Zopiclone,,51.422775,-0.0665
 W106820,2026-10-29,SE26,Zolpidem,Zolpidem,White,Tablet,Oral,Relaxed,Zolpidem,,51.422775,-0.0665
 W106821,2026-10-29,SE26,Zolpidem,Zolpidem,White,Tablet,Oral,Relaxed,Zolpidem,,51.422775,-0.0665
-W106818,2026-10-29,SE26,Zopiclone,Zopiclone,White,Tablet,Oral,Relaxed,Zopiclone,,51.422775,-0.0665
-W106854,2026-10-29,OL11,Zopiclone,Zopiclone,White,Tablet,Not stated,"Increased confidence, Increased stamina, Confusion",Zopiclone,,53.5833,-2.1833
+W107155,2026-11-04,M5,Zopiclone,Zopisign 10mg,White,Solid,Not stated,"Not stated,  ",Zopiclone,,53.4792,-2.2859
+W106660,2026-11-04,BS25,Zopiclone,"Zopisign 10mg ""EL""",White,Tablet,Not stated,"Not stated,  ",Zopiclone,,51.31627999999999,-2.81036

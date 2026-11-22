@@ -44,7 +44,7 @@ W059790,2024-11-19,ML6,Oxy,Tapentadol,Orange,Tablet,Not Stated,Not Stated,Tapent
 W059708,2024-11-20,RM1,Oxycodone,Munoki Oxycodone,Green,Tablet,Not Stated,Not Stated,Oxycodone,,51.5751,0.1858
 W059808,2024-11-21,PE28,Oxycodone,Not Stated,White,Tablet,Not Stated,Not Stated,Tramadol,,52.3305,-0.1865
 W060926,2025-01-08,IG11,Oxycodone,Mundipharma oxycontin 80mg,"Green, Grey",Tablet,Not Stated,Not Stated,"N,N-dimethyletonitazene",,51.5333,0.0833
-W061236,2025-01-17,NP21,Gl Oxycodone,Not Stated,Green,Tablet,Not Stated,Not Stated,Oxycodone,,,
+W061236,2025-01-17,NP21,Gl Oxycodone,Not Stated,Green,Tablet,Not Stated,Not Stated,Oxycodone,,51.77681,-3.04241
 W061169,2025-01-20,YO10,Oxycodone,Not Stated,"Green, Yellow",Tablet,Snort / Sniff,"Euphoria, Increased Energy, Increased Confidence, Chest Pains",Oxycodone,,53.9576,-1.0827
 W061345,2025-01-20,BS5,Oxycodone HCl,Not Stated,Blue,Tablet,Not Stated,Not Stated,Oxycodone,,51.462,-2.5519
 W061437,2025-01-22,OX18,Oxycodone,Not Stated,White,Powder,Not Stated,Not Stated,"Clonazolam, Flubromazolam, Flualprazolam",,51.7707,-1.6196000000000002
@@ -52,7 +52,7 @@ W061323,2025-01-22,TS1,Gl oxycodone,Not Stated,Green,Tablet,Not Stated,Not State
 W061473,2025-01-28,DH11,Oxycodone,Oxy-Protonitazene,Blue,Tablet,Not Stated,Not Stated,N-pyrrolidino isotonitazene,,54.77482,-1.56714
 W061551,2025-01-29,CH6,Oxycodone,Not Stated,White,Tablet,Not Stated,Not Stated,Oxycodone,,53.255125,-3.1489
 W061884,2025-02-11,YO10,Oxycodone,Oxylan 40mg GL Pharma,"White, Orange",Tablet,Snort / Sniff,Relaxed,Oxycodone,,53.9576,-1.0827
-W062057,2025-02-12,SE01,Oxy,SEUk Oxycodone,,,Not Stated,Not Stated,Oxycodone,,,
+W062057,2025-02-12,SE01,Oxy,SEUk Oxycodone,,,Not Stated,Not Stated,Oxycodone,,51.46537,-0.03942
 W062182,2025-02-18,PE37,Oxycodone,GL pharma,Green,Tablet,Snort / Sniff,"Euphoria, Increased Confidence, Empathy, Relaxed, Nausea, Loss of consciousness",Oxycodone,,52.62712857142857,0.7206
 000231567,2025-03-04,NP20,oxycontin,Not Stated,"Colourless, White",Liquid,Oral,"Increased Confidence, Relaxed, Irregular Heartbeat, Pain Relief",Oxycodone,,51.5877,-2.9984
 W062814,2025-03-11,YO10,Oxycodone,Oxycontin Mundipharma,"Green, White",Tablet,Snort / Sniff,No Effect,"N,N-dimethyletonitazene",,53.9576,-1.0827
@@ -67,8 +67,8 @@ W064671,2025-05-13,AB10,Oxycodone 80mg,Not Stated,White,Tablet,Oral,"No Effect, 
 W064560,2025-05-13,N5,Oxycodone 'Oxylan' 80mg,GL Pharma oxylan 80mg,Colourless,Tablet,Oral,"Euphoria, Increased Confidence, Empathy, Relaxed",Oxycodone,,51.55,-0.1
 W064996,2025-05-16,SW1V,Oxycodone,Oxycodone hydrochloride 80mg,White,Tablet,Oral,"Euphoria, Relaxed",Tramadol,,51.5085,-0.1257
 W064908,2025-05-28,YO31,Oxycodone,Not Stated,Green,Tablet,Not Stated,Not Stated,"N,N-dimethyletonitazene",,53.9576,-1.0827
-000235329,2025-06-13,NP22,Oxycontin 80mg,Oxycontin 80mg,White,Tablet,Oral,"Increased Confidence, Relaxed, Depression",Oxycodone,,51.7725,-3.2468
 W065445,2025-06-13,EN89,Oxycodone HCL,Mundipharma Oxycontin 40mg,Yellow,Tablet,Not Stated,Not Stated,Oxycodone,,51.6985,-0.03535
+000235329,2025-06-13,NP22,Oxycontin 80mg,Oxycontin 80mg,White,Tablet,Oral,"Increased Confidence, Relaxed, Depression",Oxycodone,,51.7725,-3.2468
 W064842,2025-06-16,NE29,Oxycontin Oxycodone Mundi Pharma,Not Stated,Green,Tablet,Not Stated,Not Stated,Gabapentin,,55.0165,-1.4493
 W065781,2025-06-17,M28,Hydroxyzine hydrochloride,Hydrax,White,Tablet,Not Stated,Not Stated,Hydroxyzine,,53.50606666666667,-2.3990666666666667
 W065780,2025-06-17,M28,Hydroxyzine hydrochloride,Hydrotrust,White,Tablet,Not Stated,Not Stated,Hydroxyzine,,53.50606666666667,-2.3990666666666667
@@ -76,26 +76,26 @@ W065751,2025-06-24,YO10,Oxycodone,Not Stated,"Green, White",Tablet,Not Stated,No
 W066112,2025-06-25,,Oxy,Not Stated,Blue,Tablet,Not Stated,Not Stated,Metonitazene,,0,0
 W066258,2025-07-01,YO10,Oxycodone,Faroxy 40mg,Orange,Tablet,Oral,No Effect,Oxycodone,,53.9576,-1.0827
 W066393,2025-07-03,TA1,Oxycodone ER tablet,Oxycontin 40mg,"White, Orange",Solid,Oral,"Euphoria, Increased Energy, Increased Confidence, Empathy, Relaxed, Nausea",Oxycodone,,51.009225,-3.1091
-W066411,2025-07-08,PH33,Oxycodone HCl,Oxypro,Blue,Tablet,Not Stated,Not Stated,Oxycodone,,56.785318181818184,-5.167452272727273
 W066224,2025-07-08,NE29,Oxycontin Oxycodone,Munipharama,Green,Tablet,Not Stated,Not Stated,Gabapentin,,55.0165,-1.4493
+W066411,2025-07-08,PH33,Oxycodone HCl,Oxypro,Blue,Tablet,Not Stated,Not Stated,Oxycodone,,56.785318181818184,-5.167452272727273
 W066646,2025-07-17,BN12,Oxycodone,Not Stated,White,Tablet,Not Stated,Not Stated,Oxycodone,,50.80785,-0.43005
 W066920,2025-07-25,CV6,Oxylan,Not Stated,White,Tablet,Not Stated,Not Stated,Oxycodone,,52.4414,-1.4998714285714283
 W067133,2025-08-05,CH63,Oxycodone,Oxylan,Colourless,Tablet,Oral,"Enhanced Senses, Relaxed, Breathlesness, Loss of consciousness",Oxycodone,,53.3444,-3.0124
 W067717,2025-08-14,SO16,Oxycodone,Oxycodone,"White, Green",Tablet,Intramuscular,Not Stated,Metonitazene,,50.942125,-1.431825
 W068289,2025-08-28,DA11,Doxycycline,Doxycycline,"Orange, Black",Tablet,Not Stated,Not Stated,No Active Component Identified,,51.4349,0.3513
-W068684,2025-09-09,BP80,Oxycodone 80mg Prolong release gearheadz,Oxydolor 80mg prolonged release,White,,Oral,Nausea,Oxycodone,,,
+W068684,2025-09-09,BP80,Oxycodone 80mg Prolong release gearheadz,Oxydolor 80mg prolonged release,White,,Oral,Nausea,Oxycodone,,0,0
 W068591,2025-09-09,EN89,Oxycodone HCL,GL Pharma Oxydolor 80mg,"White, Green",Tablet,Not Stated,Not Stated,Oxycodone,,51.6985,-0.03535
 W069124,2025-09-22,BS21,oxycodone,Not Stated,Green,Tablet,Not Stated,No Effect,"Tramadol, Caffeine",,51.43066,-2.8366800000000003
 W069577,2025-10-07,TN37,OXYCODONE,OXYDOLOR,White,Tablet,Oral,"Euphoria, Increased Confidence, Increased Energy, Relaxed",Oxycodone,,50.87460000000001,0.5477
-W070061,2025-10-28,BH11,Doxycycline,Not Stated,Green,Capsule,Not Stated,Not Stated,No Active Component Identified,,50.7655,-1.9096
 W070136,2025-10-28,WV10,Oxycontin,Oxycantin,Blue,Tablet,Oral,"Euphoria, Increased Energy, Increased Confidence, Enhanced Senses, Increased Stamina, Increased Strength, Irregular Heartbeat, Confusion, Violence/Aggression",No Active Component Identified,,52.651114285714286,-2.101428571428571
+W070061,2025-10-28,BH11,Doxycycline,Not Stated,Green,Capsule,Not Stated,Not Stated,No Active Component Identified,,50.7655,-1.9096
 W070318,2025-10-30,SN10,Oxycodone (faroxy),40mg ER Oxycodone,"Orange, Pink",Tablet,Oral,"Euphoria, Chest Pains, Vomiting, Panic Attack",Oxycodone,,51.324556666666666,-1.9961633333333333
 W070520,2025-11-05,E18,oxycodone 80mg,OC - on one side of pill + 10 on other ,Green,Tablet,Not Stated,Not Stated,Tramadol,,51.5923,0.0225
 W070534,2025-11-05,E18,OXYCODONE 30MG,M - ON ONE SIDE + 30 ON THE OTHER,Blue,Tablet,Not Stated,Not Stated,Tramadol,,51.5923,0.0225
 W070941,2025-11-14,WV6,Oxycontin,Oxycontin,Blue,Tablet,Not Stated,Not Stated,Oxycodone,,52.59424545454545,-2.2206454545454544
 W071007,2025-11-18,CF43,Oxy,Oxy,White,Tablet,Not Stated,Not Stated,"Bromazolam, N-desethylprotonitazene",,51.66792,-3.4671
-W071158,2025-11-24,ST87,Oxycodone,Labelled V48/12,Blue,Tablet,Oral,Relaxed,AB-MDMSBA,,53.11565714285714,-2.169114285714286
 W071179,2025-11-24,SO23,Oxycodone,Oxypro,"White, Pink",Tablet,Not Stated,"Euphoria, Increased Energy, Increased Confidence, Increased Stamina, Increased Libido, Relaxed, Irregular Heartbeat, Nausea, Vomiting, Agitation, Insomnia",Oxycodone,,51.07606666666667,-1.3140666666666665
+W071158,2025-11-24,ST87,Oxycodone,Labelled V48/12,Blue,Tablet,Oral,Relaxed,AB-MDMSBA,,53.11565714285714,-2.169114285714286
 000233431,2026-01-28,LL55,Oxycodone,Not Stated,Grey,Tablet,Oral,Not Stated,Oxycodone,,53.12915357142857,-4.195053571428572
 W073006,2026-02-03,ST87,Oxycodone,v48/12,Blue,Tablet,Oral,Relaxed,AB-MDMSBA,Metonitazene,53.11565714285714,-2.169114285714286
 W073459,2026-02-06,CF47,oxycodone,oxycodone,Blue,Tablet,Oral,Relaxed,Oxycodone,,51.7479,-3.3778
@@ -109,14 +109,14 @@ W076101,2026-04-22,DD9,Oxycontin,Mundi pharama oxycontin 80mg,Green,Tablet,Oral,
 W076196,2026-04-28,NW10,Oxycodone,Oxydolor 40mg,Orange,Tablet,Not stated,"Not stated,  ",Oxycodone,,51.53758571428572,-0.2431214285714285
 W076055,2026-04-28,BS44,Oxycodone,Oxydolor 80g G.L.Pharma,White,Powder,Not stated,"Not stated,  ",Oxycodone,,51.4345,-2.55525
 W076203,2026-04-28,W1F,Oxycodone 80mg,Oxydolor 80mg,White,Tablet,Not stated,"Not stated,  ",Oxycodone,,51.5085,-0.1257
-W100251,2026-05-01,LI19,Oxycodone,Not stated,Grey,Tablet,Oral,"Euphoria, Increased energy, Relaxed, Paranoia, Confusion, Agitation, Insomnia, Itching","Cocaine, Oxycodone",,,
+W100251,2026-05-01,LI19,Oxycodone,Not stated,Grey,Tablet,Oral,"Euphoria, Increased energy, Relaxed, Paranoia, Confusion, Agitation, Insomnia, Itching","Cocaine, Oxycodone",,0,0
 W100027,2026-05-06,G12,oxycodone 80mg,Oxycodone 80mg,White,Powder,Not stated,"Not stated,  ",Oxycodone,,55.8804,-4.3007
 W100495,2026-05-07,SL3,Oxycodone 10mg,oxeltra,White,Tablet,Oral,"Euphoria, Relaxed",Oxycodone,,51.50211428571429,-0.5512571428571429
 W076228,2026-05-07,SL3,Oxycodone Oxylon 20mg,oxylon 20mg,White,Tablet,Oral,"Euphoria, Relaxed",Oxycodone,,51.50211428571429,-0.5512571428571429
-W100722,2026-05-14,SA2,OXYCODONE (40MG),OXYCODONE (40MG) BRAND: FAROXY - ER,Orange,Tablet,Intravenous,"Euphoria, Relaxed",Oxycodone,,51.61628,-4.04254
 W100591,2026-05-14,TD9,OXYCODONE,OXYLAN 10MG,White,Tablet,Oral,Relaxed,Unable to Identify (Insufficient sample for repeat analysis),,55.39354782608696,-2.707571739130435
-W100809,2026-05-19,SE7,Oxycontin,oxycontin,Yellow,Tablet,Not stated,"Not stated,  ",Oxycodone,,51.4842,0.0339
+W100722,2026-05-14,SA2,OXYCODONE (40MG),OXYCODONE (40MG) BRAND: FAROXY - ER,Orange,Tablet,Intravenous,"Euphoria, Relaxed",Oxycodone,,51.61628,-4.04254
 W100861,2026-05-19,M4,oxycodone 30mg,oxycodone M30,White,Tablet,Not stated,"Not stated,  ",AB-MDMSBA,,53.4809,-2.2374
+W100809,2026-05-19,SE7,Oxycontin,oxycontin,Yellow,Tablet,Not stated,"Not stated,  ",Oxycodone,,51.4842,0.0339
 W100978,2026-05-21,NP26,Oxycontin,Oxycontin,Green,Tablet,Not stated,"Not stated,  ",Gabapentin,,51.5866,-2.7574
 W100967,2026-05-26,KA17,Oxycodone 40mg,Foroxy oxycodone 40mg extered,Orange,Tablet,Not stated,"Not stated,  ",Oxycodone,,55.6098,-4.2814
 W076308,2026-05-29,WF12,Oxycodone,Oxylan,White,Tablet,Not stated,"Not stated,  ",Oxycodone,,53.68023333333334,-1.6275333333333333
@@ -126,15 +126,17 @@ W101766,2026-06-15,AL10,Oxycodone,Oxycodone,Blue,Tablet,Oral,"Euphoria, Increase
 W102349,2026-06-26,NE46,Oxycodone,Not stated,Brown,Tablet,Not stated,"Not stated,  ",Diazepam,,54.9934,-2.09518125
 W102121,2026-06-30,NN2,Oxycodone,Toroxycon 40mg prolonged release oxycodone HCl,Yellow,Tablet,Not stated,"Not stated,  ",Oxycodone,,52.27265,-0.90015
 W102376,2026-06-30,G12,Oxycodone 80mg,Oxydolor 80mg,White,Powder,Not stated,"Not stated,  ",Oxycodone,,55.8804,-4.3007
-000042904,2026-07-03,Not stated,Oxycodone,Oxycodone hydrochloride,Pink,Tablet,Oral,"Euphoria, Relaxed",Oxycodone,,,
+000042904,2026-07-03,Not stated,Oxycodone,Oxycodone hydrochloride,Pink,Tablet,Oral,"Euphoria, Relaxed",Oxycodone,,0,0
 W102941,2026-07-20,LS11,Oxypro 80mg,OxyPro Xr 80mg,Blue,Tablet,Not stated,"Not stated,  ",Oxycodone,,53.7667,-1.5667
 W103200,2026-07-22,NE46,Oxycodone 10mg,Not stated,Brown,Tablet,Not stated,"Not stated,  ",No active compound identified,,54.9934,-2.09518125
 000233449,2026-07-27,LL65,Oxycodone,Oxycodone,White,Tablet,Not stated,"Not stated,  ",Oxycodone,,53.289686206896555,-4.534455172413793
 W103567,2026-07-29,BH14,M30 Oxy pressed,RC,Blue,Tablet,Oral,"Euphoria, Empathy, Relaxed, Nausea, Memory loss, Confusion",N-desethyl Protonitazene,,50.7299,-1.9449
 W104171,2026-08-14,IG6,Oxycontin 80mg,Oxycontin 80mg,Green,Tablet,Not stated,"Not stated,  ",Gabapentin,,51.59805,0.09435
 W104694,2026-09-02,SN1,Oxycodone,oxycodone,Brown,Tablet,Oral,No effect,Gabapentin,,51.558,-1.7812
+W105754,2026-09-30,KT16,7- Hyroxy mitragynine,Not stated,Brown,Tablet,Not stated,"Not stated,  ",No active compound identified,,51.376075,-0.5415
 W105882,2026-10-01,G12,Oxydolor 80mg (oxycodone),Oxydolor 80mg,White,Granules,Not stated,"Not stated,  ",Oxycodone,,55.8804,-4.3007
 W106189,2026-10-07,NP19,Oxycontin,Oxycontin,Green,Tablet,Snort / Sniff,"Euphoria, Relaxed, Nausea",Oxycodone,,51.5888,-2.9638
 W106236,2026-10-14,BS4,Oxycontin 80mg,Mundipharma Oxycontin 80mg,Green,Tablet,Oral,No effect,Gabapentin,,51.4345,-2.55525
-W106894,2026-10-29,NN12,Oxycodone,80mg Oxycodone,Blue,Tablet,Not stated,"Not stated,  ",Oxycodone,,52.12114285714286,-1.03124
 W106175,2026-10-29,SW18,Oxycodone 20mg,Not stated,Pink,Capsule,Snort / Sniff,"Euphoria, Relaxed",Oxycodone,,51.4489,-0.1971
+W106894,2026-10-29,NN12,Oxycodone,80mg Oxycodone,Blue,Tablet,Not stated,"Not stated,  ",Oxycodone,,52.12114285714286,-1.03124
+W107147,2026-11-04,M21,Decarboxylated live resin,Not stated,Yellow,Other,Not stated,"Not stated,  ",Cannabidiol,,53.4351,-2.2631
