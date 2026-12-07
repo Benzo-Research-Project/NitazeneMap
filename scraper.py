@@ -65,7 +65,7 @@ not_substring_dict = {k: v for k, v in substrings_dict.items() if 'not_' in str(
 #    'heroin': ['placeholder'],
 #    'vapes': ['placeholder']
 #}
-types_list = ['benzo', 'cocaine', 'gabapentinoid', 'heroin', 'ketamine', 'opioid', 'mdma', 'nitazene', 'oxycodone', 'prescriptionopioid', 'tramadol', 'vape', 'zdrug']
+types_list = ['benzo', 'cocaine', 'gabapentinoid', 'heroin', 'ketamine', 'opioid', 'mdma', 'mephedrone', 'nitazene', 'oxycodone', 'prescriptionopioid', 'tramadol', 'vape', 'zdrug']
 
 save_data = config['saveData']
 not_benzo_substring_list = config['not_benzo_substring_list']
